@@ -1,0 +1,187 @@
+{
+  "_note": "EDITABLE CONTENT for the Learn & Mindset page. Filled from LoreKeeper's research pack (/workspace/lorekeeper/tommy-trunks-20261218/RESEARCH.md, 18 Dec 2026). UNVERIFIED labels kept as the research has them.",
+  "negotiation": {
+    "heading": "Negotiation: a lower price, with the seller still feeling fairly treated",
+    "status": "LoreKeeper research · 18 Dec 2026",
+    "intro": "The goal: agree a fair price that works for you, while the seller walks away feeling respected and happy with the deal. All tips below are based on the carsales guide unless another source is named.",
+    "tips": [
+      "Do your homework first: valuations, comparable listings, registration left, and a history report.",
+      "Ask politely whether the seller is open to offers.",
+      "Explain how you reached your offer, pointing to comparable prices, condition, service history and needed repairs. Evidence makes a lower offer feel fair.",
+      "Stay friendly: \"a friendly smile\" can work better than being stern.",
+      "Private sellers are often attached to their car and \"may be more likely to offer a better deal if they feel that their car is going to a good home\". Show genuine interest in the car and say how you'll look after it.",
+      "Ask why they're selling and when they need to sell by. A rushed seller may accept less.",
+      "Use an independent inspection report. It's a neutral third-party view and gives repair costs to justify the offer. (Source: https://www.germanprecision.com.au/how-to-use-your-inspection-report/)",
+      "Name specific costs, such as tyres: \"The car needs new tyres, so I'm factoring that into my offer.\" A full set costs about $600 to $1,200. (Source: https://beyondppsr.com.au/how-to-negotiate-used-car-australia)",
+      "If they say no, raise your offer within budget or politely decline, and leave your details in case they change their mind.",
+      "Pay promptly as agreed, and confirm any deposit terms in writing.",
+      "Be honest about faults and never mislead the seller."
+    ],
+    "sources": [
+      "carsales guide: https://help.carsales.com.au/hc/en-gb/articles/900002154283-How-do-I-negotiate-the-price-when-buying-a-car"
+    ],
+    "chatgpt_prompt": "Give me 5 friendly, honest negotiation tips for buying a used car privately in Australia, where I want a lower price but the seller still feels fairly treated and happy afterwards. Use plain English and short points."
+  },
+  "demand": {
+    "heading": "Which cars sell well",
+    "status": "LoreKeeper research · 18 Dec 2026",
+    "intro": "National Australian figures. No official Brisbane-only ranking was found. UNVERIFIED for Brisbane specifically; the national figures below are the best available.",
+    "points": [
+      "Best-selling used cars, August 2026 (AutoGrab data via Drive), top 10: 1. Ford Ranger, 2. Toyota HiLux, 3. Toyota Corolla, 4. Mazda 3, 5. Hyundai i30, 6. Mitsubishi Triton, 7. Toyota RAV4, 8. Nissan Navara, 9. Toyota Camry, 10. Holden Commodore. 11–20: Volkswagen Golf, Mazda CX-5, Toyota LandCruiser, Mitsubishi Outlander, Nissan X-Trail, Toyota LandCruiser Prado, Subaru Forester, Toyota Yaris, Hyundai Tucson, Mazda BT-50.",
+      "Used Rangers sold 64,720 year-to-date to August 2026, HiLux 57,724 and Corolla 45,977. Drive notes the used best-seller list is dominated by utes and Toyotas, with no EVs. (Source: https://www.drive.com.au/news/best-selling-used-cars-in-australia-in-august-2026-revealed/)",
+      "Fastest-selling used cars, November 2026 (average days to sell): Toyota Aurion 17.4, BYD Sealion 5 20.1, BYD Shark 6 24.4, Mercedes-Benz EQA 24.7, Toyota Prius 26.7, Mitsubishi Lancer 27.3, Ford Territory 28.9, BYD Sealion 8 29, Mazda MX-30 31.3, Renault Captur 31.4. The average for all used cars was 44.6 days. (Source: https://www.drive.com.au/caradvice/the-fastest-and-slowest-used-cars-to-sell/)",
+      "Slowest-selling used cars: Renault Duster 253.6 days, VW Tayron 215.7, Suzuki Fronx 213, Kia Tasman 210.6, MG U9 204.8. Others taking a long time include the Chery C5, Hyundai IONIQ 5, LDV Terron 9, Kia K4 and Foton Tunland.",
+      "Best at holding value (RedBook predictions, June 2026, via Canstar; predicted value kept after 3 years, good / average condition): Suzuki Jimny 90% / 86%, Toyota LandCruiser Prado 90% / 86%, Toyota RAV4 85% / 82%, Toyota Yaris Cross 85% / 81%, Land Rover Defender 83% / 80%, Toyota HiLux 82% / 78%, Lexus LBX 81% / 77%, Toyota Corolla Cross 81% / 78%, Ford Mustang 81% / 77%, Toyota Corolla 80% / 77%. RedBook says mainstream SUVs hold value best and sedans worst. (Source: https://www.canstar.com.au/car-insurance/car-depreciation-rates/)",
+      "New-car demand, November 2026 (VFACTS), top models: Tesla Model Y, Toyota RAV4, Toyota HiLux, Ford Ranger, Chery Tiggo 4, Toyota Prado. (Source: https://business.carsales.com.au/news-room/news/vfacts-november-2026-battery-electric-reaches-one-in-four-sold/)",
+      "Market conditions: the Datium Insights Used Car Index fell to 113% in August 2026 and recovered to 114% in September. Hybrids were the most resilient fuel type. Pickles sold more than 1,580 used EVs in the 12 months to September 2026. (Source: https://www.pickles.com.au/qar/q3-2026-report)"
+    ],
+    "extra": [
+      {
+        "heading": "Cheap repairs that add resale value",
+        "points": [
+          "Cosmetic fixes buyers notice first: detailing, headlight restoration, worn interior items, paint and body touch-ups, glass, tyres, brakes and lights. (Overseas and general guides, so treat the dollar returns as indicative only.)",
+          "Safety certificate items: tyres, brakes, steering, suspension, rust or body damage, windscreen and lights. These must be fixed to sell a registered car anyway.",
+          "Hail dents: paintless dent repair for a single small dent with intact paint costs about $100 to $250. A whole car with light to moderate hail costs about $2,000 to $5,000.",
+          "Hail write-offs: a hail-damaged car can be recorded as a repairable write-off, and that record stays and can lower resale value even after repair."
+        ]
+      },
+      {
+        "heading": "Faults to avoid",
+        "points": [
+          "Based on 6,081 pre-purchase inspections (US data, but the faults are general): oil leaks were found in 54% of inspected cars (a head-gasket oil leak can point to bigger problems); worn tyres 37%; cooling system problems 21% (if ignored, these can lead to a blown head gasket); abnormal engine noises (can indicate serious valvetrain, bearing or timing-chain problems); transmission fluid leaks (can lead to transmission failure).",
+          "Written-off cars, especially statutory write-offs, which can never be registered.",
+          "Flood damage. Flood or fire damage is often not disclosed.",
+          "A safety certificate is not a full mechanical inspection. A car can pass and still have major mechanical issues.",
+          "Pre-purchase inspection costs (RACQ): Mechanical Inspection $340 non-member, $315 member. Premium Inspection $385 non-member, $360 member. Both include a car history check."
+        ]
+      },
+      {
+        "heading": "Where to find undervalued cars",
+        "points": [
+          "Private sellers (Facebook Marketplace, Gumtree, Carsales): look for cars with disclosed faults, cosmetic damage, hail dents, worn tyres, or a seller in a hurry, such as someone moving interstate or overseas.",
+          "Beware of scams. Red flags include a price well below market, a seller who won't meet in person, and requests for a deposit before viewing. Never pay before seeing the car, and run a PPSR check. Marketplace also has unlicensed dealers posing as private sellers.",
+          "PPSR check: $2.00 online, $7.00 by phone. It shows whether money is owing on the car, and usually make, model, colour, written-off status and stolen status. Search by VIN or chassis number, not by plate. A repairable write-off can be repaired and re-registered if it meets state rules; a statutory write-off can never be road-registered in Australia.",
+          "Pickles: you need a MyPickles account to bid online. A deposit is taken from your credit card if you win a vehicle. Car fees: $525 per car if the price is under $2,000, or $650 + 1.65% of the hammer price at $2,000 and above. EVs add a $100 admin fee. All fees include GST. Other fees: storage $75 a day if uncollected, and late payment $75 a day.",
+          "Manheim (Eagle Farm, Brisbane): weekly public auctions every Tuesday at 9:00 am, \"open to everyone\". Register an account first, bring photo ID, and authorise a temporary holding deposit of $500 to $2,000. Pay by 4 pm the next day. Cards are not accepted. Buyer fees for cars and light commercials: $525 up to $2,000, or $650 + 1.8% of the purchase price above $2,001 (effective 1 October 2026).",
+          "Deal-spotting tips: compare similar listings by make, model, year, kilometres and condition; use the carsales valuation tool; run a $2 PPSR check on the VIN before paying; budget for auction fees, the $102.70 safety certificate, the $33.65 transfer fee and repairs; remember the Queensland motor dealer licence rule before buying to resell for profit."
+        ]
+      },
+      {
+        "heading": "Selling costs to budget for (QLD)",
+        "points": [
+          "Safety certificate: a current safety certificate is required to sell or register a car up to 4.5 t. The seller must supply it and pay for any repairs needed to pass. It is not needed before advertising, but it is needed before handing the car over and transferring the registration. No safety certificate is needed when selling or trading to a licensed motor dealer.",
+          "How long a safety certificate lasts: private sale 2 months or 2,000 km; dealer sale 3 months or 1,000 km. One certificate covers one transfer only. Inspection fee: $102.70 for a motor vehicle up to 4.5 t (from 1 July 2026, including GST).",
+          "Registration transfer fee: $33.65 (from 1 July 2026), paid by the buyer. The seller pays nothing to transfer. The buyer must transfer within 14 days."
+        ]
+      }
+    ],
+    "sources": [
+      "Cheap repairs: https://www.autohunterpro.com/blog/low-cost-repairs-increase-flip-profit ; https://sellcaradvisor.com/how-recent-car-repairs-affect-its-market-value/ ; https://www.coastwiderwc.com.au/the-cost-of-roadworthy-certificates/ ; https://www.mrpautomotiverefinishing.com.au/blog/hail-damage-repair-cost-australia/ ; https://statewideautogroup.com.au/blog/buying-hail-damaged-car-queensland",
+      "Faults: https://caradvisors.pro/insights/common-problems ; https://www.pickles.com.au/faq/salvage ; https://www.consumerreports.org/cars/buying-a-car/how-to-avoid-hidden-damage-on-a-used-car-a9486173666/ ; https://www.racq.com.au/car/buying-a-car/safety-certificates ; https://www.racq.com.au/car/vehicle-inspections",
+      "Where to find cars: https://help.carsales.com.au/hc/en-gb/articles/900002154283-How-do-I-negotiate-the-price-when-buying-a-car ; https://statewideautogroup.com.au/blog/facebook-marketplace-car-scams-australia ; https://horsepowerhouse.com.au/logbook/avoid-facebook-marketplace-car-scams ; https://www.carinspect.com.au/buying-tips/facebook ; https://www.pickles.com.au/about/frequently-asked-questions/pickles-online ; https://www.pickles.com.au/fees/cars ; https://www.manheim.com.au/passenger-vehicles/landing/Physical-Auction ; https://www.manheim.com.au/how-to-buy ; https://www.manheim.com.au/opalcmsassets/manheim/linkreports/Buyer-Auction-Fees-Oct26.pdf ; https://www.ppsr.gov.au/searching/search-motor-vehicle",
+      "Selling costs: https://www.racq.com.au/car/buying-a-car/safety-certificates ; https://www.tmr.qld.gov.au/business-industry/accreditations/approved-inspection-station-scheme/approved-inspection-station-fees ; https://www.cars24.com.au/car-advice/how-do-i-transfer-vehicle-registration-in-queensland/"
+    ]
+  },
+  "audiobooks": [
+    {
+      "title": "How to Win Friends and Influence People",
+      "by": "Dale Carnegie",
+      "why": "Getting on well with sellers and buyers.",
+      "audio": "Yes, Audible, narrated by Andrew Macmillan",
+      "links": [
+        {
+          "label": "Audible page ↗",
+          "url": "https://www.audible.com/pd/How-to-Win-Friends-Influence-People-Audiobook/B002V5BV96"
+        }
+      ]
+    },
+    {
+      "title": "Rich Dad Poor Dad",
+      "by": "Robert T. Kiyosaki",
+      "why": "Thinking about money and assets.",
+      "audio": "Yes, Audible, 20th Anniversary Edition, narrated by Tom Parks",
+      "links": [
+        {
+          "label": "Audible page ↗",
+          "url": "https://www.audible.com/pd/Rich-Dad-Poor-Dad-20th-Anniversary-Edition-Audiobook/197869167X"
+        }
+      ]
+    },
+    {
+      "title": "Jonathan Livingston Seagull",
+      "by": "Richard Bach",
+      "why": "Doing your own thing and getting better at it.",
+      "audio": "Yes, Audible, The New Complete Edition, narrated by Marcus Lovett",
+      "links": [
+        {
+          "label": "Audible page ↗",
+          "url": "https://www.audible.com/pd/Jonathan-Livingston-Seagull-The-New-Complete-Edition-Audiobook/B079MF8JPX"
+        }
+      ]
+    },
+    {
+      "title": "The Tao Te Ching (with Wayne Dyer)",
+      "by": "Lao Tzu, commentary by Wayne Dyer",
+      "why": "Calm, patient thinking.",
+      "audio": "Yes — \"Change Your Thoughts, Change Your Life\" (Wayne Dyer, on the Tao Te Ching), Audible special edition with bonuses, read by Dyer, 13 hr 34 min",
+      "links": [
+        {
+          "label": "Audible page ↗",
+          "url": "https://www.audible.com/pd/Change-Your-Thoughts-Change-Your-Life-Audiobook/B0FGFNL2J7"
+        }
+      ]
+    },
+    {
+      "title": "Chillstep for relaxing",
+      "by": "Music",
+      "why": "Unwind after a long day.",
+      "audio": "Yes, on YouTube",
+      "links": [
+        {
+          "label": "Stardust, Chillstep Mix 2026 (2 Hours) — Kirin ↗",
+          "url": "https://www.youtube.com/watch?v=q42jfNI0Z3w"
+        },
+        {
+          "label": "Chillstep Mix 2026 - ESCAPE — Arctic Empire ↗",
+          "url": "https://www.youtube.com/watch?v=aYl96tX8NvQ"
+        },
+        {
+          "label": "Playlist: Chillstep 2026 ↗",
+          "url": "https://www.youtube.com/playlist?list=PLUTBaTBg_hYQsPLJp18FRpI4TSrMzeLh-"
+        }
+      ]
+    }
+  ],
+  "audiobooks_note": "Links go to Audible or YouTube pages found by LoreKeeper. They are not affiliate links. Audible prices are in USD on audible.com and change often, so they are not quoted here.",
+  "similar": {
+    "heading": "More uplifting audiobooks",
+    "items": [
+      {
+        "title": "The 7 Habits of Highly Effective People",
+        "by": "Stephen R. Covey",
+        "url": "https://www.audible.com/pd/The-7-Habits-of-Highly-Effective-People-Audiobook/B002V5HAL4"
+      },
+      {
+        "title": "Atomic Habits",
+        "by": "James Clear",
+        "url": "https://www.audible.com/pd/Atomic-Habits-Audiobook/1524779261"
+      },
+      {
+        "title": "The Alchemist",
+        "by": "Paulo Coelho, narrated by Jeremy Irons",
+        "url": "https://www.audible.com/pd/The-Alchemist-Audiobook/B002V0Q4LG"
+      },
+      {
+        "title": "The Power of Your Subconscious Mind",
+        "by": "Joseph Murphy",
+        "url": "https://www.audible.com/pd/The-Power-of-your-Subconscious-Mind-Audiobook/B0HR4541K3"
+      },
+      {
+        "title": "The Magic of Thinking Big",
+        "by": "David Schwartz",
+        "url": "https://www.simonandschuster.com/books/The-Magic-of-Thinking-Big/David-Schwartz/9781442390911"
+      }
+    ]
+  },
+  "nudge": "What are you up to today? Why are you doing this? Driving somewhere? Put an audiobook on and let it uplift you."
+}
