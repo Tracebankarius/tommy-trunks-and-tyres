@@ -1,0 +1,10 @@
+{
+  "_note": "Edit this file to change the cars shown on the front page and cars.html. Every car card uses the same order: photo, name, details, price, status, button. Prices stay as {{PRICE}} until real prices are set. status: one of Available, In Workshop, Sold, Coming soon (or leave the placeholder). Photos: leave photo empty to show the placeholder car drawing (no people). demo: optional id of a demo video for that car.",
+  "trust": ["Honest descriptions", "PPSR check details on request", "{{TRUST_SIGNAL}}"],
+  "statuses": ["Available", "In Workshop", "Sold", "Coming soon"],
+  "cars": [
+    {"id": "car-1", "title": "{{CAR_1_NAME}}", "make": "{{CAR_1_MAKE}}", "details": "{{CAR_1_DETAILS}}", "price": "{{PRICE}}", "status": "{{CAR_1_STATUS}}", "story": "{{CAR_1_STORY}}", "photo": "", "demo": ""},
+    {"id": "car-2", "title": "{{CAR_2_NAME}}", "make": "{{CAR_2_MAKE}}", "details": "{{CAR_2_DETAILS}}", "price": "{{PRICE}}", "status": "{{CAR_2_STATUS}}", "story": "{{CAR_2_STORY}}", "photo": "", "demo": ""},
+    {"id": "car-3", "title": "{{CAR_3_NAME}}", "make": "{{CAR_3_MAKE}}", "details": "{{CAR_3_DETAILS}}", "price": "{{PRICE}}", "status": "{{CAR_3_STATUS}}", "story": "{{CAR_3_STORY}}", "photo": "", "demo": ""}
+  ]
+}

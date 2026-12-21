@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170" role="img" aria-label="Illustration of a hatchback car and a toolbox">
+  <ellipse cx="180" cy="150" rx="160" ry="10" fill="#1A1509"/>
+  <ellipse cx="180" cy="150" rx="160" ry="10" fill="none" stroke="#C9A24E" stroke-width="1.5" opacity="0.8"/>
+  <path d="M40 118 L52 84 Q60 62 90 60 L210 58 Q236 58 252 80 L276 104 Q300 106 304 122 L304 132 L40 132 Z" fill="#C0C5CC"/>
+  <path d="M92 68 L150 66 L150 92 L78 92 Z" fill="#E6E8EA"/>
+  <path d="M158 66 L206 66 Q224 68 236 90 L158 92 Z" fill="#E6E8EA"/>
+  <rect x="40" y="112" width="264" height="8" fill="#E6E8EA"/>
+  <circle cx="92" cy="132" r="20" fill="#3A3F44"/><circle cx="92" cy="132" r="9" fill="#C0C5CC"/>
+  <circle cx="256" cy="132" r="20" fill="#3A3F44"/><circle cx="256" cy="132" r="9" fill="#C0C5CC"/>
+  <circle cx="296" cy="116" r="4" fill="#E6E8EA"/>
+  <rect x="300" y="104" width="46" height="30" rx="5" fill="#A8843A"/><rect x="316" y="96" width="14" height="10" rx="3" fill="none" stroke="#E6E8EA" stroke-width="4"/>
+  <rect x="300" y="116" width="46" height="5" fill="#E6E8EA"/>
+</svg>
