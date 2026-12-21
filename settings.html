@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0B">
+<title>Settings — The Backroom — Tommy Trunks and Tyres</title>
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+</head>
+<body data-page="settings">
+<header class="top"><div class="top-inner">
+  <a class="brand" href="dashboard.html"><img class="logo-slot logo-img" data-logo="filled" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"><span class="brand-name" aria-hidden="true">Tommy Trunks<br>and Tyres<small>The Backroom</small></span></a>
+  <button type="button" class="btn" data-lock>Lock</button>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="car-hunter.html">Car Hunter</a>
+  <a href="coach.html">Coach</a>
+  <a href="thinking.html">Thinking Space</a>
+  <a href="learn.html">Learn &amp; Mindset</a>
+  <a href="step-by-step.html">Step by Step</a>
+  <a href="youtube.html">YouTube Plan</a>
+  <a href="courses.html">Courses Plan</a>
+  <a href="linked.html">All Linked Together</a>
+  <a href="ownership.html">Ownership</a>
+  <a href="guide.html">Guide</a>
+  <a href="settings.html" aria-current="page">Settings</a>
+  <a href="index.html">Public page</a>
+</nav></header>
+<main>
+  <h1>⚙️ Settings</h1>
+  <p class="lead">Make The Backroom suit you. Everything here is saved on this device only.</p>
+  <div id="settingsRoot"></div>
+  <section class="card" id="apiPlug" aria-labelledby="plugTitle">
+    <h2 id="plugTitle">🔌 Connect your ChatGPT <span class="pill">Optional</span></h2>
+    <p>Paste your own OpenAI API key to chat with ChatGPT right here on this page. This is optional. Your Coach works free without it.</p>
+    <label for="plugKey">Your OpenAI API key</label>
+    <input id="plugKey" type="password" autocomplete="off" spellcheck="false" placeholder="Paste your OpenAI API key here">
+    <div class="row plug-buttons">
+      <button type="button" class="btn primary" id="plugSave">Save</button>
+      <button type="button" class="btn" id="plugTest">Test</button>
+      <button type="button" class="btn" id="plugClear">Clear</button>
+    </div>
+    <p id="plugStatus" class="note" role="status" aria-live="polite"></p>
+    <details class="plug-help"><summary>How do I get an OpenAI API key?</summary>
+      <ol>
+        <li>Go to <strong>platform.openai.com</strong> and sign in or make an account.</li>
+        <li>Open <strong>API keys</strong> and tap <strong>Create new secret key</strong>.</li>
+        <li>Copy the key straight away. OpenAI only shows it once.</li>
+        <li>Come back here, paste it in the box and tap <strong>Save</strong>, then <strong>Test</strong>.</li>
+        <li>Using the API is paid separately from ChatGPT Plus. Check OpenAI's pricing before you start.</li>
+      </ol>
+      <p><strong>Never share your key</strong> with anyone, and never paste it into a message, email or post. Anyone with your key can use your account. Your key is saved only in this browser on this device, and it is only sent to OpenAI when you tap Test or Send.</p>
+    </details>
+    <h3>Chat with ChatGPT</h3>
+    <div class="chat" id="plugChat" aria-live="polite"></div>
+    <form id="plugForm" class="chatbar">
+      <label for="plugMsg" class="hidden">Your message</label>
+      <textarea id="plugMsg" placeholder="Type your message…"></textarea>
+      <button class="btn primary" type="submit">Send</button>
+    </form>
+  </section>
+  </main>
+<footer><p class="footer-brand">Tommy Trunks and Tyres · tommytrunksandtyres.com</p></footer>
+<script src="js/common.js"></script>
+<script src="js/tomkey.js"></script>
+<script src="js/bgtrack.js"></script>
+<script src="js/apikey.js"></script>
+<script>document.addEventListener("DOMContentLoaded",()=>{TTT.guard();});</script>
+<script src="js/hd.js"></script>
+<script src="js/gptpack.js"></script>
+<script src="js/backroom.js"></script>
+</body>
+</html>

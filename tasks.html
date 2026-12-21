@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Backroom · Today's tasks</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+<link rel="stylesheet" href="task-style.css">
+</head>
+<body data-page="tasks">
+<div class="staging-banner"><strong>The Backroom.</strong> Private to Tommy.</div>
+<header class="top"><div class="top-inner">
+  <a class="brand" href="tasks.html"><img class="logo-slot logo-img" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"></a>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="tasks.html">Today's tasks</a>
+  <a href="tasks-completed.html">Tasks completed</a>
+  <a href="three-streams.html">Three streams</a>
+  <a href="connect-chatgpt.html">Connect ChatGPT</a>
+  <a href="dashboard.html">Backroom</a>
+</nav>
+</header>
+<div class="page-intro card">
+  <h1>Today's tasks</h1>
+  <p>Hi Tommy. Choose one task. One small step is enough.</p>
+  <p class="note"><strong>Do something every day.</strong> Try to do something towards this course every day, even if it is just a couple of pages. This is slow work. If it does not look like much, please do not feel that you are not achieving anything. At the beginning it can look like very little. Those small steps are how you master it, bit by bit.</p>
+  <nav class="pages">
+    <a href="tasks.html">Today's tasks</a>
+    <a href="tasks-completed.html">Tasks completed</a>
+    <a href="three-streams.html">Three streams</a>
+  </nav>
+  <div class="legend">
+    <div><span id="lo"></span> Orange desktop computer: website build</div>
+    <div><span id="lt"></span> TNT with dynamite: Tommy Trunks and Tyres, read as website contents. Pairing to check.</div>
+    <div><span id="lb"></span> Little blue square: business</div>
+  </div>
+</div>
+<main id="list"></main>
+<footer>
+  <p class="warn">The jobs completed page has the words "You're doing well", a button to hear them, a prompt to copy, and a button that opens ChatGPT. A paid API connection is not built. No API key is on this draft.</p>
+</footer>
+<script src="symbols.js"></script>
+<script>
+document.getElementById("lo").innerHTML = SYMBOLS.orange;
+document.getElementById("lt").innerHTML = SYMBOLS.tnt;
+document.getElementById("lb").innerHTML = SYMBOLS.blue;
+const list = document.getElementById("list");
+function render() {
+  const done = loadDone();
+  const doneIds = new Set(done.map(x => x.id));
+  list.innerHTML = "";
+  TASKS.forEach(task => {
+    const el = document.createElement("article");
+    el.className = "card" + (task.symbols.length > 1 ? " cross" : "");
+    const finished = doneIds.has(task.id);
+    el.innerHTML = '<div class="top">' + marks(task.symbols) + '<div><div class="title">' + task.title + '</div><div class="from">' + task.from + '</div></div></div><p>' + task.why + '</p>';
+    const b = document.createElement("button");
+    if (finished) {
+      b.textContent = "Completed";
+      b.className = "done";
+      b.disabled = true;
+    } else {
+      b.textContent = "I finished this";
+      b.className = "primary";
+      b.addEventListener("click", () => {
+        const next = loadDone();
+        if (!next.some(x => x.id === task.id)) {
+          next.push({ id: task.id, at: new Date().toISOString() });
+          saveDone(next);
+        }
+        render();
+      });
+    }
+    el.appendChild(b);
+    list.appendChild(el);
+  });
+}
+render();
+</script>
+<script src="js/common.js"></script>
+<script>if (window.TTT) TTT.guard();</script>
+</body>
+</html>

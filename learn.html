@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0B">
+<title>Learn & Mindset — Tommy Trunks and Tyres</title>
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+</head>
+<body data-page="learn">
+<header class="top"><div class="top-inner">
+  <a class="brand" href="dashboard.html"><img class="logo-slot logo-img" data-logo="filled" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"><span class="brand-name" aria-hidden="true">Tommy Trunks<br>and Tyres<small>The Backroom</small></span></a>
+  <button type="button" class="btn" data-lock>Lock</button>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="car-hunter.html">Car Hunter</a>
+  <a href="coach.html">Coach</a>
+  <a href="thinking.html">Thinking Space</a>
+  <a href="learn.html" aria-current="page">Learn &amp; Mindset</a>
+  <a href="step-by-step.html">Step by Step</a>
+  <a href="youtube.html">YouTube Plan</a>
+  <a href="courses.html">Courses Plan</a>
+  <a href="linked.html">All Linked Together</a>
+  <a href="ownership.html">Ownership</a>
+  <a href="guide.html">Guide</a>
+  <a href="settings.html">Settings</a>
+  <a href="index.html">Public page</a>
+</nav></header>
+<main id="learnRoot">
+  <h1>🎧 Learn &amp; Mindset</h1>
+
+  <section class="card gold" aria-labelledby="nudgeTitle">
+    <h2 id="nudgeTitle">☀️ Daily nudge</h2>
+    <p class="nudge" id="nudgeText">What are you up to today? Why are you doing this? Driving somewhere? Put an audiobook on and let it uplift you.</p>
+  </section>
+
+  <section class="card" id="negotiation">
+    <h2 id="negHeading">Negotiation: a lower price, with the seller still feeling fairly treated</h2>
+    <div class="editable" data-editable="learn.negotiation">
+      <span class="pill lk" id="negStatus">LoreKeeper to supply negotiation tips</span>
+      <p id="negIntro" style="margin-top:8px"></p>
+      <ul id="negTips"></ul>
+      <div id="negSources"></div>
+    </div>
+    <p class="note" style="margin-top:10px">Ask ChatGPT:</p>
+    <pre class="prompt" id="negPrompt"></pre>
+    <button type="button" class="btn" data-copy="negPrompt">📋 Copy prompt for ChatGPT</button>
+  </section>
+
+  <section class="card" id="demand">
+    <h2 id="demHeading">Which cars sell well</h2>
+    <div class="editable" data-editable="learn.demand">
+      <span class="pill lk" id="demStatus">LoreKeeper to supply car-demand research</span>
+      <p id="demIntro" style="margin-top:8px"></p>
+      <ul id="demPoints"></ul>
+      <div id="demandExtra"></div>
+      <div id="demandSources"></div>
+    </div>
+  </section>
+
+  <section id="audiobooks">
+    <h2>Audiobooks &amp; positive thinking</h2>
+    <p class="note" id="audioNote"></p>
+    <div id="audioList"></div>
+  </section>
+
+  <section id="similar">
+    <h2 id="similarHeading">More uplifting audiobooks</h2>
+    <div id="similarList"></div>
+  </section>
+  <section class="card" id="pwLessonLink"><h2>🔑 Build your password pattern</h2><p>Make a memorable pattern with a different password for every account.</p><a class="btn" href="password-pattern.html">Open the lesson</a></section>
+</main>
+<footer><p class="footer-brand">Tommy Trunks and Tyres · tommytrunksandtyres.com</p><p class="note">Negotiation and car-demand sections are placeholders for LoreKeeper.</p></footer>
+<script src="js/common.js"></script>
+<script src="js/tomkey.js"></script>
+<script src="js/bgtrack.js"></script>
+<script src="js/learn.js"></script>
+<script src="js/hd.js"></script>
+<script src="js/gptpack.js"></script>
+<script src="js/backroom.js"></script>
+</body>
+</html>

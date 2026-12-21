@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Backroom · Three streams</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+<link rel="stylesheet" href="task-style.css">
+</head>
+<body data-page="tasks">
+<div class="staging-banner"><strong>The Backroom.</strong> Private to Tommy.</div>
+<header class="top"><div class="top-inner">
+  <a class="brand" href="tasks.html"><img class="logo-slot logo-img" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"></a>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="tasks.html">Today's tasks</a>
+  <a href="tasks-completed.html">Tasks completed</a>
+  <a href="three-streams.html">Three streams</a>
+  <a href="connect-chatgpt.html">Connect ChatGPT</a>
+  <a href="dashboard.html">Backroom</a>
+</nav>
+</header>
+<div class="page-intro card">
+  <h1>The three streams</h1>
+  <p>Each stream shows its emblem, then one dot for each lesson that belongs to that stream in the course, and says what is completed.</p>
+  <nav class="pages">
+    <a href="tasks.html">Today's tasks</a>
+    <a href="tasks-completed.html">Tasks completed</a>
+    <a href="three-streams.html">Three streams</a>
+  </nav>
+  <div class="legend">
+    <div><span id="lo"></span> Little orange desktop computer: website build</div>
+    <div><span id="lt"></span> TNT with a little dynamite: Tommy Trunks and Tyres, read as website contents. Pairing to check.</div>
+    <div><span id="lb"></span> Little blue square: business</div>
+  </div>
+  <p class="note">Pairing to check: TNT as website contents is for him to check. Thread 2, Using the website, is under website contents only as a proposal to check.</p>
+</div>
+<main id="streams"></main>
+<footer>
+  <p class="warn">A paid ChatGPT API connection is not built. No API key is on this draft. The jobs completed page has a prompt to copy and a button that opens ChatGPT.</p>
+</footer>
+<script src="symbols.js"></script>
+<script>
+document.getElementById("lo").innerHTML = SYMBOLS.orange;
+document.getElementById("lt").innerHTML = SYMBOLS.tnt;
+document.getElementById("lb").innerHTML = SYMBOLS.blue;
+const streams = [
+  { key: "orange", name: "Website build", symbol: "orange" },
+  { key: "tnt", name: "Website contents", symbol: "tnt" },
+  { key: "blue", name: "Business", symbol: "blue" }
+];
+const root = document.getElementById("streams");
+function render() {
+  const doneIds = new Set(loadDone().map(x => x.id));
+  root.innerHTML = "";
+  streams.forEach(stream => {
+    const lessons = COURSE.filter(t => t.symbols.includes(stream.key));
+    const finished = lessons.filter(t => doneIds.has(t.id));
+    const box = document.createElement("section");
+    box.className = "stream";
+    const dots = lessons.map(t => '<span class="dot' + (doneIds.has(t.id) ? " on" : "") + '" title="' + t.from + ": " + t.title.replace(/"/g, "") + '"></span>').join("");
+    let explain;
+    if (!finished.length) explain = "Nothing in this stream is marked completed yet.";
+    else explain = "Completed: " + finished.map(t => t.title).join("; ") + ".";
+    const rows = lessons.map(t => {
+      const done = doneIds.has(t.id);
+      return '<li class="lesson' + (t.symbols.length > 1 ? " cross" : "") + '"><div class="top">' + marks(t.symbols) +
+        '<div><div class="title">' + t.title + '</div><div class="from">' + t.from + (done ? " · completed" : "") + '</div></div></div>' +
+        '<button type="button" data-id="' + t.id + '"' + (done ? ' class="done" disabled' : ' class="primary"') + '>' + (done ? "Completed" : "I finished this") + "</button></li>";
+    }).join("");
+    box.innerHTML = '<h2 class="top">' + marks([stream.symbol]) + " " + stream.name + "</h2>" +
+      '<div class="dots">' + dots + "</div>" +
+      "<p>" + lessons.length + " lessons in this stream. " + finished.length + " of " + lessons.length + " are completed.</p>" +
+      "<p>" + explain + "</p>" +
+      '<ol class="lessons">' + rows + "</ol>";
+    root.appendChild(box);
+  });
+  root.querySelectorAll("button[data-id]").forEach(b => {
+    b.addEventListener("click", () => {
+      const next = loadDone();
+      if (!next.some(x => x.id === b.dataset.id)) {
+        next.push({ id: b.dataset.id, at: new Date().toISOString() });
+        saveDone(next);
+      }
+      render();
+    });
+  });
+}
+render();
+</script>
+<script src="js/common.js"></script>
+<script>if (window.TTT) TTT.guard();</script>
+</body>
+</html>

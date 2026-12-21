@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0B">
+<title>Sign-in preview — Tommy Trunks and Tyres</title>
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+</head>
+<body data-page="public">
+<header class="top"><div class="top-inner">
+  <a class="brand" href="index.html"><img class="logo-slot logo-img" data-logo="filled" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"><span class="brand-name" aria-hidden="true">Tommy Trunks<br>and Tyres<small>Used cars, fixed up right</small></span></a>
+  <a class="btn" href="enter.html">Enter code</a>
+</div></header>
+<main>
+  <h1>Sign in</h1>
+  <p><span class="pill">Mock only — staging</span></p>
+  <p class="lead">This is a practice sign-in screen. Nothing you type here is saved, logged or sent.</p>
+
+  <section class="card" id="signinFlow" aria-labelledby="sfTitle">
+    <h2 id="sfTitle">👋 Getting started, step by step</h2>
+    <p>G'day Tommy. Here's how signing in works, one small step at a time. Take it easy, there's no rush.</p>
+    <ol class="steps-guide">
+      <li><strong>Have a look around.</strong> The front page, cars and welcome pages are open to you any time.</li>
+      <li><strong>Practise signing in here.</strong> This is a practice screen. Type any pretend email and password to see how it feels. Nothing you type is saved, logged or sent.</li>
+      <li><strong>Open The Backroom.</strong> Tap <strong>Enter code</strong>. The first time, you choose a code and type it twice. Next time, just type your code.</li>
+      <li><strong>Forgot your code?</strong> No worries. Use <strong>Forgot / reset staging code</strong> on the Enter code screen and choose a new one.</li>
+      <li><strong>Later on:</strong> when the site goes live, a real sign-in can be set up. Until then this practice screen stays a mock, and no real passwords are stored.</li>
+    </ol>
+  </section>
+  <section class="card" id="signinStep">
+    <h2>Step 1 · Your details</h2>
+    <form id="signinForm" autocomplete="off" novalidate>
+      <label for="siEmail">Email</label>
+      <p class="note">This is where you type the email you used when the account was set up.</p>
+      <input id="siEmail" type="email" autocomplete="off">
+      <label for="siPass">Password</label>
+      <p class="note">This is where you type your password. The dots keep it private on screen.</p>
+      <input id="siPass" type="password" autocomplete="off">
+      <div style="margin-top:13px"><button class="btn primary big" type="submit">Sign in</button></div>
+    </form>
+    <div style="margin-top:13px"><button type="button" class="btn big" id="forgotBtn">Forgot password?</button></div>
+    <p id="signinMsg" class="note" role="status" style="margin-top:13px"></p>
+  </section>
+
+  <section class="card hidden" id="forgotStep">
+    <h2>Forgot password?</h2>
+    <p>No worries. On a real sign-in, we'd email you a reset link. You'd open the email, tap the link, and choose a new password.</p>
+    <p class="note">This is a mock, so no email is sent.</p>
+    <button type="button" class="btn big" id="forgotBack">← Back to sign in</button>
+    <p id="forgotMsg" class="note" role="status" style="margin-top:13px">Mock: we'd email you a reset link.</p>
+  </section>
+
+  <section class="card">
+    <h2>The Backroom code</h2>
+    <p>For now, The Backroom uses the staging code screen.</p>
+    <a class="btn big" href="enter.html">Go to Enter code</a>
+  </section>
+</main>
+<footer><p class="footer-brand">Tommy Trunks and Tyres · tommytrunksandtyres.com</p></footer>
+<script src="js/common.js"></script>
+<script src="js/tomkey.js"></script>
+<script src="js/bgtrack.js"></script>
+<script src="js/signin.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+{
+  "_note": "Public front-page content: How to fix it guides, demo video slots and the Family of sites hub.",
+  "guides": [
+    {
+      "id": "wipers",
+      "icon": "🌧️",
+      "title": "Replacing wiper blades",
+      "text": "Old blades leave streaks. Most blades clip off and a new pair clips on in a couple of minutes.",
+      "tip": "Check your car manual for the right blade size.",
+      "part": "Wipers",
+      "verb": "Replace",
+      "car": "{{GUIDE_CAR}}",
+      "baseTitle": "Replacing wiper blades",
+      "lines": [
+        3,
+        5
+      ],
+      "lineWhy": "A quick hands-on job you can try and adjust."
+    },
+    {
+      "id": "tread",
+      "icon": "🪙",
+      "title": "Checking tyre tread with a 20-cent coin",
+      "text": "Put a 20-cent coin into the tread grooves. If you can see all of the platypus side, the tread may be getting low.",
+      "tip": "Check a few spots across each tyre.",
+      "part": "Tyres",
+      "verb": "Check",
+      "car": "{{GUIDE_CAR}}",
+      "baseTitle": "Checking tyre tread with a 20-cent coin",
+      "lines": [
+        1,
+        4
+      ],
+      "lineWhy": "A clear, repeatable check to research first."
+    },
+    {
+      "id": "tyre-date",
+      "icon": "📅",
+      "title": "Reading tyre date codes",
+      "text": "A four-digit code on the tyre wall shows the week and year it was made, for example 2319 means week 23 of 2019.",
+      "tip": "Older tyres can harden even if the tread looks fine.",
+      "part": "Tyres",
+      "verb": "Read",
+      "car": "{{GUIDE_CAR}}",
+      "baseTitle": "Reading tyre date codes",
+      "lines": [
+        1,
+        5
+      ],
+      "lineWhy": "Details and codes worth looking up carefully."
+    },
+    {
+      "id": "oil",
+      "icon": "🛢️",
+      "title": "Checking engine oil",
+      "text": "With the engine off and the car on level ground, pull out the dipstick, wipe it, put it back and check the level.",
+      "tip": "Use the oil type listed in your manual.",
+      "part": "Oil",
+      "verb": "Check",
+      "car": "{{GUIDE_CAR}}",
+      "baseTitle": "Checking engine oil",
+      "lines": [
+        1,
+        3
+      ],
+      "lineWhy": "A practical check you learn by doing."
+    },
+    {
+      "id": "headlights",
+      "icon": "💡",
+      "title": "Restoring cloudy headlights",
+      "text": "Cloudy plastic lenses can often be cleaned up with a headlight restoration kit, which helps you see at night.",
+      "tip": "Follow the kit instructions and mask the paint around the lens.",
+      "part": "Lights",
+      "verb": "Fix",
+      "car": "{{GUIDE_CAR}}",
+      "baseTitle": "Restoring cloudy headlights",
+      "lines": [
+        3,
+        5
+      ],
+      "lineWhy": "A visible before-and-after result."
+    },
+    {
+      "id": "battery",
+      "icon": "🔋",
+      "title": "Jump-starting with jumper leads",
+      "text": "A flat battery can often be started with jumper leads and another car, if the leads are connected in the right order.",
+      "tip": "Read both manuals first. If unsure, call a roadside service.",
+      "part": "Battery",
+      "verb": "Fix",
+      "car": "{{GUIDE_CAR}}",
+      "baseTitle": "Jump-starting with jumper leads",
+      "lines": [
+        4,
+        6
+      ],
+      "lineWhy": "A careful, step-by-step job where safety matters."
+    }
+  ],
+  "demos": [
+    {
+      "id": "demo-1",
+      "title": "{{DEMO_1_TITLE}}",
+      "videoId": "{{YOUTUBE_VIDEO_ID}}",
+      "length": "{{DEMO_1_LENGTH}}",
+      "steps": "Step by step"
+    },
+    {
+      "id": "demo-2",
+      "title": "{{DEMO_2_TITLE}}",
+      "videoId": "{{YOUTUBE_VIDEO_ID}}",
+      "length": "{{DEMO_2_LENGTH}}",
+      "steps": "Step by step"
+    },
+    {
+      "id": "demo-3",
+      "title": "{{DEMO_3_TITLE}}",
+      "videoId": "{{YOUTUBE_VIDEO_ID}}",
+      "length": "{{DEMO_3_LENGTH}}",
+      "steps": "Step by step"
+    }
+  ],
+  "family": [
+    {
+      "domain": "tommytrunksandtyres.com",
+      "purpose": "{{PURPOSE_TOMMYTRUNKSANDTYRES_COM}}"
+    },
+    {
+      "domain": "tomtnt.com",
+      "purpose": "{{PURPOSE_TOMTNT_COM}}"
+    },
+    {
+      "domain": "tommytrunksandtyresteaches.com",
+      "purpose": "{{PURPOSE_TOMMYTRUNKSANDTYRESTEACHES_COM}}"
+    },
+    {
+      "domain": "tomtntt.com",
+      "purpose": "{{PURPOSE_TOMTNTT_COM}}"
+    },
+    {
+      "domain": "tomtnt.app",
+      "purpose": "{{PURPOSE_TOMTNT_APP}}"
+    },
+    {
+      "domain": "tomtntt.app",
+      "purpose": "{{PURPOSE_TOMTNTT_APP}}"
+    }
+  ]
+}
