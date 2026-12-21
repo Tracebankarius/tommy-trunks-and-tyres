@@ -1,0 +1,33 @@
+def emblem(ink, field, lid=None, sheen=False, band=True, lines=True):
+    """ink = line/metal colour; field = colour of badge disc/band"""
+    o=[]
+    metal = 'url(#sheen)' if sheen else ink
+    if band:
+        o.append(f'<circle r="{R_OUT}" fill="{metal}"/>')
+        o.append(f'<circle r="{R_IN}" fill="{field}"/>')
+    # 3 Metatron lines, visible only in the ring gap between the outer cube and the band:
+    # horizontal through centre (2 segments) + the vertical pair at x = +/-21
+    if lines:
+        g=HO+SW_CUBE/2
+        seg=[f'<line x1="{-R_IN}" y1="0" x2="{-g}" y2="0"/>', f'<line x1="{g}" y1="0" x2="{R_IN}" y2="0"/>']
+        for x in (-21.0,21.0):
+            seg.append(f'<line x1="{x}" y1="{-R_IN}" x2="{x}" y2="{R_IN}"/>')
+        o.append(f'<g clip-path="url(#gap)" stroke="{ink}" stroke-width="2" opacity="0.75">'+''.join(seg)+'</g>')
+    # tesseract: outer cube
+    o.append(f'<rect x="{-HO}" y="{-HO}" width="{2*HO}" height="{2*HO}" fill="{field}" stroke="{ink}" stroke-width="{SW_CUBE}"/>')
+    # corner joins
+    J=[]
+    for sx in (-1,1):
+        for sy in (-1,1):
+            J.append(f'<line x1="{sx*HO}" y1="{sy*HO}" x2="{sx*HI:.3f}" y2="{sy*HI:.3f}"/>')
+    o.append(f'<g stroke="{ink}" stroke-width="{SW_JOIN}">'+''.join(J)+'</g>')
+    # inner cube = trunk, with lid seam across the middle
+    o.append(f'<rect x="{-HI:.3f}" y="{-HI:.3f}" width="{2*HI:.3f}" height="{2*HI:.3f}" fill="{field}" stroke="{ink}" stroke-width="{SW_CUBE}"/>')
+    o.append(f'<line x1="{-HI+SW_CUBE/2:.3f}" y1="0" x2="{HI-SW_CUBE/2:.3f}" y2="0" stroke="{ink}" stroke-width="3"/>')
+    # trunk handle / lock plate, centred on lid seam
+    hw=16.0; hh=7.0
+    o.append(f'<rect x="{-hw/2}" y="{-hh/2}" width="{hw}" height="{hh}" rx="2" fill="{field}" stroke="{ink}" stroke-width="2.4"/>')
+    return ''.join(o)
+
+DEFS_BASE=(f'<clipPath id="gap"><path clip-rule="evenodd" d="M{-R_IN} 0a{R_IN} {R_IN} 0 1 0 {2*R_IN} 0a{R_IN} {R_IN} 0 1 0 {-2*R_IN} 0Z '
+           f'M{-HO-SW_CUBE/2} {-HO-SW_CUBE/2}h{2*HO+SW_CUBE}v{2*HO+SW_CUBE}h{-2*HO-SW_CUBE}Z"/></clipPath>')

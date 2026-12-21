@@ -1,0 +1,52 @@
+{
+  "_note": "EDITABLE extra steps for Today's Three, added after the business checklist and the YouTube setup steps. Social setup steps.",
+  "steps": [
+    {
+      "id": "soc-facebook",
+      "group": "Social setup",
+      "title": "Set up a Facebook Page for the business",
+      "plain": "Make a Facebook Page for Tommy Trunks and Tyres",
+      "why": "A Facebook Page gives the business a public home on Facebook, where people can find you and message you.",
+      "how": [
+        "Follow the Facebook Page steps on the Step by Step page.",
+        "Add the logo, a short bio and tommytrunksandtyres.com."
+      ],
+      "link": "step-by-step.html#facebook"
+    },
+    {
+      "id": "soc-instagram",
+      "group": "Social setup",
+      "title": "Set up Instagram for the business",
+      "plain": "Make an Instagram account for the business",
+      "why": "Instagram is good for photos of cars before and after you fix them, and it can be linked to the Facebook Page.",
+      "how": [
+        "Create an Instagram account for the business — UNVERIFIED setup details.",
+        "Connect it to the Facebook Page in Meta Business Suite (see All Linked Together)."
+      ],
+      "link": "linked.html"
+    },
+    {
+      "id": "soc-snapchat",
+      "group": "Social setup",
+      "title": "Set up Snapchat for the business",
+      "plain": "Make a Snapchat account for the business",
+      "why": "Short snaps of cars you're working on can show people what you do. (Snapchat was chosen from a voice message and may be the wrong platform.)",
+      "how": [
+        "Follow the Snapchat steps on the Step by Step page."
+      ],
+      "link": "step-by-step.html#snapchat"
+    },
+    {
+      "id": "soc-linked",
+      "group": "Social setup",
+      "title": "Link everything together",
+      "plain": "Link your website and socials to each other",
+      "why": "When every page points to the others, people who find you in one place can find you everywhere.",
+      "how": [
+        "Follow the All Linked Together guide.",
+        "Add the social links to the website footer once each account exists."
+      ],
+      "link": "linked.html"
+    }
+  ]
+}
