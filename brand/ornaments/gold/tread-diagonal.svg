@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1D68A"/><stop offset=".5" stop-color="#C9A24E"/><stop offset="1" stop-color="#9A7528"/></linearGradient>
+<pattern id="t" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+<rect width="12" height="12" fill="none"/>
+<path d="M0 2 L8 6 L0 10 Z" fill="url(#g)"/>
+<path d="M12 2 L4 6 L12 10 Z" fill="url(#g)" opacity=".7"/>
+</pattern>
+<linearGradient id="fade" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="m"><rect width="120" height="120" fill="url(#fade)"/></mask>
+</defs>
+<g mask="url(#m)">
+<polygon points="120,40 120,120 40,120" fill="url(#t)"/>
+<line x1="120" y1="34" x2="34" y2="120" stroke="url(#g)" stroke-width="1.5"/>
+<line x1="120" y1="112" x2="112" y2="120" stroke="url(#g)" stroke-width="1"/>
+</g>
+</svg>
