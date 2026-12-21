@@ -1,0 +1,138 @@
+/* ===== Palette v4: British racing green (hero), deep steel blue (supporting), polished silver (accents and lines), graphite grey, mist grey.
+   Simple, elegant, striking. Colours and motifs only; layout, spacing, content and features unchanged. ===== */
+:root{
+  --racing-green:#004225;  /* British racing green: hero colour and page base */
+  --steel-blue:#1F3A5F;    /* deep steel blue: supporting colour */
+  --silver:#C0C5CC;        /* polished silver: accents, rules, borders, lines */
+  --graphite:#3A3F44;      /* graphite grey: raised surfaces, inputs */
+  --mist:#E6E8EA;          /* mist grey: text */
+  --bg:#004225; --surface:#3A3F44; --surface2:#3A3F44; --line:#C0C5CC;
+  --text:#E6E8EA; --muted:#C0C5CC; --cream:#E6E8EA;
+  --silver-mid:#C0C5CC; --silver-dark:#C0C5CC; --silver-ink:#004225;
+  --deep-blue:#1F3A5F; --blue-light:#C0C5CC;
+  --gold:var(--silver); --gold-ink:var(--silver-ink);
+  --green:#E6E8EA; --amber:var(--silver); --red:#E6E8EA; --blue:var(--silver);
+  --sand:var(--silver); --stone:var(--silver); --sage:var(--mist); --slate:var(--silver);
+  /* tasteful metallic sheen built only from polished silver and mist grey */
+  --silver-metal:linear-gradient(135deg,#C0C5CC 0%,#E6E8EA 38%,#C0C5CC 62%,#E6E8EA 100%);
+  --silver-line:linear-gradient(90deg,transparent,#C0C5CC 15%,#E6E8EA 50%,#C0C5CC 85%,transparent);
+}
+body{background:var(--bg); color:var(--text)}
+a{color:var(--silver); text-decoration-color:var(--silver)}
+.staging-banner{background:var(--steel-blue);color:var(--mist);border-bottom-color:var(--silver)}
+.staging-banner strong{color:var(--mist)}
+header.top{background:var(--racing-green);border-bottom:1px solid transparent;border-image:var(--silver-line) 1}
+header.top::after{background:var(--silver-line);opacity:.9}
+.brand small{color:var(--silver)}
+/* {{LOGO}} slot: the brand logo family is being made separately */
+.brand .logo-slot{font-size:10px;overflow:hidden;white-space:nowrap;flex:none;display:inline-flex;align-items:center;justify-content:center;width:55px;height:40px;border:1px dashed var(--silver);border-radius:8px;background:var(--steel-blue);color:var(--mist);font-size:11px;font-weight:700;letter-spacing:.02em;line-height:1}
+nav.owner{background:var(--racing-green);border-bottom-color:var(--silver)}
+nav.owner a{background:var(--graphite);border-color:var(--silver);color:var(--mist)}
+nav.owner a[aria-current=page]{background:var(--silver-metal);color:var(--racing-green);border-color:var(--mist)}
+h1,h2,h3{color:var(--mist)}
+.lead{color:var(--mist)}
+.card{background:var(--graphite);border-color:var(--silver)}
+.card.gold{border-color:var(--silver);background:var(--graphite)}
+.btn,button,.button{background:var(--graphite);border-color:var(--silver);color:var(--mist)}
+.btn.primary,button.primary{background:var(--silver-metal);color:var(--racing-green);border-color:var(--mist);box-shadow:inset 0 1px 0 rgba(230,232,234,.7), inset 0 -1px 0 rgba(0,66,37,.25)}
+.btn.danger{color:var(--mist);border-color:var(--silver)}
+.tutorial-btn{border-color:var(--silver);color:var(--silver)}
+.cta-block{background:var(--steel-blue);color:var(--mist);border:1px solid var(--silver)}
+.cta-block .btn{background:var(--silver-metal);color:var(--racing-green);border-color:var(--mist)}
+.pill{border-color:var(--silver);color:var(--mist);background:var(--steel-blue)}
+.pill.lk{border-color:var(--silver);color:var(--mist);background:var(--steel-blue)}
+input,textarea,select{border-color:var(--silver);background:var(--graphite);color:var(--mist)}
+input::placeholder,textarea::placeholder{color:var(--silver)}
+.tick{border-color:var(--silver);background:var(--graphite)}
+.tick .box{border-color:var(--silver)}
+.tick input:checked + .box{background:var(--silver);border-color:var(--silver);color:var(--racing-green)}
+.progress{background:var(--racing-green);border-color:var(--silver)}
+.progress>div{background:var(--silver-metal)}
+.why{background:var(--steel-blue);border-left-color:var(--silver)}
+summary{color:var(--silver)}
+.editable{border-color:var(--silver);background:var(--steel-blue)}
+pre.prompt{background:var(--racing-green);border-color:var(--silver);color:var(--mist)}
+.callred{border-color:var(--silver);background:var(--graphite)}
+.s-good{background:var(--racing-green);color:var(--mist)}.s-mid{background:var(--steel-blue);color:var(--mist)}.s-low{background:var(--graphite);color:var(--mist)}
+.profit-pos{color:var(--mist)}
+.tag{background:var(--steel-blue);border-color:var(--silver);color:var(--mist)}
+footer{border-top:1px solid transparent;border-image:var(--silver-line) 1;color:var(--silver)}
+.demo-banner{background:var(--steel-blue);color:var(--mist);border-color:var(--silver)}
+.choice.sel{border-color:var(--silver);box-shadow:0 0 0 2px var(--silver) inset}
+.rec{background:var(--silver);color:var(--racing-green)}
+.msg.coach{background:var(--graphite);border-color:var(--silver)}
+.msg.me{background:var(--steel-blue);border-color:var(--silver)}
+ol.steps-guide>li::before{background:var(--silver-metal);color:var(--racing-green)}
+.cost{color:var(--mist);background:var(--racing-green)}
+.sources a{color:var(--silver)}
+.tut-panel{background:var(--racing-green);border-color:var(--silver)}
+.tut-dots span{background:var(--graphite)}
+.tut-dots span.on{background:var(--silver)}
+.undo-bar{background:var(--graphite);border-color:var(--silver)}
+.lesson{border-bottom-color:var(--silver)}
+.today-item.sel{border-color:var(--silver);box-shadow:0 0 0 2px var(--silver) inset}
+.today-num{background:var(--silver-metal);color:var(--racing-green)}
+.today-q{color:var(--silver)}
+.today-done{color:var(--mist)}
+.today-open{background:var(--racing-green)}
+.today-progress{color:var(--mist)}
+.platform{border-color:var(--silver)}
+.platform>header{background:var(--steel-blue);border-bottom-color:var(--silver)}
+.dbox{border-color:var(--silver);background:var(--graphite)}
+.dbox.hub{border-color:var(--silver);background:var(--steel-blue)}
+.darrow{color:var(--silver)}
+.social-links a,.social-links span{border-color:var(--silver);color:var(--mist);background:var(--steel-blue)}
+.social-links.minor a,.social-links.minor span{border-color:var(--silver);background:transparent;color:var(--silver)}
+.chips label{background:var(--graphite);border-color:var(--silver)}
+.hero-spiral{background:var(--racing-green);border-color:var(--silver)}
+.pub-nav a{background:var(--graphite);border-color:var(--silver)}
+.section-head .kicker{color:var(--silver)}
+.tile{background:var(--graphite);border-color:var(--silver)}
+.photo-slot{background:var(--racing-green);border-bottom-color:var(--silver)}
+.demo-slot{background:var(--steel-blue);border-bottom-color:var(--silver)}
+.demo-slot .play{background:var(--silver-metal);color:var(--racing-green)}
+.price{color:var(--silver)}
+.disclaimer{border-left-color:var(--silver);background:var(--steel-blue);color:var(--mist)}
+.site-card{background:var(--graphite);border-color:var(--silver)}
+.site-card .dom{color:var(--silver)}
+.site-card .purpose{color:var(--mist)}
+.site-card .soon{border-color:var(--silver)}
+.site-card.home{border-color:var(--silver);background:var(--steel-blue)}
+.status.available{background:var(--racing-green);color:var(--mist);border-color:var(--silver)}
+.status.workshop{background:var(--steel-blue);color:var(--mist);border-color:var(--silver)}
+.status.sold{background:var(--graphite);color:var(--mist);border-color:var(--silver)}
+.status.soon{background:var(--steel-blue);color:var(--mist);border-color:var(--silver)}
+.status.unset{background:var(--graphite);color:var(--silver)}
+.trust-row span{background:var(--graphite);border-color:var(--silver);color:var(--mist)}
+.match-count{color:var(--silver)}
+.arm{background:var(--graphite);border-color:var(--silver)}
+.hd-label{color:var(--mist);border-color:var(--silver);background:var(--steel-blue)}
+.profile-badge{color:var(--racing-green);background:var(--silver-metal)}
+.mode-toggle .btn[aria-pressed=true]{background:var(--silver-metal);color:var(--racing-green);border-color:var(--mist)}
+.video-placeholder{background:var(--steel-blue);border-color:var(--silver)}
+.help-check{border-top-color:var(--silver)}
+.example-box{border-color:var(--silver);background:var(--steel-blue)}
+.domain-row{border-bottom-color:var(--silver)}
+.domain-row strong{color:var(--silver)}
+.mockups figcaption{color:var(--silver)}
+:focus-visible{outline-color:var(--silver)}
+
+/* Motifs v4: Metatron's Cube and a tesseract (cube inside a cube) only, as faint line art and milestone icons. Never wallpaper. */
+.hero-spiral .metatron{filter:none;opacity:.06}
+.hero-spiral .spiral-art{filter:none;opacity:.06}
+.motif-divider{background-image:url('../assets/divider-metatron.svg');filter:none;opacity:.55}
+footer::before{background-image:url('../assets/tesseract.svg');filter:none;opacity:.05}
+.milestone img{opacity:.9}
+
+/* Hero art slots: reserved for art to be supplied ({{HERO_ART}}). Fallback shown until then. */
+.hero-art-slot{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--space-4);aspect-ratio:1.618 / 1;margin:var(--space-5) 0;padding:var(--space-5);border:1px solid var(--silver);border-radius:21px;background:var(--steel-blue);overflow:hidden;text-align:center}
+.hero-art-slot::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--silver-line)}
+.hero-art-slot img.fallback{width:min(70%,300px);height:auto;opacity:.95}
+.hero-art-slot .slot-tag{font-size:var(--fs-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mist);border:1px solid var(--silver);border-radius:999px;padding:var(--space-2) var(--space-5)}
+.hero-art-slot .slot-note{font-size:var(--fs-sm);color:var(--mist);margin:0}
+.choice .rec,.choice span.rec{color:var(--racing-green);background:var(--silver)}
+
+/* Header logo: main lockup, silver on racing green (draft logo, pending owner review) */
+.brand .logo-slot.logo-img{display:block;flex:none;width:auto;height:84px;border:0;border-radius:0;background:transparent;padding:0;overflow:visible}
+.brand .brand-name{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media (max-width:480px){.brand .logo-slot.logo-img{height:68px}}

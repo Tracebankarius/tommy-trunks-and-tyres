@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0B">
+<title>Coach — Tommy Trunks and Tyres</title>
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+</head>
+<body data-page="coach">
+<header class="top"><div class="top-inner">
+  <a class="brand" href="dashboard.html"><img class="logo-slot logo-img" data-logo="filled" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"><span class="brand-name" aria-hidden="true">Tommy Trunks<br>and Tyres<small>The Backroom</small></span></a>
+  <button type="button" class="btn" data-lock>Lock</button>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="car-hunter.html">Car Hunter</a>
+  <a href="coach.html" aria-current="page">Coach</a>
+  <a href="thinking.html">Thinking Space</a>
+  <a href="learn.html">Learn &amp; Mindset</a>
+  <a href="step-by-step.html">Step by Step</a>
+  <a href="youtube.html">YouTube Plan</a>
+  <a href="courses.html">Courses Plan</a>
+  <a href="linked.html">All Linked Together</a>
+  <a href="ownership.html">Ownership</a>
+  <a href="guide.html">Guide</a>
+  <a href="settings.html">Settings</a>
+  <a href="index.html">Public page</a>
+</nav></header>
+<main>
+  <h1>🧭 Coach <span class="rec" style="background:var(--gold)">Free — included</span></h1>
+  <p class="lead">A friendly coach that asks one open question at a time and lets you talk things through at your own pace.</p>
+
+  <section class="card gold" id="talkCoach">
+    <h2>🗣️ Talk it through with my Coach</h2>
+    <!-- Custom GPT link placeholder: {{CUSTOM_GPT_URL}} -->
+    <a class="btn primary big" id="talkBtn" href="#gptPack">Make your Coach first</a>
+    <p class="note" style="margin-top:6px">The Coach GPT hasn't been made yet ({{CUSTOM_GPT_URL}}). Follow the setup steps below.</p>
+  </section>
+
+  <section class="card" id="gptPack">
+    <h2>📦 Custom GPT setup pack</h2>
+    <p>Everything needed to make <strong>Tommy Trunks and Tyres Coach</strong> as a Custom GPT in ChatGPT. No API key needed. Cost: the ChatGPT Plus subscription, about <strong>A$29.99/mo</strong> through the App Store or <strong>A$30/mo</strong> on the web.</p>
+    <div class="row">
+      <a class="btn primary" id="downloadPack" href="gpt-pack/tommy-gpt-setup-pack.zip" download>⬇ Download GPT setup pack</a>
+    </div>
+    <details style="margin-top:6px"><summary>Or download the files one by one</summary>
+      <div class="row"><a class="btn" href="gpt-pack/instructions.txt" download>instructions.txt</a><a class="btn" href="gpt-pack/knowledge.md" download>knowledge.md</a><a class="btn" href="gpt-pack/conversation-starters.txt" download>conversation-starters.txt</a><a class="btn" href="gpt-pack/SETUP.md" download>SETUP.md</a></div>
+    </details>
+    <div class="row" style="margin-top:10px"><button type="button" class="btn" id="regenKnowledge">🔄 Regenerate knowledge file from my site</button></div>
+    <p class="note" id="regenMsg" role="status" style="margin-top:6px">Builds a fresh knowledge.md from the site's current content, in your browser. Nothing is sent anywhere.</p>
+    <details style="margin-top:8px" id="setupSteps"><summary>Setup steps</summary>
+      <ol>
+        <li>Open <a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">ChatGPT</a> and sign in.</li>
+        <li>Tap <strong>Explore GPTs</strong>. <span class="pill">UNVERIFIED</span></li>
+        <li>Tap <strong>Create</strong>. <span class="pill">UNVERIFIED</span></li>
+        <li>Open the <strong>Configure</strong> tab. <span class="pill">UNVERIFIED</span></li>
+        <li>Name it <strong>Tommy Trunks and Tyres Coach</strong>.</li>
+        <li>Paste <code>instructions.txt</code> into <strong>Instructions</strong>.</li>
+        <li>Under <strong>Knowledge</strong>, upload <code>knowledge.md</code>.</li>
+        <li>Add the conversation starters from <code>conversation-starters.txt</code>.</li>
+        <li>Set sharing to <strong>Only me</strong>. <span class="pill">UNVERIFIED</span></li>
+        <li>Save, then copy the GPT's link.</li>
+      </ol>
+    </details>
+  </section>
+
+  <section class="card" id="copyProgress">
+    <h2>📋 Copy my progress</h2>
+    <p class="muted">Copies a short summary to paste into ChatGPT: date, checklist ticks, Today's Three, your car candidates with profit, and YouTube and course progress.</p>
+    <label class="row" style="font-weight:600"><input type="checkbox" id="includeNotes" style="width:24px;height:24px;min-height:0"> Include my notes (coach notes and Thinking Space notes)</label>
+    <p class="note">Unticked by default, so your private notes stay out.</p>
+    <label class="row" style="font-weight:600"><input type="checkbox" id="leaveOutDesign" style="width:24px;height:24px;min-height:0"> Leave out my design (My Design fields are included by default)</label>
+    <button type="button" class="btn primary big" id="copyProgressBtn">📋 Copy my progress</button>
+    <details style="margin-top:8px"><summary>Preview the summary</summary><pre class="prompt" id="progressPreview"></pre></details>
+  </section>
+
+  <section class="card" id="chooser">
+    <h2>How do you want to use your Coach?</h2>
+    <button type="button" class="btn choice" id="chooseChatGPT" aria-pressed="false"><strong>Use my ChatGPT <span class="rec">RECOMMENDED</span></strong><span>Make a ChatGPT Project called "Tommy's Coach" and paste in the instructions. Works with your normal ChatGPT.</span></button>
+    <button type="button" class="btn choice" id="chooseApi" aria-pressed="false"><strong>Connect API key (advanced)</strong><span>Chat with the coach inside this site. In staging this is a demo only.</span></button>
+    <details style="margin-top:8px"><summary>What's the difference?</summary>
+      <ul>
+        <li><strong>ChatGPT subscription:</strong> ChatGPT Plus is about <strong>A$29.99/mo</strong> through the App Store (A$30/mo on OpenAI's Australian price list, checked 16–17 Dec 2026). ChatGPT Go is <strong>A$13/mo</strong>. You pay a fixed monthly amount and chat in the ChatGPT app or website.</li>
+        <li><strong>API key:</strong> billed per message, with no fixed monthly fee. The A$ cost per message is <strong>UNVERIFIED — check OpenAI's API pricing</strong>. It needs a bit more technical setup.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section class="card hidden" id="modeChatGPT">
+    <h2>Use my ChatGPT <span class="rec">RECOMMENDED</span></h2>
+    <ol>
+      <li>Open ChatGPT and sign in.</li>
+      <li>Create a new <strong>Project</strong> (or a Custom GPT) and name it <strong>Tommy's Coach</strong>.</li>
+      <li>Copy the coach instructions below with the Copy button.</li>
+      <li>Paste them into the Project's <strong>Instructions</strong> and save.</li>
+      <li>Open the project and say hello. The coach will ask you one question at a time.</li>
+    </ol>
+    <a class="btn primary big" href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">Open ChatGPT ↗</a>
+    <p class="note" style="margin-top:6px">Opens chatgpt.com in a new tab only when you tap it.</p>
+  </section>
+
+  <section class="card" id="instructions">
+    <h2>Coach instructions</h2>
+    <p class="note">Copy these and paste them into your "Tommy's Coach" Project or Custom GPT.</p>
+    <pre class="prompt" id="coachInstructions">Loading instructions…</pre>
+    <button type="button" class="btn primary" data-copy="coachInstructions">📋 Copy coach instructions</button>
+  </section>
+
+  <section class="card hidden" id="modeApi">
+    <h2>Connect API key (advanced) <span class="pill">Demo</span></h2>
+    <div class="demo-banner" role="note">Demo — live version would send messages straight from your phone to OpenAI, never via this site</div>
+    <label for="apiKey">OpenAI API key</label>
+    <input id="apiKey" type="password" autocomplete="off" placeholder="Not needed for the demo">
+    <p class="note">Staging demo: this key is never used, never saved and never sent anywhere. Leave it empty.</p>
+    <div class="chat" id="chat" aria-live="polite"></div>
+    <form id="chatForm" class="chatbar">
+      <label for="chatInput" class="hidden">Your message</label>
+      <textarea id="chatInput" placeholder="Type here…"></textarea>
+      <button class="btn primary" type="submit">Send</button>
+    </form>
+    <p class="note" style="margin-top:6px">Demo replies are pre-written examples, not real AI answers.</p>
+  </section>
+
+  <section class="card" id="notes">
+    <h2>My coach notes</h2>
+    <label for="coachNotes">Private notes (saved on this device only)</label>
+    <textarea id="coachNotes" placeholder="Anything you want to remember from coaching…"></textarea>
+    <div class="row" style="margin-top:8px"><button type="button" class="btn" id="saveNotes">Save notes</button><button type="button" class="btn danger" id="wipeCoach">Wipe my coach notes</button></div>
+    <p class="note" style="margin-top:8px">🔒 Privacy: your coach chat and notes are saved only in this browser on this device (localStorage). Nothing personal is on the public page or on any server.</p>
+  </section>
+  <section class="card" id="apiPlug" aria-labelledby="plugTitle">
+    <h2 id="plugTitle">🔌 Connect your ChatGPT <span class="pill">Optional</span></h2>
+    <p>Paste your own OpenAI API key to chat with ChatGPT right here on this page. This is optional. Your Coach works free without it.</p>
+    <label for="plugKey">Your OpenAI API key</label>
+    <input id="plugKey" type="password" autocomplete="off" spellcheck="false" placeholder="Paste your OpenAI API key here">
+    <div class="row plug-buttons">
+      <button type="button" class="btn primary" id="plugSave">Save</button>
+      <button type="button" class="btn" id="plugTest">Test</button>
+      <button type="button" class="btn" id="plugClear">Clear</button>
+    </div>
+    <p id="plugStatus" class="note" role="status" aria-live="polite"></p>
+    <details class="plug-help"><summary>How do I get an OpenAI API key?</summary>
+      <ol>
+        <li>Go to <strong>platform.openai.com</strong> and sign in or make an account.</li>
+        <li>Open <strong>API keys</strong> and tap <strong>Create new secret key</strong>.</li>
+        <li>Copy the key straight away. OpenAI only shows it once.</li>
+        <li>Come back here, paste it in the box and tap <strong>Save</strong>, then <strong>Test</strong>.</li>
+        <li>Using the API is paid separately from ChatGPT Plus. Check OpenAI's pricing before you start.</li>
+      </ol>
+      <p><strong>Never share your key</strong> with anyone, and never paste it into a message, email or post. Anyone with your key can use your account. Your key is saved only in this browser on this device, and it is only sent to OpenAI when you tap Test or Send.</p>
+    </details>
+    <h3>Chat with ChatGPT</h3>
+    <div class="chat" id="plugChat" aria-live="polite"></div>
+    <form id="plugForm" class="chatbar">
+      <label for="plugMsg" class="hidden">Your message</label>
+      <textarea id="plugMsg" placeholder="Type your message…"></textarea>
+      <button class="btn primary" type="submit">Send</button>
+    </form>
+  </section>
+  </main>
+<footer><p class="footer-brand">Tommy Trunks and Tyres · tommytrunksandtyres.com</p></footer>
+<script src="js/common.js"></script>
+<script src="js/tomkey.js"></script>
+<script src="js/bgtrack.js"></script>
+<script src="js/apikey.js"></script>
+<script src="js/coach.js"></script>
+<script src="js/gptpack.js"></script>
+<script src="js/hd.js"></script>
+<script src="js/backroom.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0B">
+<title>Ownership — make it yours — Tommy Trunks and Tyres</title>
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+</head>
+<body data-page="ownership">
+<header class="top"><div class="top-inner">
+  <a class="brand" href="dashboard.html"><img class="logo-slot logo-img" data-logo="filled" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"><span class="brand-name" aria-hidden="true">Tommy Trunks<br>and Tyres<small>The Backroom</small></span></a>
+  <button type="button" class="btn" data-lock>Lock</button>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="car-hunter.html">Car Hunter</a>
+  <a href="coach.html">Coach</a>
+  <a href="thinking.html">Thinking Space</a>
+  <a href="learn.html">Learn &amp; Mindset</a>
+  <a href="step-by-step.html">Step by Step</a>
+  <a href="youtube.html">YouTube Plan</a>
+  <a href="courses.html">Courses Plan</a>
+  <a href="linked.html">All Linked Together</a>
+  <a href="ownership.html" aria-current="page">Ownership</a>
+  <a href="guide.html">Guide</a>
+  <a href="settings.html">Settings</a>
+  <a href="index.html">Public page</a>
+</nav></header>
+<main>
+  <h1>🎁 Ownership — make it yours</h1>
+  <section class="card gold">
+    <p class="lead">This site is yours to use free. Every feature — the dashboard, Car Hunter, Coach and Learn &amp; Mindset — works fully with no purchase.</p>
+    <p>If you'd like to own it outright, you can buy it back from Damien and move it to your own accounts. This step is completely optional.</p>
+  </section>
+
+  <section class="card" id="buyback">
+    <h2>Optional: buy it back <span class="pill">Mock — staging</span></h2>
+    <p>Buy-back price: <span class="pill">{{BUYBACK_PRICE}}</span></p>
+    <!-- Mock only. Stripe Payment Link placeholder: {{STRIPE_PAYMENT_LINK}}. No payment is taken. -->
+    <button type="button" class="btn primary big" id="mockBuy">Buy it back (mock) · {{BUYBACK_PRICE}}</button>
+    <p class="note" style="margin-top:8px">Payment link placeholder: <span class="pill">{{STRIPE_PAYMENT_LINK}}</span>. In staging this button takes no payment and opens nothing.</p>
+    <p id="buyMsg" class="note" role="status"></p>
+  </section>
+
+  <section class="card" id="afterBuy">
+    <h2>Make it yours</h2>
+    <ol>
+      <li>Download the full source code.</li>
+      <li>Follow the beginner guide to put it on your own Netlify and GitHub accounts.</li>
+      <li>Set your own owner password, one only you know.</li>
+    </ol>
+    <a class="btn big" id="downloadSource" href="{{SOURCE_ZIP}}">⬇ Download full source (zip) · <span class="pill">{{SOURCE_ZIP}}</span></a>
+    <p class="note" style="margin-top:6px">Placeholder link in staging.</p>
+    <div style="margin-top:10px"><a class="btn big" href="guide.html">📖 Open the ownership guide</a></div>
+  </section>
+
+  <section class="card">
+    <h2>Set your own owner password</h2>
+    <p>When the site is on your own accounts, set a password that only you know. The guide's step 4 explains how, either with Netlify Identity (<span class="cost">A$0</span>, free tier) or Netlify's site password (paid plan — check current Netlify pricing).</p>
+    <p class="note">The "Enter code" screen on this staging copy is not real security (see SECURITY.md).</p>
+    <a class="btn" href="guide.html#step4">Go to guide step 4</a>
+  </section>
+  <section class="card" id="handoverLink"><h2>🤝 Handover walkthrough</h2><p>See everything set up for you and take each part over in your own name, step by step.</p><a class="btn big" href="handover.html">Open the handover walkthrough</a></section>
+  <section class="card owner-held" id="siteCodeMap" aria-labelledby="scmTitle">
+    <h2 id="scmTitle">🗂️ Site Code &amp; File Map</h2>
+    <p class="held-note"><strong>Held by Mr Trace Robbinicus dé Bankarius for now.</strong> He keeps the GitHub repo (Tracebankarius) and looks after tech support. This is ready to hand over whenever Tommy chooses to take over, in his own time.</p>
+    <p>Download every file that runs this website in one zip, so you can keep it, study it, or upload it to your own GitHub.</p>
+    <a class="btn primary big" href="assets/tommy-trunks-source.zip" download>⬇ Download the site code (zip)</a>
+    <p style="margin-top:13px"><a href="FILE-MAP.md">📄 What every part of this site does (file map)</a></p>
+    <details><summary>Quick look at the file map</summary>
+      <dl class="file-map">
+        <dt>Pages</dt><dd>22 HTML pages: public shop pages, welcome and sign-in, and The Backroom pages.</dd>
+        <dt>css/</dt><dd>Layout, spacing, the five colours and the logo lettering.</dd>
+        <dt>js/</dt><dd>One file per feature, such as Today's Three, Coach, music and Connect your ChatGPT.</dd>
+        <dt>content/</dt><dd>The words and lists shown on the pages.</dd>
+        <dt>assets/ and brand/</dt><dd>Pictures, motifs, background music, fonts and logos.</dd>
+        <dt>gpt-pack/</dt><dd>Custom GPT setup pack and the tutor prompt.</dd>
+      </dl>
+      <p>Safe tweaks: copy the folder first, change one thing at a time, don't rename files, and never put passwords or keys in the code.</p>
+    </details>
+  </section>
+
+    <section class="card owner-held" id="tutorPromptCard" aria-labelledby="tpTitle">
+    <h2 id="tpTitle">🎓 ChatGPT tutor prompt for taking over the site</h2>
+    <p class="held-note"><strong>Held by Mr Trace Robbinicus dé Bankarius for now.</strong> He keeps the GitHub repo (Tracebankarius) and looks after tech support. This is ready to hand over whenever Tommy chooses to take over, in his own time.</p>
+    <p>Copy this prompt and paste it into ChatGPT. It tells ChatGPT to walk you through GitHub, the code and every feature, one small step at a time.</p>
+    <pre class="prompt prompt-box" id="tutorPromptText"></pre>
+    <div class="row plug-buttons">
+      <button type="button" class="btn primary" id="copyTutorPrompt">📋 Copy Tutor Prompt</button>
+      <a class="btn" href="gpt-pack/site-takeover-tutor-prompt.md" download>⬇ Download prompt file</a>
+    </div>
+    <p class="note" id="tutorPromptStatus" role="status"></p>
+  </section>
+  <section class="card owner-held" id="ownerGithubGuide" aria-labelledby="oggTitle">
+    <h2 id="oggTitle">🧭 Owner &amp; GitHub guide: for handover day</h2>
+    <p class="held-note"><strong>Held by Mr Trace Robbinicus dé Bankarius for now.</strong> He keeps the GitHub repo (Tracebankarius) and looks after tech support. This is ready to hand over whenever Tommy chooses to take over, in his own time.</p>
+    <p>Written in plain English for Tommy, for whenever he is ready to take over. Nothing here needs doing yet.</p>
+    <details open><summary><strong>Part 1 · Who looks after the code for now</strong></summary>
+      <ol>
+        <li>The website code lives in a private GitHub repository owned by Mr Trace Robbinicus dé Bankarius (GitHub name <strong>Tracebankarius</strong>).</li>
+        <li>Tommy does not need GitHub or code access yet. If anything needs fixing, Mr Trace Robbinicus dé Bankarius handles it.</li>
+        <li>The site code download and file map are kept on the Handover and Ownership pages until handover day.</li>
+      </ol>
+    </details>
+    <details><summary><strong>Part 2 · When Tommy chooses to take over: GitHub</strong></summary>
+      <ol>
+        <li>GitHub is a free online cupboard for website files. Tommy can make his own free account at <strong>github.com</strong> whenever he likes.</li>
+        <li>On handover day, Mr Trace Robbinicus dé Bankarius hands over the code, or moves the repository to Tommy's account.</li>
+        <li>Keep <strong>Tracebankarius</strong> added as a collaborator, so tech support is always there: open the repository, go to <strong>Settings → Collaborators → Add people</strong>, type <strong>Tracebankarius</strong> and send the invite.</li>
+        <li>To save a later edit: open the file on GitHub, tap the pencil, make the change, and tap <strong>Commit changes</strong>.</li>
+      </ol>
+    </details>
+    <details><summary><strong>Part 3 · Hosting and domains</strong></summary>
+      <ol>
+        <li>Hosting is the service that shows the site to visitors. Netlify's free plan can do this (A$0 on the free plan).</li>
+        <li>The six domains were bought on 18 Dec 2026 and expire on 18 Dec 2027. <strong>Auto-renew is off</strong>, so before 18 Dec 2027 they need renewing, or auto-renew turning on, in Namecheap.</li>
+        <li>To connect tommytrunksandtyres.com, follow step 3 in the ownership guide.</li>
+      </ol>
+    </details>
+    <details><summary><strong>Part 4 · Safe edits without breaking anything</strong></summary>
+      <ol>
+        <li>Before any change, keep a fresh copy of the code so it can always go back.</li>
+        <li>Change one thing at a time. Save, then check the page on a phone too.</li>
+        <li>Change words only. Leave the symbols around them, like &lt;p&gt; and &lt;/p&gt;, as they are.</li>
+        <li>Don't rename files, and keep placeholders like {{PRICE}} until the real detail is ready.</li>
+      </ol>
+    </details>
+    <details><summary><strong>Part 5 · Every built-in feature</strong></summary>
+      <ul>
+        <li><strong>The Backroom</strong>, <strong>Today's Three</strong>, <strong>Coach</strong> and the Custom GPT setup pack.</li>
+        <li><strong>Connect your ChatGPT</strong> (optional, Coach and Settings pages).</li>
+        <li><strong>Ask Buddy</strong>, <strong>Human Design layer</strong>, <strong>Thinking Space</strong>, <strong>Car Hunter</strong>.</li>
+        <li><strong>Tutorial</strong>, <strong>Settings and backups</strong>, <strong>background music</strong> button.</li>
+        <li><strong>Public pages</strong>: cars for sale, how-to guides, demos, family of sites, Sell Your Car form.</li>
+      </ul>
+    </details>
+  </section>
+</main>
+<footer><p class="footer-brand">Tommy Trunks and Tyres · tommytrunksandtyres.com</p><p class="note">Ownership is optional; nothing is locked.</p></footer>
+<script src="js/common.js"></script>
+<script src="js/tomkey.js"></script>
+<script src="js/bgtrack.js"></script>
+<script src="js/tutor.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', ()=>{
+  if(!TTT.guard()) return;
+  document.getElementById('mockBuy').addEventListener('click', ()=>{
+    document.getElementById('buyMsg').textContent='Mock only — no payment was taken. Everything on this site is already free to use.';
+  });
+  document.getElementById('downloadSource').addEventListener('click', e=>{ e.preventDefault(); TTT.toast('Placeholder — the source zip link is added at handover'); });
+});
+</script>
+<script src="js/hd.js"></script>
+<script src="js/gptpack.js"></script>
+<script src="js/backroom.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+/* ===== v6: the three branding sheets (six-domain sheet, type specimen, branding kit). =====
+   Matte jet-black panels, warm metallic antique gold borders / tyre treads / sunbursts / wheels / dividers,
+   crisp white display lettering, electric blue used sparingly (.app domains, as on the six-domain sheet).
+   Loaded last on every page. Existing stylesheets and content are untouched. */
+
+@font-face{font-family:"Trunks Sans";src:url("../assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Tyre Display";src:url("../assets/fonts/BarlowCondensed-Black.ttf") format("truetype");font-weight:900;font-style:normal;font-display:swap}
+@font-face{font-family:"TomTNT Mono";src:url("../assets/fonts/IBMPlexMono-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"TomTNT Mono";src:url("../assets/fonts/IBMPlexMono-Medium.ttf") format("truetype");font-weight:500 700;font-style:normal;font-display:swap}
+
+:root{
+  --v6-black:#0B0B0B; --v6-panel:#121212; --v6-panel2:#181818; --v6-inset:#070707;
+  --v6-gold:#C9A24E; --v6-gold-hi:#E2C275; --v6-gold-lo:#8E6B24; --v6-gold-line:#A8843A;
+  --v6-white:#FFFFFF; --v6-text:#F2F2F2; --v6-muted:#CFC7B4;
+  --v6-blue:#1E90FF;
+  --v6-gold-metal:linear-gradient(135deg,#8E6B24 0%,#E2C275 28%,#C9A24E 50%,#F1D68A 68%,#A8843A 100%);
+  --racing-green:var(--v6-black); --steel-blue:var(--v6-panel2); --silver:var(--v6-gold); --graphite:var(--v6-panel); --mist:var(--v6-text);
+  --silver-metal:var(--v6-gold-metal); --silver-line:linear-gradient(90deg,transparent,#8E6B24 15%,#E2C275 50%,#8E6B24 85%,transparent);
+  --green-deep:var(--v6-black); --green-lift:var(--v6-panel); --green-tint:rgba(201,162,78,.25);
+  --bg:var(--v6-black); --surface:var(--v6-panel); --surface2:var(--v6-panel2); --line:#3A3322;
+  --text:var(--v6-text); --muted:var(--v6-muted); --gold:var(--v6-gold-hi);
+}
+
+/* ---------- Ground: matte jet black with faint gold geometry ---------- */
+html{background:var(--v6-black)}
+body{background-color:var(--v6-black)!important;background-image:none!important;color:var(--v6-text);font-family:"Trunks Sans",Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::after{background:url('../brand/ornaments/gold/geo-texture.svg') center top / 377px 377px repeat!important;opacity:.045!important}
+
+/* ---------- Three font voices ---------- */
+h1,.hero-spiral h1{font-family:"Tyre Display","Barlow Condensed","Arial Narrow",Impact,sans-serif!important;font-weight:900!important;text-transform:uppercase;letter-spacing:.045em;color:var(--v6-white)!important;line-height:1.02}
+h1{font-size:clamp(40px,9vw,68px)}
+h2{font-family:"Tyre Display","Barlow Condensed","Arial Narrow",sans-serif!important;font-weight:900!important;text-transform:uppercase;letter-spacing:.04em;color:var(--v6-white)!important;font-size:30px}
+h3,h4,.today-q,.nudge{font-family:"Trunks Sans",Montserrat,system-ui,sans-serif!important;font-weight:700!important;letter-spacing:.06em;color:var(--v6-white)}
+.kicker,.hd-label,.kicker-step,.section-head .kicker,.pill,.tag,.slot-tag,.status{font-family:"TomTNT Mono","IBM Plex Mono",ui-monospace,Menlo,monospace!important;letter-spacing:.22em!important;text-transform:uppercase}
+.kicker,.kicker-step,.section-head .kicker{color:var(--v6-gold-hi)!important}
+.brand-lettering{font-family:"Trunks Sans",Montserrat,system-ui,sans-serif!important;font-weight:700!important;letter-spacing:.16em!important}
+.brand-lettering.domain,.domain-row strong,.site-card .dom,.email-ideas li,code,pre.prompt,.prompt-box{font-family:"TomTNT Mono","IBM Plex Mono",ui-monospace,Menlo,monospace!important;letter-spacing:.12em!important}
+.brand-lettering.domain{color:var(--v6-white)}
+.v6-app{color:var(--v6-blue)!important;font-weight:500}
+footer,.footer-brand{font-family:"TomTNT Mono","IBM Plex Mono",ui-monospace,monospace}
+footer{letter-spacing:.08em}
+
+/* ---------- Banner kept, restyled to the sheet palette ---------- */
+.staging-banner{background:#141414!important;color:var(--v6-gold-hi)!important;border-bottom:1px solid var(--v6-gold-line)!important}
+.staging-banner strong{color:var(--v6-white)!important}
+
+/* ---------- Header, nav, footer: black with gold double rules ---------- */
+header.top{background:rgba(11,11,11,.96)!important;border-bottom:1px solid var(--v6-gold)!important;border-image:none!important;box-shadow:0 3px 0 -1px var(--v6-black),0 4px 0 -1px var(--v6-gold-lo)}
+header.top::after{background:linear-gradient(90deg,transparent,#8E6B24 15%,#E2C275 50%,#8E6B24 85%,transparent)!important;opacity:.9}
+.brand .logo-slot.logo-img{border:0!important;background:transparent!important}
+nav.owner{background:var(--v6-black)!important;border-bottom:1px solid var(--v6-gold-line)!important}
+nav.owner a,.pub-nav a{background:var(--v6-panel)!important;border:1px solid var(--v6-gold-line)!important;color:var(--v6-white)!important;font-family:"Trunks Sans",Montserrat,sans-serif;letter-spacing:.06em}
+nav.owner a[aria-current=page]{background:var(--v6-gold-metal)!important;color:#0B0B0B!important;border-color:var(--v6-gold-hi)!important}
+footer{border-top:1px solid var(--v6-gold)!important;border-image:none!important;color:var(--v6-muted)!important;background:var(--v6-black)}
+footer::after{background:url('../brand/ornaments/gold/spiral-road.svg') center / contain no-repeat!important;opacity:.12!important}
+.footer-brand{color:var(--v6-gold-hi)!important}
+
+/* ---------- Panels: matte black, double-line gold frames, sculpted corner brackets ---------- */
+.card,.arm,.site-card,.tile,.tut-panel,.callred,.money-private,.msg,.undo-bar,.held-note,.hero-art-slot,.hero-spiral,.cta-block,.why,.disclaimer,.demo-banner,.example-box,.dbox{
+  background:var(--v6-panel)!important;background-image:none!important;color:var(--v6-text)!important;border:1px solid var(--v6-gold)!important;border-radius:6px!important;
+  outline:1px solid rgba(201,162,78,.45);outline-offset:3px}
+.card,.arm,.site-card,.hero-spiral,.hero-art-slot,.tut-panel,.cta-block{position:relative}
+.hero-spiral{background:var(--v6-panel)!important;overflow:hidden}
+.hero-art-slot{overflow:hidden}
+.christmas-card{background:var(--v6-panel)!important;border:1px solid var(--v6-gold)!important;text-align:center}
+.christmas-card blockquote p{font-family:"Trunks Sans",Montserrat,system-ui,sans-serif!important;color:var(--v6-white)!important}
+.christmas-card blockquote footer{color:var(--v6-gold-hi)!important}
+.held-note{border-left:3px solid var(--v6-gold)!important}
+.money-private h4{color:var(--v6-white)!important}
+.comic-slot{background:var(--v6-inset)!important;border:1px solid var(--v6-gold-line)!important;color:var(--v6-gold-hi)!important}
+.dev-videos video{background:var(--v6-inset)!important;border-color:var(--v6-gold-line)!important}
+.photo-slot,.demo-slot{background:var(--v6-inset)!important;background-image:none!important;border-bottom:1px solid var(--v6-gold-line)!important}
+
+/* Sculpted tyre-tread corner bracket, top-left of hero and key panels */
+.hero-spiral::before{content:""!important;position:absolute;left:0;top:0;width:84px;height:84px;pointer-events:none;background:url('../brand/ornaments/gold/corner-bracket.svg') left top / contain no-repeat!important;opacity:.95!important;z-index:2!important}
+.hero-art-slot::before{content:"";position:absolute;left:0;top:0;width:64px;height:64px;pointer-events:none;background:url('../brand/ornaments/gold/corner-bracket.svg') left top / contain no-repeat;opacity:.9;z-index:2}
+/* Diagonal tyre-tread corner stripes, bottom-right */
+.hero-spiral::after,.hero-art-slot::after{content:""!important;position:absolute;right:0;bottom:0;width:110px;height:110px;pointer-events:none;background:url('../brand/ornaments/gold/tread-diagonal.svg') right bottom / contain no-repeat!important;opacity:.85!important;z-index:0!important;transform:none!important}
+.card::before,.arm::before{content:"";position:absolute;left:-1px;top:-1px;width:46px;height:46px;pointer-events:none;background:url('../brand/ornaments/gold/corner-bracket.svg') left top / contain no-repeat;opacity:.85;z-index:1}
+.card::after,.arm::after{content:"";position:absolute;right:-1px;bottom:-1px;width:64px;height:64px;pointer-events:none;background:url('../brand/ornaments/gold/tread-diagonal.svg') right bottom / contain no-repeat;opacity:.55;z-index:0}
+.card>*,.arm>*{position:relative;z-index:1}
+@media (max-width:480px){.hero-spiral::before{width:64px;height:64px}.hero-spiral::after{width:84px;height:84px}.card::before,.arm::before{width:38px;height:38px}}
+
+/* ---------- Dividers and flourishes: Flower of Life, Vesica, sunburst, in gold ---------- */
+.motif-divider{background-image:url('../brand/ornaments/gold/divider-vesica.svg')!important;opacity:.8!important;height:44px!important}
+.motif-divider:nth-of-type(even){background-image:url('../brand/ornaments/gold/flower-of-life.svg')!important;background-size:auto 100%!important}
+.section-head .kicker::before{background:url('../brand/ornaments/gold/sunburst-24.svg') center / contain no-repeat!important;opacity:.95!important}
+.hero-spiral .metatron,.hero-spiral .spiral-art{opacity:.06!important;filter:sepia(1) saturate(3) hue-rotate(5deg)}
+
+/* ---------- Buttons and controls ---------- */
+.btn,button,.button{background:var(--v6-panel2)!important;border:1px solid var(--v6-gold)!important;color:var(--v6-white)!important;border-radius:4px!important;font-family:"Trunks Sans",Montserrat,system-ui,sans-serif;font-weight:700;letter-spacing:.06em;box-shadow:none!important}
+.btn.primary,button.primary,.cta-block .btn,ol.steps-guide>li::before,.profile-badge,.mode-toggle .btn[aria-pressed=true],.today-num,.demo-slot .play{
+  background:var(--v6-gold-metal)!important;color:#0B0B0B!important;border:1px solid var(--v6-gold-hi)!important;box-shadow:none!important}
+.cta-block{background:var(--v6-panel)!important}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--v6-blue)!important;outline-offset:2px}
+a{color:var(--v6-gold-hi)}
+.music-btn{background:var(--v6-panel)!important;border:1px solid var(--v6-gold)!important;color:var(--v6-white)!important;font-family:"TomTNT Mono","IBM Plex Mono",monospace!important;letter-spacing:.12em}
+.music-btn.is-on{background:#0E1A2B!important;border-color:var(--v6-blue)!important;color:var(--v6-white)!important}
+.pill,.tag{background:var(--v6-inset)!important;border:1px solid var(--v6-gold-line)!important;color:var(--v6-gold-hi)!important}
+.hd-label{background:var(--v6-inset)!important;border:1px solid var(--v6-gold-line)!important;color:var(--v6-gold-hi)!important}
+input,textarea,select{background:var(--v6-inset)!important;border:1px solid var(--v6-gold-line)!important;color:var(--v6-white)!important}
+.tick{border-color:var(--v6-gold-line)!important;background:var(--v6-inset)!important}
+.tick input:checked + .box{background:var(--v6-gold)!important;border-color:var(--v6-gold-hi)!important;color:#0B0B0B!important}
+.progress{background:var(--v6-inset)!important;border-color:var(--v6-gold-line)!important}
+.progress>div{background:var(--v6-gold-metal)!important}
+pre.prompt,.prompt-box{background:var(--v6-inset)!important;border:1px solid var(--v6-gold-line)!important;color:var(--v6-text)!important}
+.editable{background:var(--v6-inset)!important;border-color:var(--v6-gold-line)!important}
+.rec{background:var(--v6-gold)!important;color:#0B0B0B!important}
+.msg.me{background:var(--v6-panel2)!important;border-color:var(--v6-gold-line)!important}
+.tut-overlay{background:rgba(7,7,7,.94)!important}
+.tut-dots span{background:#3A3322!important}
+.tut-dots span.on{background:var(--v6-gold-hi)!important}
+.today-open{background:var(--v6-panel)!important}
+.platform>header{background:var(--v6-panel2)!important;border-bottom-color:var(--v6-gold-line)!important}
+.cost{background:var(--v6-inset)!important;color:var(--v6-white)!important}
+.file-map dt{color:var(--v6-gold-hi)!important}
+.lead,.tag,.section-head p,.disclaimer,.demo-msg,.site-card .purpose{color:var(--v6-text)}
+.note,.muted{color:var(--v6-muted)}
+.trust-row span{background:var(--v6-panel)!important;border-color:var(--v6-gold-line)!important;color:var(--v6-text)!important}
+
+/* Tom's special link: recognised-device panel */
+.tom-key-panel{border-color:var(--v6-gold-hi)!important}
+.tom-key-panel .kicker{color:var(--v6-gold-hi)!important}
+
+/* ---------- v6 fixes: keep the page from scrolling sideways, keep AA contrast on gold buttons ---------- */
+nav.owner{overflow-x:auto;max-width:100%}
+html,body{overflow-x:clip}
+.btn.primary,button.primary,.cta-block .btn,ol.steps-guide>li::before,.profile-badge,.mode-toggle .btn[aria-pressed=true],.today-num,.demo-slot .play,nav.owner a[aria-current=page]{
+  background:linear-gradient(135deg,#B8923F 0%,#E2C275 30%,#C9A24E 52%,#F1D68A 70%,#B8923F 100%)!important;color:#0B0B0B!important}

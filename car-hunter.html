@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0B">
+<title>Car Hunter — Tommy Trunks and Tyres</title>
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+</head>
+<body data-page="hunter">
+<header class="top"><div class="top-inner">
+  <a class="brand" href="dashboard.html"><img class="logo-slot logo-img" data-logo="filled" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"><span class="brand-name" aria-hidden="true">Tommy Trunks<br>and Tyres<small>The Backroom</small></span></a>
+  <button type="button" class="btn" data-lock>Lock</button>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="car-hunter.html" aria-current="page">Car Hunter</a>
+  <a href="coach.html">Coach</a>
+  <a href="thinking.html">Thinking Space</a>
+  <a href="learn.html">Learn &amp; Mindset</a>
+  <a href="step-by-step.html">Step by Step</a>
+  <a href="youtube.html">YouTube Plan</a>
+  <a href="courses.html">Courses Plan</a>
+  <a href="linked.html">All Linked Together</a>
+  <a href="ownership.html">Ownership</a>
+  <a href="guide.html">Guide</a>
+  <a href="settings.html">Settings</a>
+  <a href="index.html">Public page</a>
+</nav></header>
+<main>
+  <h1>🔎 Car Hunter <span class="pill">Prototype</span></h1>
+  <p class="lead">Work out what you're looking for, log cars you find, score them, compare them and check the profit in dollars.</p>
+  <p class="note">You add cars yourself by typing or pasting listing text. Nothing is scraped, and nothing leaves this device. All prices in AUD.</p>
+
+  <section class="card" id="wishlist">
+    <h2>1. What are you looking for?</h2>
+    <form id="wishlistForm">
+      <label for="wMake">Make or model</label>
+      <input id="wMake" placeholder="e.g. Toyota Corolla">
+      <div class="fields two">
+        <div><label for="wMin">Lowest price (AUD)</label><div class="input-money"><span>$</span><input id="wMin" inputmode="decimal" placeholder="0"></div></div>
+        <div><label for="wMax">Highest price (AUD)</label><div class="input-money"><span>$</span><input id="wMax" inputmode="decimal" placeholder="0"></div></div>
+      </div>
+      <label>Faults you can fix</label>
+      <div class="chips" id="wFaults"></div>
+      <div class="fields two">
+        <div><label for="wSuburb">Suburb</label><input id="wSuburb" placeholder="e.g. Caboolture"></div>
+        <div><label for="wRadius">How far you'll travel (km)</label><input id="wRadius" inputmode="numeric" placeholder="e.g. 50"></div>
+      </div>
+      <p class="note" style="margin-top:6px">Radius is saved as a note for you. Distance isn't calculated automatically in this prototype.</p>
+      <div style="margin-top:12px"><button class="btn primary big" type="submit">Save what I'm looking for</button></div>
+    </form>
+  </section>
+
+  <section class="card" id="addCar">
+    <h2>2. Log a car</h2>
+    <label for="pasteText">Paste a listing (optional)</label>
+    <textarea id="pasteText" placeholder="Copy the listing text from Marketplace, Gumtree, Carsales or an auction and paste it here"></textarea>
+    <div class="row" style="margin-top:8px"><button type="button" class="btn" id="parseBtn">Fill in from pasted text</button></div>
+    <p id="parseResult" class="note" role="status"></p>
+    <form id="carForm">
+      <label for="cTitle">Car (year, make, model)</label>
+      <input id="cTitle" placeholder="e.g. 2011 Mazda 3">
+      <div class="fields two">
+        <div><label for="cPrice">Asking price (AUD)</label><div class="input-money"><span>$</span><input id="cPrice" inputmode="decimal" placeholder="0"></div></div>
+        <div><label for="cYear">Year</label><input id="cYear" inputmode="numeric"></div>
+        <div><label for="cKm">Kilometres</label><input id="cKm" inputmode="numeric"></div>
+        <div><label for="cSource">Where you found it</label><select id="cSource"><option>Marketplace</option><option>Gumtree</option><option>Carsales</option><option>Auction</option><option>Other</option></select></div>
+        <div><label for="cSuburb">Suburb</label><input id="cSuburb"></div>
+        <div><label for="cLink">Listing link (optional)</label><input id="cLink" inputmode="url" placeholder="https://"></div>
+        <div><label for="cRepairs">Estimated repairs (AUD, optional)</label><div class="input-money"><span>$</span><input id="cRepairs" inputmode="decimal" placeholder="0"></div></div>
+        <div><label for="cSale">Expected sale price (AUD, optional)</label><div class="input-money"><span>$</span><input id="cSale" inputmode="decimal" placeholder="0"></div></div>
+      </div>
+      <label>Faults on this car</label>
+      <div class="chips" id="cFaults"></div>
+      <label for="cNotes">Notes</label>
+      <textarea id="cNotes"></textarea>
+      <div class="row" style="margin-top:12px"><button class="btn primary big" type="submit" id="saveCar" style="flex:1">Save car</button><button type="button" class="btn hidden" id="cancelEdit">Cancel edit</button></div>
+    </form>
+  </section>
+
+  <section id="cars">
+    <div class="row" style="justify-content:space-between">
+      <h2 style="margin:0">3. Your cars <span id="carCount" class="muted small"></span></h2>
+      <label for="sortBy" class="hidden">Sort</label>
+      <select id="sortBy" style="width:auto"><option value="score">Best match first</option><option value="price">Lowest price first</option><option value="new">Newest first</option></select>
+    </div>
+    <p class="note">The score out of 100 shows how well a car matches what you're looking for: make/model (35), price in range (30), faults you can fix (25), suburb (10). Only the parts you've filled in on your wishlist count.</p>
+    <div id="carList"></div>
+  </section>
+
+  <section class="card" id="compare">
+    <h2>4. Compare</h2>
+    <div id="compareOut"></div>
+  </section>
+
+  <section class="card gold" id="calculator">
+    <h2>5. Deal calculator</h2>
+    <p class="muted">Buy price + repairs + fees, compared with what you expect to sell it for.</p>
+    <form id="calcForm">
+      <div class="fields two">
+        <div><label for="dBuy">Buy price</label><div class="input-money"><span>$</span><input id="dBuy" inputmode="decimal" placeholder="0"></div></div>
+        <div><label for="dRepairs">Repair costs</label><div class="input-money"><span>$</span><input id="dRepairs" inputmode="decimal" placeholder="0"></div></div>
+      </div>
+      <h3 style="margin-top:14px">Fees <span class="note">(example fields — enter your own amounts)</span></h3>
+      <div class="fields two">
+        <div><label for="feeRego">Rego</label><div class="input-money"><span>$</span><input id="feeRego" inputmode="decimal" placeholder="0"></div></div>
+        <div><label for="feeSafety">Roadworthy / safety certificate</label><div class="input-money"><span>$</span><input id="feeSafety" inputmode="decimal" placeholder="0"></div></div>
+        <div><label for="feeTransfer">Transfer</label><div class="input-money"><span>$</span><input id="feeTransfer" inputmode="decimal" placeholder="0"></div></div>
+        <div><label for="feeAds">Advertising</label><div class="input-money"><span>$</span><input id="feeAds" inputmode="decimal" placeholder="0"></div></div>
+        <div><label for="feeOther">Other</label><div class="input-money"><span>$</span><input id="feeOther" inputmode="decimal" placeholder="0"></div></div>
+      </div>
+      <div class="fields two">
+        <div><label for="dSale">Expected sale price</label><div class="input-money"><span>$</span><input id="dSale" inputmode="decimal" placeholder="0"></div></div>
+      </div>
+    </form>
+    <div class="card" style="background:#3A3F44">
+      <div class="calc-lines">
+        <div>Total fees</div><div id="rFees">$0</div>
+        <div>Total cost (buy + repairs + fees)</div><div id="rCost">$0</div>
+        <div>Expected sale price</div><div id="rSale">$0</div>
+      </div>
+      <p class="muted" style="margin:12px 0 2px">Profit</p>
+      <div class="big-number" id="rProfit">$0</div>
+      <div class="calc-lines" style="margin-top:10px">
+        <div>Margin (profit ÷ sale price)</div><div id="rMargin">—</div>
+        <div>Return on money spent (profit ÷ total cost)</div><div id="rRoi">—</div>
+      </div>
+      <p id="rVerdict" class="note" style="margin-top:10px"></p>
+    </div>
+    <button type="button" class="btn" id="calcClear">Clear calculator</button>
+    <p class="note" style="margin-top:8px">Estimates only. Fee amounts and any tax or GST questions: <span class="pill lk">LoreKeeper to supply exact facts and costs</span></p>
+  </section>
+
+  <section class="card" id="chatgpt">
+    <h2>Ask ChatGPT about a listing</h2>
+    <p class="note">Copy this, paste it into ChatGPT, then paste the listing underneath it.</p>
+    <pre class="prompt" id="hunterPrompt">I'm flipping used cars in Queensland, Australia. Please look at the car listing I paste below and tell me in plain English:
+1. The likely problems this car might have, based on the description, age and kilometres.
+2. Questions I should ask the seller before I go to see it.
+3. What to check when I inspect it.
+4. Anything in the listing that looks like a warning sign.
+5. A rough list of repair jobs I might need to budget for (don't guess prices; tell me what to get quotes for).
+Keep it short and use dot points. Here is the listing:</pre>
+    <button type="button" class="btn primary" data-copy="hunterPrompt">📋 Copy prompt for ChatGPT</button>
+  </section>
+
+  <section class="card" id="backup">
+    <h2>Backup</h2>
+    <p class="note">Your list is saved in this browser only. Download a backup file to keep it safe or move it to another device.</p>
+    <div class="row">
+      <button type="button" class="btn" id="exportBtn">⬇ Export backup (JSON)</button>
+      <label for="importFile" class="btn" style="margin:0">⬆ Import backup</label>
+      <input type="file" id="importFile" accept="application/json,.json" class="hidden">
+    </div>
+  </section>
+</main>
+<footer><p class="footer-brand">Tommy Trunks and Tyres · tommytrunksandtyres.com</p></footer>
+<script src="js/common.js"></script>
+<script src="js/tomkey.js"></script>
+<script src="js/bgtrack.js"></script>
+<script src="js/hunter.js"></script>
+<script src="js/hd.js"></script>
+<script src="js/gptpack.js"></script>
+<script src="js/backroom.js"></script>
+</body>
+</html>

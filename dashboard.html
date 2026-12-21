@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0B">
+<title>The Backroom · Dashboard — Tommy Trunks and Tyres</title>
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+</head>
+<body data-page="dashboard">
+<header class="top"><div class="top-inner">
+  <a class="brand" href="dashboard.html"><img class="logo-slot logo-img" data-logo="filled" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"><span class="brand-name" aria-hidden="true">Tommy Trunks<br>and Tyres<small>The Backroom</small></span></a>
+  <button type="button" class="btn" data-lock>Lock</button>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html" aria-current="page">Dashboard</a>
+  <a href="tasks.html">Today's tasks</a>
+  <a href="tasks-completed.html">Tasks completed</a>
+  <a href="three-streams.html">Three streams</a>
+  <a href="connect-chatgpt.html">Connect ChatGPT</a>
+  <a href="domains.html">Domain list</a>
+  <a href="stripe-steps.html">Stripe steps</a>
+  <a href="car-hunter.html">Car Hunter</a>
+  <a href="coach.html">Coach</a>
+  <a href="thinking.html">Thinking Space</a>
+  <a href="learn.html">Learn &amp; Mindset</a>
+  <a href="step-by-step.html">Step by Step</a>
+  <a href="youtube.html">YouTube Plan</a>
+  <a href="courses.html">Courses Plan</a>
+  <a href="linked.html">All Linked Together</a>
+  <a href="ownership.html">Ownership</a>
+  <a href="guide.html">Guide</a>
+  <a href="settings.html">Settings</a>
+  <a href="index.html">Public page</a>
+</nav></header>
+<main>
+  <div class="motif-divider" aria-hidden="true" style="height:34px;margin:0 0 5px"></div>
+  <h1>The Backroom · Dashboard</h1>
+
+  <section class="card callred" aria-labelledby="redTitle">
+    <h2 id="redTitle">💬 Message Red</h2>
+    <p>Red is a good bloke, genuine, and wants to help. Give him a call anytime, 24 hours a day. It's okay to work together to get things done; that's how the world turns.</p>
+    <a class="btn primary big" href="https://signal.me/#eu/0YWsviQVd5VL-03ejsNbIKO9jxiJM5TkU3fktzMO_qyZay-VrZlDcrKfyknmd6sj" target="_blank" rel="noopener noreferrer">Message Red on Signal (anytime)</a>
+    <p class="note" style="margin-top:8px">Opens Red's Signal chat. Install the Signal app first if you don't have it.</p>
+  </section>
+
+  <section class="card gold" id="todayThree" aria-labelledby="todayTitle">
+    <h2 id="todayTitle">🌤️ Today's Three</h2>
+    <p class="muted" id="todayDate"></p>
+    <div id="todayList"></div>
+    <p class="today-line" id="todayLine">You can probably finish two of these today</p>
+    <p class="today-q" id="todayQuestion">Which one of these three feels right to you?</p>
+    <div id="todayDetail"></div>
+  </section>
+
+  <section class="card" id="talkCoach">
+    <!-- Custom GPT link placeholder: {{CUSTOM_GPT_URL}} -->
+    <a class="btn primary big" id="talkBtn" href="coach.html#gptPack">🗣️ Talk it through with my Coach</a>
+    <p class="note" style="margin-top:6px" id="talkNote">Make your Coach first — tap to see the setup steps.</p>
+  </section>
+
+  <div class="grid two" style="margin:14px 0">
+    <a class="btn big" href="step-by-step.html">🪜 Step by Step</a>
+    <a class="btn big" href="linked.html">🔗 All Linked Together</a>
+  </div>
+
+  <p style="margin:14px 0"><a href="#allSteps" id="seeEverything" class="small">See everything →</a></p>
+
+  <details class="card" id="allSteps">
+    <summary>Everything: business setup checklist</summary>
+  <section class="card gold" aria-labelledby="trackTitle">
+      <h2 id="trackTitle">✅ On-track helper: business setup</h2>
+      <p class="muted">Tick each step when it's done. Your ticks are saved on this device.</p>
+      <p id="progressText" style="font-weight:700;margin-bottom:6px">0 of 7 steps done</p>
+      <div class="progress" id="progressWrap" role="progressbar" aria-label="Checklist progress" aria-valuemin="0" aria-valuenow="0"><div id="progressBar"></div></div>
+      <p id="savedAt" class="note" style="margin-top:6px"></p>
+    </section>
+
+    <div id="steps"></div>
+    <div style="margin-top:14px"><button type="button" class="btn" id="resetProgress">Untick all steps</button></div>
+  </details>
+
+
+  <section class="card" id="centreCard" aria-live="polite"></section>
+
+  <section class="card hd-tip" id="myDesign" aria-labelledby="mdTitle"></section>
+
+  <p id="settingsAnchor" hidden></p>
+
+  <section class="card" id="shareCard">
+    <h2>📤 Share with Tommy</h2>
+    <p>Future link: <strong>https://tommytrunksandtyres.com</strong></p>
+    <p><span class="pill">Works once the domain is bought and the site is live</span></p>
+    <button type="button" class="btn" data-copy="shareLink" data-copied="Link copied">📋 Copy link</button>
+    <pre class="prompt hidden" id="shareLink">https://tommytrunksandtyres.com</pre>
+    <p class="note" style="margin-top:12px">Ready-to-send text message (nothing is sent from here):</p>
+    <pre class="prompt" id="shareText">Hey Tommy! 🎁 Your new Tommy Trunks and Tyres website is ready for you. It's a gift, free to use. Tap the Tutorial button on the front page and it'll walk you through getting into The Backroom, your private area. Have fun with it, mate!</pre>
+    <button type="button" class="btn primary" data-copy="shareText" data-copied="Message copied — paste it into a text">📋 Copy message</button>
+  </section>
+
+  <div class="grid two">
+    <a class="btn big" href="car-hunter.html">🔎 Open Car Hunter</a>
+    <a class="btn big" href="learn.html">🎧 Learn &amp; Mindset</a>
+    <a class="btn big" href="dev-room.html">🛠️ Developer Room</a>
+  </div>
+  <div style="margin-top:14px"><button type="button" class="btn" id="resetProgress">Untick all steps</button></div>
+      <section class="card finances" id="dbFinances" aria-labelledby="dbFinTitle">
+    <div class="section-head"><span class="kicker">Private · Finances</span><h2 id="dbFinTitle">💰 Finances, with Mr Trace Robbinicus dé Bankarius</h2></div>
+    <p class="lead">G'day Tommy. Mr Trace Robbinicus dé Bankarius will walk you through these money steps personally, one at a time. This section is private to you.</p>
+    <section class="card learn-step" id="db1" data-fin-step="1">
+      <p class="kicker-step">Step 1 of 4</p>
+      <h3>Open an Up Bank account</h3>
+      <p>Up Bank is an Australian bank app. This is where your business money can live.</p>
+      <ol><li>Download the Up app on your phone.</li><li>Follow the app to open your account with your own details.</li><li>Keep your login and PIN private. Never share them, and never type them into this website.</li></ol>
+      
+      <details class="step-prompt"><summary>ChatGPT prompt for step 1</summary><pre class="prompt" id="finPromptdb1">I'm Tommy from Tommy Trunks and Tyres. I'm not technical. Please walk me through opening an Up Bank account in the Up app, one small step at a time, in plain English. Never ask me for passwords, PINs or ID numbers.</pre></details>
+      <button type="button" class="btn primary copy-step-prompt" data-prompt="finPromptdb1">📋 Copy ChatGPT Prompt</button>
+      <p class="note copy-status" role="status"></p>
+    </section>
+    <section class="card learn-step" id="db2" data-fin-step="2">
+      <p class="kicker-step">Step 2 of 4</p>
+      <h3>Set up Stripe and link it to Up Bank</h3>
+      <p>Stripe can take card payments. On this website Stripe stays a placeholder until going live is approved.</p>
+      <ol><li>Create a Stripe account with your own email, and stay in test mode.</li><li>In Stripe, add your Up Bank account as the bank for payouts, following Stripe's own steps.</li><li>Do not add live keys to the website and do not take real charges yet.</li></ol>
+      
+      <details class="step-prompt"><summary>ChatGPT prompt for step 2</summary><pre class="prompt" id="finPromptdb2">I'm Tommy from Tommy Trunks and Tyres. I'm not technical. Please walk me through setting up Stripe in test mode and linking it to my Up Bank account for payouts, one small step at a time, in plain English. No live payments. Never ask me for passwords, bank details or keys.</pre></details>
+      <button type="button" class="btn primary copy-step-prompt" data-prompt="finPromptdb2">📋 Copy ChatGPT Prompt</button>
+      <p class="note copy-status" role="status"></p>
+    </section>
+    <section class="card learn-step" id="db3" data-fin-step="3">
+      <p class="kicker-step">Step 3 of 4</p>
+      <h3>Your private Money &amp; Finances</h3>
+      <p>Set your fixed savings and investment amounts and your savings split. These are your own numbers, kept privately.</p>
+      <ol><li>Type your amounts in dollars.</li><li>Choose what share of your returns goes to savings.</li><li>Tap Save my splits. You can change them any time.</li></ol>
+            <div class="money-private" id="moneyPrivate">
+        <h4>Your private savings splits</h4>
+        <p class="note">Saved only in this browser on this device. Nothing is sent anywhere.</p>
+        <div class="money-grid">
+          <label for="mpCapital">Capital to keep safe (A$)</label><input id="mpCapital" type="number" inputmode="decimal" min="0" step="1" placeholder="0">
+          <label for="mpSavings">Fixed amount to savings each time (A$)</label><input id="mpSavings" type="number" inputmode="decimal" min="0" step="1" placeholder="0">
+          <label for="mpInvest">Fixed amount to invest each time (A$)</label><input id="mpInvest" type="number" inputmode="decimal" min="0" step="1" placeholder="0">
+          <label for="mpSplit">Share of returns to savings (%)</label><input id="mpSplit" type="number" inputmode="decimal" min="0" max="100" step="1" placeholder="0">
+        </div>
+        <div class="row plug-buttons"><button type="button" class="btn primary" id="mpSave">Save my splits</button><button type="button" class="btn" id="mpClear">Clear</button></div>
+        <p class="note" id="mpStatus" role="status"></p>
+        <p id="mpSummary" class="note"></p>
+      </div>
+      <details class="step-prompt"><summary>ChatGPT prompt for step 3</summary><pre class="prompt" id="finPromptdb3">I'm Tommy from Tommy Trunks and Tyres. Please explain in plain English how to split money between savings and investing with fixed amounts, one small step at a time. Don't ask me for my bank details.</pre></details>
+      <button type="button" class="btn primary copy-step-prompt" data-prompt="finPromptdb3">📋 Copy ChatGPT Prompt</button>
+      <p class="note copy-status" role="status"></p>
+    </section>
+    <section class="card learn-step" id="db4" data-fin-step="4">
+      <p class="kicker-step">Step 4 of 4</p>
+      <h3>Bookkeeping: income, expenses and checking against Up Bank</h3>
+      <p>Bookkeeping just means writing down money in and money out.</p>
+      <ol><li>Write down every sale or payment you receive (income), with the date.</li><li>Write down every cost (expenses), with the date.</li><li>Once a week or month, compare your list with your Up Bank transactions.</li><li>If something does not match, find it before moving on. That is called reconciling.</li></ol>
+      
+      <details class="step-prompt"><summary>ChatGPT prompt for step 4</summary><pre class="prompt" id="finPromptdb4">I'm Tommy from Tommy Trunks and Tyres. I'm not technical. Please teach me simple bookkeeping: recording income and expenses, and reconciling against my Up Bank account, one small step at a time, in plain English.</pre></details>
+      <button type="button" class="btn primary copy-step-prompt" data-prompt="finPromptdb4">📋 Copy ChatGPT Prompt</button>
+      <p class="note copy-status" role="status"></p>
+    </section>
+    <section class="card learn-step" id="dbDiscipline">
+      <p class="kicker-step">Business Discipline</p>
+      <h3>Business Discipline, taught by Mr Trace Robbinicus dé Bankarius</h3>
+      <ol class="steps-guide">
+        <li><strong>Start with your own money.</strong> You deposit your own money into your Up Bank account to start.</li>
+        <li><strong>Practise how money moves.</strong> Use the practice below to see capital go out, sale money come in, capital restored first, and profit kept separate.</li>
+        <li><strong>The hard rule:</strong> never buy equipment or non-essential gear until the business is making money.</li>
+        <li><strong>The capital rule:</strong> never spend into the capital. Invest the capital, make the capital back, and only spend from the returns.</li>
+      </ol>
+            <div class="money-private" id="dealCalc">
+        <h4>Practice: how money moves when you buy and sell a car</h4>
+        <p class="note">Practice numbers only. Saved only in this browser.</p>
+        <div class="money-grid">
+          <label for="dcBuy">You pay for the car (A$)</label><input id="dcBuy" type="number" inputmode="decimal" min="0" placeholder="0">
+          <label for="dcFix">You spend fixing it (A$)</label><input id="dcFix" type="number" inputmode="decimal" min="0" placeholder="0">
+          <label for="dcSell">You sell it for (A$)</label><input id="dcSell" type="number" inputmode="decimal" min="0" placeholder="0">
+        </div>
+        <button type="button" class="btn primary" id="dcGo" style="margin-top:13px">Show how the money moves</button>
+        <ol id="dcOut" class="steps-guide" aria-live="polite"></ol>
+      </div>
+      <details class="step-prompt"><summary>ChatGPT prompt for Business Discipline</summary><pre class="prompt" id="finPromptdbD">I'm Tommy from Tommy Trunks and Tyres, a used-car business. Please teach me business discipline one small step at a time, in plain English: starting with my own money in my Up Bank account, how money moves when I buy and sell a car (capital out, sale proceeds in, capital restored first, profit kept separate), the rule of never buying equipment or non-essential gear until the business makes money, and the capital rule: never spend into the capital, invest it, make it back, and only spend from the returns. Give me a practice example with made-up numbers.</pre></details>
+      <button type="button" class="btn primary copy-step-prompt" data-prompt="finPromptdbD">📋 Copy ChatGPT Prompt</button>
+      <p class="note copy-status" role="status"></p>
+    </section>
+  </section>
+</main>
+<footer><p class="footer-brand">Tommy Trunks and Tyres · tommytrunksandtyres.com</p><p class="note">Checklist details filled from LoreKeeper's research (18 Dec 2026), except costs not covered yet.</p></footer>
+<script src="js/common.js"></script>
+<script src="js/tomkey.js"></script>
+<script src="js/bgtrack.js"></script>
+<script src="js/learntrack.js"></script>
+<script src="js/finances.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/today.js"></script>
+<script src="js/hd.js"></script>
+<script src="js/gptpack.js"></script>
+<script src="js/backroom.js"></script>
+</body>
+</html>

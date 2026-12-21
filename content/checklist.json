@@ -1,0 +1,156 @@
+{
+  "_note": "EDITABLE CONTENT. Filled from LoreKeeper's research pack (/workspace/lorekeeper/tommy-trunks-20261218/RESEARCH.md, 18 Dec 2026) except where marked as a placeholder. UNVERIFIED labels are kept exactly as the research has them. Each step: title, why, label, detail, sources, chatgpt_prompt.",
+  "_edited_by": "LoreKeeper research, 18 Dec 2026",
+  "steps": [
+    {
+      "id": "abn",
+      "title": "Get an ABN",
+      "why": "An ABN (Australian Business Number) is the number that says you're running a business. Customers, suppliers and other businesses often ask for it, and you need it for tax paperwork.",
+      "label": "Editable · LoreKeeper research, 18 Dec 2026",
+      "detail": [
+        "Cost: registering an ABN through the Australian Business Register is free — $0.",
+        "You need to be running a business or enterprise to get one.",
+        "Have your business structure, proof of identity and business activity details ready.",
+        "If the application is complete, you usually get the result straight away online."
+      ],
+      "sources": [
+        "https://business.gov.au/registrations/register-for-an-australian-business-number-abn"
+      ],
+      "chatgpt_prompt": "I'm starting a small business in Queensland, Australia that buys used cars, fixes them up and resells them. Please explain in plain English what an ABN is, whether I need one, and the official steps to apply. Please point me to the official Australian government website and don't guess any fees."
+    },
+    {
+      "id": "business-name",
+      "title": "Register the business name",
+      "why": "Registering \"Tommy Trunks and Tyres\" means the name is officially yours to trade under, and customers can look it up.",
+      "label": "Editable · LoreKeeper research, 18 Dec 2026",
+      "detail": [
+        "Registered with ASIC (Australian Securities and Investments Commission).",
+        "Cost: a new business name registration is $47 for 1 year or $108 for 3 years (fees from 1 July 2026). Renewals cost the same.",
+        "A business name is only needed if you trade under a name other than your own personal name.",
+        "Whether \"Tommy Trunks and Tyres\" is available is a separate check: UNVERIFIED (the ASIC name search was not run)."
+      ],
+      "sources": [
+        "https://www.asic.gov.au/for-business-and-companies/forms-and-fees/all-fees/schedules-of-business-names-fees/",
+        "https://download.asic.gov.au/asic-nga/data/fees-data-current.json"
+      ],
+      "chatgpt_prompt": "I'm starting a business in Queensland called \"Tommy Trunks and Tyres\". In plain English, how do I register a business name in Australia, what do I need first (for example an ABN), and where is the official place to check if the name is free? Please don't guess fees."
+    },
+    {
+      "id": "bank",
+      "title": "Open a separate business bank account",
+      "why": "Keeping business money apart from personal money makes it much easier to see if you're making a profit, and much easier at tax time.",
+      "label": "Editable · LoreKeeper research, 18 Dec 2026",
+      "detail": [
+        "Up Bank has no business account. Up's account terms say: \"None of the accounts to which this document applies are available for use by a business or for business purposes.\"",
+        "$0-a-month options from the big four banks:",
+        "CommBank Business Transaction Account: $0 a month (online banking; no assisted transactions included). Assisted (branch or Australia Post counter) transactions cost $5.00 each. (There is also a $10-a-month option with 5 assisted transactions included.)",
+        "NAB Business Everyday Account: $0 a month (no free eligible transactions). Banker-assisted transactions cost $3 each. (There is also a $10-a-month option with 15 free eligible transactions.)",
+        "Westpac Business One: $0 a month, with branch transactions at $3 each. Fees as of August 2026. (Business One Plus is $10 a month, with 5 free branch transactions a month.)",
+        "ANZ Business Essentials: $0 a month, with $4 per staff-assisted or cheque transaction. (ANZ Business Extra is $10 a month.)",
+        "ANZ's requirements: be 18 or older, run an Australian business and be the owner or director, and have two forms of ID plus an ABN or ACN.",
+        "Bendigo Bank (the bank behind Up) business transaction accounts: \"from 40c per assisted transaction, or go transaction fee free for just $15 a month\"."
+      ],
+      "sources": [
+        "Up Bank: https://up.com.au/product-terms/section-b/",
+        "CommBank: https://www.commbank.com.au/business/bank-accounts/business-transaction-account/rates-and-fees.html",
+        "NAB: https://www.nab.com.au/business/business-bank-accounts/transaction-accounts/low-fee-business-account",
+        "Westpac: https://www.westpac.com.au/business-banking/bank-accounts/",
+        "ANZ: https://www.anz.com.au/business/accounts/transaction-accounts/",
+        "Bendigo Bank (search snippet of the bank's page): https://www.bendigobank.com.au/business/"
+      ],
+      "chatgpt_prompt": "I'm a sole trader in Queensland starting a used-car buying and reselling business. In plain English, why should I keep a separate business bank account, and what questions should I ask a bank before opening one? Please don't guess fees."
+    },
+    {
+      "id": "online",
+      "title": "Set up your online accounts",
+      "why": "These are the online tools that put your business on the internet and keep your website and files organised.",
+      "label": "Editable · costs still a placeholder (not in LoreKeeper's research)",
+      "detail": [
+        "Namecheap — for registering and managing your website address (domain). The domain is tommytrunksandtyres.com.",
+        "GitHub — a safe place to store the website's code and keep a history of changes.",
+        "Netlify — the service that puts the website online so people can visit it.",
+        "You might also use later: Stripe (taking card payments online), Resend (sending emails from your website, like contact-form messages), Google Drive (storing files, receipts and photos) and Gmail (your business email).",
+        "Costs of any of these: {{ONLINE_ACCOUNTS_COSTS}} — not covered by LoreKeeper's research yet."
+      ],
+      "sources": [],
+      "chatgpt_prompt": "Explain in plain English, for a beginner, what Namecheap, GitHub and Netlify each do and how they work together to put a small business website online. Also explain briefly what Stripe, Resend, Google Drive and Gmail could be used for in a small used-car business."
+    },
+    {
+      "id": "dealer-licence",
+      "title": "Look into a Queensland motor dealer licence",
+      "why": "If you trade in used cars as part of a business, Queensland requires a motor dealer licence. It's better to find out before you start buying to resell.",
+      "label": "Editable · LoreKeeper research, 18 Dec 2026",
+      "detail": [
+        "When it's needed: \"If you trade in used motor vehicles at all as part of a business operation, you must have a motor dealer licence\", or work for a licensed dealer as a registered salesperson. (From a search-engine copy of the official page, because the live page was down.)",
+        "No set number of cars. The only exception is a genuinely private sale: \"offering a vehicle for sale as a private individual (not as a business operator or employee)\", where \"the sale is not a part of a business operation (e.g. making a sale for the purpose of earning profit)\".",
+        "Cars sold per year: there is no \"a few cars a year\" exemption. A secondary guide says a person carries on business as a dealer if they hold themselves out as one, \"either generally or for a single transaction\". That wording comes from a secondary source: UNVERIFIED against the Act text.",
+        "Fees for 2026-27: individual motor dealer licence $1,709.00 for 1 year, $3,205.00 for 3 years. Corporate motor dealer licence $973.00 for 1 year, $1,755.00 for 3 years. Criminal history check $47.35 per person. Motor salesperson registration $401.10 for 1 year, $681.50 for 3 years. (Office of Fair Trading fee schedule 2026-27, as quoted in search-engine copies.)",
+        "ABLIS says an application must include \"an application fee\", \"a licence issue fee\" and the criminal history check fee. Whether the figures above already include a separate application fee is UNVERIFIED, because the PDF could not be opened.",
+        "Eligibility: must be 18 or older, a suitable person, and hold the relevant qualification. A criminal history check is done. Must pass required training courses, which are units from the AUR training package. Training cost: UNVERIFIED (set by each training provider).",
+        "How to apply: use Form 1-1 (individual) or Form 1-2 (corporation), or apply online. Attach a certified copy of ID, evidence of the qualification, and payment. Processing takes 4 to 6 weeks. The licence lasts 1 or 3 years.",
+        "Contact: Industry Licensing Unit, Office of Fair Trading, GPO Box 3111, Brisbane QLD 4001, phone 13 QGOV (13 74 68), email ilu@justice.qld.gov.au.",
+        "After licensing, dealers carry legal warranties: Class A warranty (car under 160,000 km and under 10 years old): 3 months or 5,000 km, whichever comes first. Class B warranty (car over 160,000 km or over 10 years old): 30 days or 1,000 km, whichever comes first.",
+        "Duty saving for licensed dealers: a licensed \"vehicle dealer\" does not pay vehicle registration duty when a vehicle is registered or transferred into the dealer's name as trading stock (Duties Act 2001 s389).",
+        "Stamp duty for an unlicensed flipper: the buyer pays vehicle registration duty and the transfer fee when the registration is transferred. So an unlicensed flipper pays duty every time they transfer a car into their own name. Duty for a 1 to 4 cylinder light vehicle valued up to $100,000 is $3.00 per $100 of value or part of $100 (for example, a $15,000 used 4-cylinder car attracts $450 duty).",
+        "Dealer plates let an unregistered vehicle be driven on the road. LoreKeeper's calculation gives about $704.44 a year or $352.19 for 6 months, before CTP. This is UNVERIFIED: confirm with the TMR quote tool.",
+        "Nothing here is legal advice. Check with the Office of Fair Trading."
+      ],
+      "sources": [
+        "https://www.business.qld.gov.au/industries/manufacturing-retail/retail-wholesale/motor/apply-licence-registration/motor-dealer",
+        "https://ablis.business.gov.au/service/qld/motor-dealer-licence/39048",
+        "https://www.carassessments.com.au/guides/car-dealer-licence/qld",
+        "https://www.publications.qld.gov.au/ckan-publications-attachments-prod/resources/a200e2ee-51b2-4f1e-931d-771056e2e4a4/oft-fee-schedule-2026-27-with-chc-fee.pdf",
+        "https://www.legalaid.qld.gov.au/Find-legal-information/Cars-and-driving/Buying-a-car",
+        "https://classic.austlii.edu.au/au/legis/qld/consol_act/da200193/s389.html",
+        "https://ectd.com.au/tools/stamp-duty/qld-car",
+        "https://www.service.transport.qld.gov.au/quotetool/DealerPlateRegistrationQuote.jsp"
+      ],
+      "chatgpt_prompt": "In Queensland, Australia, when does someone who buys, repairs and resells used cars need a motor dealer licence? Please explain in plain English, point me to the official Queensland Government page, and list the related rules I should read about. Please don't guess fees or legal thresholds, and remind me to check with the official source."
+    },
+    {
+      "id": "insurance",
+      "title": "Get insurance",
+      "why": "Insurance protects you if a car is damaged, stolen, or if someone gets hurt or something goes wrong while you're working on or selling cars.",
+      "label": "Editable · LoreKeeper research, 18 Dec 2026",
+      "detail": [
+        "Compulsory third party (CTP): covers injury to people. It is usually included in registration.",
+        "Workers' compensation: required in QLD if you employ workers. A sole trader is not covered for themselves.",
+        "Public liability: covers injury to other people or damage to their property.",
+        "Product liability: may be needed by anyone who sells or supplies goods.",
+        "Motor trade insurance: packages can combine stock and property cover, motor trade road risks, public and products liability, and business interruption.",
+        "Insurance premiums: no fixed price; they depend on quotes. UNVERIFIED."
+      ],
+      "sources": [
+        "https://business.gov.au/risk-management/insurance/business-insurance",
+        "https://www.worksafe.qld.gov.au/workers-compensation/who-needs-workers-compensation-insurance",
+        "https://www.mainstay.com.au/motor-trade.php"
+      ],
+      "chatgpt_prompt": "I'm starting a small business in Queensland that buys used cars, repairs them and resells them. In plain English, what types of insurance should I ask an insurance broker about, and what questions should I ask? Please don't guess prices."
+    },
+    {
+      "id": "records",
+      "title": "Set up record-keeping for tax",
+      "why": "Writing down every dollar in and out — what you paid for each car, repairs, fees and what it sold for — shows your real profit and makes tax time simple.",
+      "label": "Editable · LoreKeeper research, 18 Dec 2026",
+      "detail": [
+        "Keep most records for 5 years.",
+        "Records must show the date, amount, description, GST details and purpose of each transaction.",
+        "Records must be in English, must not be altered, and must be able to be produced if the ATO asks.",
+        "For each purchase of second-hand goods: the seller's name and address, a description of the goods, the purchase date and the amount paid.",
+        "GST registration is required when GST turnover (gross business income, not profit) is $75,000 or more, looking back over the current and previous 11 months or forward over the current and next 11 months. Register within 21 days of passing the threshold. Once registered, you lodge a BAS.",
+        "Second-hand goods bought from private sellers: a GST-registered reseller \"can claim GST credits for your purchases of second-hand goods even if the price you paid did not include GST\", for goods bought for resale from sellers who don't charge GST. If the car cost more than $300, the credit can only be claimed once the car is sold. The credit is the lesser of 1/11 of the purchase price and the GST in the resale price.",
+        "Licensed dealers must also keep a transactions register, entered within 24 hours (secondary source).",
+        "A simple per-car sheet: date, car, buy price, repair costs, fees, sale price, profit.",
+        "Consider talking to an accountant."
+      ],
+      "sources": [
+        "https://www.ato.gov.au/business/record-keeping-for-business/overview-of-record-keeping-rules-for-business",
+        "https://ato.gov.au/registeringforGST",
+        "https://www.ato.gov.au/Business/GST/In-detail/Rules-for-specific-transactions/GST-and-second-hand-goods?page=3",
+        "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/in-detail/rules-for-specific-transactions/gst-and-second-hand-goods/claiming-your-gst-credits",
+        "https://www.carassessments.com.au/guides/car-dealer-licence/qld"
+      ],
+      "chatgpt_prompt": "I'm a sole trader in Queensland starting a used-car flipping business. In plain English, what records should I keep for each car and for the business overall for Australian tax, and how could I set up a simple spreadsheet to track profit per car? Please point me to official ATO guidance."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0B">
+<title>Ownership guide — Tommy Trunks and Tyres</title>
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+</head>
+<body data-page="guide">
+<header class="top"><div class="top-inner">
+  <a class="brand" href="dashboard.html"><img class="logo-slot logo-img" data-logo="filled" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"><span class="brand-name" aria-hidden="true">Tommy Trunks<br>and Tyres<small>The Backroom</small></span></a>
+  <button type="button" class="btn" data-lock>Lock</button>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="car-hunter.html">Car Hunter</a>
+  <a href="coach.html">Coach</a>
+  <a href="thinking.html">Thinking Space</a>
+  <a href="learn.html">Learn &amp; Mindset</a>
+  <a href="step-by-step.html">Step by Step</a>
+  <a href="youtube.html">YouTube Plan</a>
+  <a href="courses.html">Courses Plan</a>
+  <a href="linked.html">All Linked Together</a>
+  <a href="ownership.html">Ownership</a>
+  <a href="guide.html" aria-current="page">Guide</a>
+  <a href="settings.html">Settings</a>
+  <a href="index.html">Public page</a>
+</nav></header>
+<main>
+  <h1>📖 Guide: move the site to your own accounts</h1>
+  <p class="lead">Plain-English steps for owning the site outright. Take them one at a time. If you get stuck, use the ChatGPT prompt at the bottom.</p>
+  <ol class="steps-guide">
+    <li class="card" id="step1"><h2>Create a free Netlify account</h2><p>Netlify is the service that puts your website online.</p><p>Go to netlify.com and tap <strong>Sign up</strong>. You can sign up with an email or with GitHub.</p><p>Choose the free plan. Cost: <span class="cost">A$0</span> on the free plan.</p></li>
+    <li class="card" id="step2"><h2>Create a free GitHub account and upload the source</h2><p>GitHub is a safe place to store the website's files.</p><p>Go to github.com and create a free account. Cost: <span class="cost">A$0</span>.</p><p>Tap <strong>New repository</strong>, name it (for example <em>tommy-trunks-site</em>) and choose <strong>Private</strong>.</p><p>Unzip the downloaded source, then use <strong>Add file → Upload files</strong> to upload everything inside it, and save (commit).</p><p>In Netlify, choose <strong>Add new site → Import an existing project</strong>, pick GitHub, and select your private repo. Leave the build settings empty (this site needs no build step) and deploy.</p></li>
+    <li class="card" id="step3"><h2>Point tommytrunksandtyres.com at Netlify</h2><p>In Netlify, open <strong>Domain management</strong> and add <strong>tommytrunksandtyres.com</strong>. Netlify then shows you exactly what to set up.</p><p><strong>Option A:</strong> switch the domain's nameservers to the Netlify DNS nameservers Netlify shows you, in your Namecheap account.</p><p><strong>Option B:</strong> keep Namecheap's DNS and add the <strong>A record</strong> and <strong>CNAME</strong> exactly as Netlify shows them.</p><p>Adding the DNS records costs <span class="cost">A$0</span>. The domain's yearly renewal is about US$19.98, roughly A$31 a year (Namecheap price as reported 18 Dec 2026; check your Namecheap account for the exact amount).</p><p>DNS changes can take a while to show up. Netlify turns on the secure padlock (HTTPS) automatically once the domain is connected.</p></li>
+    <li class="card" id="step4"><h2>Change the dashboard password to one only you know</h2><p>Right now the staging "Enter code" screen is only a preview lock, not real security.</p><p><strong>Option 1 — Netlify Identity</strong> (free tier, <span class="cost">A$0</span>): turn on Identity for the site in Netlify, invite your own email, and set your own password from the invite email. The Backroom pages then need your login. Check the current Netlify docs, because Identity has changed over time.</p><p><strong>Option 2 — Netlify site password</strong> (paid plan — check current Netlify pricing): in the site's settings, turn on password protection and type a password only you know. Netlify then asks for it before showing the site.</p><p>Either way, pick a password you haven't used anywhere else.</p></li>
+  </ol>
+  <section class="card">
+    <h2>Stuck? Ask ChatGPT</h2>
+    <p class="note">Copy this, change "step X", describe what you see, then paste it into ChatGPT.</p>
+    <pre class="prompt" id="guidePrompt">I'm setting up my website tommytrunksandtyres.com on my own Netlify and GitHub accounts, and I'm not technical.
+I'm stuck on step X (1 = Netlify account, 2 = GitHub private repo and connecting it to Netlify, 3 = pointing the Namecheap domain at Netlify, 4 = changing the dashboard password).
+Here's what I see on my screen:
+[describe what's on your screen, or paste the error message]
+Please explain in plain English, one small step at a time, what to tap next. Don't ask me to share passwords.</pre>
+    <button type="button" class="btn primary" data-copy="guidePrompt">📋 Copy prompt for ChatGPT</button>
+  </section>
+  <p><a class="btn" href="ownership.html">← Back to Ownership</a></p>
+
+    <section class="card owner-held" id="ownerGithubGuide" aria-labelledby="oggTitle">
+    <h2 id="oggTitle">🧭 Owner &amp; GitHub guide: for handover day</h2>
+    <p class="held-note"><strong>Held by Mr Trace Robbinicus dé Bankarius for now.</strong> He keeps the GitHub repo (Tracebankarius) and looks after tech support. This is ready to hand over whenever Tommy chooses to take over, in his own time.</p>
+    <p>Written in plain English for Tommy, for whenever he is ready to take over. Nothing here needs doing yet.</p>
+    <details open><summary><strong>Part 1 · Who looks after the code for now</strong></summary>
+      <ol>
+        <li>The website code lives in a private GitHub repository owned by Mr Trace Robbinicus dé Bankarius (GitHub name <strong>Tracebankarius</strong>).</li>
+        <li>Tommy does not need GitHub or code access yet. If anything needs fixing, Mr Trace Robbinicus dé Bankarius handles it.</li>
+        <li>The site code download and file map are kept on the Handover and Ownership pages until handover day.</li>
+      </ol>
+    </details>
+    <details><summary><strong>Part 2 · When Tommy chooses to take over: GitHub</strong></summary>
+      <ol>
+        <li>GitHub is a free online cupboard for website files. Tommy can make his own free account at <strong>github.com</strong> whenever he likes.</li>
+        <li>On handover day, Mr Trace Robbinicus dé Bankarius hands over the code, or moves the repository to Tommy's account.</li>
+        <li>Keep <strong>Tracebankarius</strong> added as a collaborator, so tech support is always there: open the repository, go to <strong>Settings → Collaborators → Add people</strong>, type <strong>Tracebankarius</strong> and send the invite.</li>
+        <li>To save a later edit: open the file on GitHub, tap the pencil, make the change, and tap <strong>Commit changes</strong>.</li>
+      </ol>
+    </details>
+    <details><summary><strong>Part 3 · Hosting and domains</strong></summary>
+      <ol>
+        <li>Hosting is the service that shows the site to visitors. Netlify's free plan can do this (A$0 on the free plan).</li>
+        <li>The six domains were bought on 18 Dec 2026 and expire on 18 Dec 2027. <strong>Auto-renew is off</strong>, so before 18 Dec 2027 they need renewing, or auto-renew turning on, in Namecheap.</li>
+        <li>To connect tommytrunksandtyres.com, follow step 3 in the ownership guide.</li>
+      </ol>
+    </details>
+    <details><summary><strong>Part 4 · Safe edits without breaking anything</strong></summary>
+      <ol>
+        <li>Before any change, keep a fresh copy of the code so it can always go back.</li>
+        <li>Change one thing at a time. Save, then check the page on a phone too.</li>
+        <li>Change words only. Leave the symbols around them, like &lt;p&gt; and &lt;/p&gt;, as they are.</li>
+        <li>Don't rename files, and keep placeholders like {{PRICE}} until the real detail is ready.</li>
+      </ol>
+    </details>
+    <details><summary><strong>Part 5 · Every built-in feature</strong></summary>
+      <ul>
+        <li><strong>The Backroom</strong>, <strong>Today's Three</strong>, <strong>Coach</strong> and the Custom GPT setup pack.</li>
+        <li><strong>Connect your ChatGPT</strong> (optional, Coach and Settings pages).</li>
+        <li><strong>Ask Buddy</strong>, <strong>Human Design layer</strong>, <strong>Thinking Space</strong>, <strong>Car Hunter</strong>.</li>
+        <li><strong>Tutorial</strong>, <strong>Settings and backups</strong>, <strong>background music</strong> button.</li>
+        <li><strong>Public pages</strong>: cars for sale, how-to guides, demos, family of sites, Sell Your Car form.</li>
+      </ul>
+    </details>
+  </section>
+</main>
+<footer><p class="footer-brand">Tommy Trunks and Tyres · tommytrunksandtyres.com</p><p class="note">A printable copy is in GUIDE-OWNERSHIP.md.</p></footer>
+<script src="js/common.js"></script>
+<script src="js/tomkey.js"></script>
+<script src="js/bgtrack.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>{TTT.guard();});</script>
+<script src="js/hd.js"></script>
+<script src="js/gptpack.js"></script>
+<script src="js/backroom.js"></script>
+</body>
+</html>

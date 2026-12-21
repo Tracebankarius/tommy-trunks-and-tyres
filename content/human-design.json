@@ -1,0 +1,500 @@
+{
+ "_note": "Human Design layer — personal guidance, not professional advice. The site never calculates a chart, never asks for birth details and never fills in a design: every field starts blank and is saved on this device only. Edit the wording below to change what the Backroom shows.",
+ "label": "Personal guidance, not professional advice",
+ "types": [
+  "Manifestor",
+  "Generator",
+  "Manifesting Generator",
+  "Projector",
+  "Reflector"
+ ],
+ "strategies": [
+  "To inform",
+  "To respond",
+  "To respond, then inform",
+  "Wait for the invitation",
+  "Wait a lunar cycle"
+ ],
+ "strategyByType": {
+  "Manifestor": "To inform",
+  "Generator": "To respond",
+  "Manifesting Generator": "To respond, then inform",
+  "Projector": "Wait for the invitation",
+  "Reflector": "Wait a lunar cycle"
+ },
+ "authorities": [
+  "Emotional (Solar Plexus)",
+  "Sacral",
+  "Splenic",
+  "Ego (Heart)",
+  "Self-Projected",
+  "Mental (Environment)",
+  "Lunar"
+ ],
+ "profiles": [
+  "1/3",
+  "1/4",
+  "2/4",
+  "2/5",
+  "3/5",
+  "3/6",
+  "4/6",
+  "4/1",
+  "5/1",
+  "5/2",
+  "6/2",
+  "6/3"
+ ],
+ "centres": [
+  "Head",
+  "Ajna",
+  "Throat",
+  "G (Self)",
+  "Heart (Ego)",
+  "Sacral",
+  "Solar Plexus",
+  "Spleen",
+  "Root"
+ ],
+ "todayDefault": {
+  "line": "You can probably finish two of these today",
+  "question": "Which one of these three feels right to you?"
+ },
+ "todayByType": {
+  "Generator": {
+   "line": "What gives you energy?",
+   "question": "Which one gets an 'uh-huh' from your gut?"
+  },
+  "Manifesting Generator": {
+   "line": "What gives you energy?",
+   "question": "Which one gets an 'uh-huh' from your gut?"
+  },
+  "Projector": {
+   "line": "Where are you invited or recognised?",
+   "question": "Which one of these three feels right to you?"
+  },
+  "Manifestor": {
+   "line": "Which one do you feel moved to start?",
+   "question": "Who should you let know?"
+  },
+  "Reflector": {
+   "line": "Take your time and see how these sit over a few days.",
+   "question": "Which one of these three feels right to you?"
+  }
+ },
+ "authorityAdd": {
+  "Emotional (Solar Plexus)": "Sleep on big decisions"
+ },
+ "pause": {
+  "intro": "A short pause before you pick. Personal guidance, not professional advice.",
+  "byType": {
+   "Generator": "Which of these feels energising? Trust your gut before you choose.",
+   "Manifesting Generator": "Which of these feels energising? Trust your gut before you choose.",
+   "Projector": "Which of these have you been invited into or recognised for?",
+   "Manifestor": "Which one do you feel moved to start? Who might you let know?",
+   "Reflector": "Give it time; check in over a few days."
+  },
+  "byAuthority": {
+   "Emotional (Solar Plexus)": "No rush. Sleep on the big ones.",
+   "Sacral": "Notice your gut response: an 'uh-huh' or an 'un-uh'.",
+   "Splenic": "What's your first quiet instinct?",
+   "Ego (Heart)": "Which one do you truly want?",
+   "Self-Projected": "Talk it out loud. Which sounds right?",
+   "Mental (Environment)": "Talk it through with someone you trust, in a place that feels right.",
+   "Lunar": "Give it time; check in over a few days."
+  },
+  "fallback": "Take a breath. Which one of these three feels right to you?"
+ },
+ "progress": {
+  "0": "Your three for today are ready when you are.",
+  "1": "You've done 1 of your 3 for today! Good job. How's the energy?",
+  "2": "You've done 2 of your 3 for today! Good job. How's the energy?",
+  "3": "You've done 3 of your 3 for today! Great work. How's the energy?"
+ },
+ "profileLineNames": {
+  "1": "Investigator",
+  "2": "Hermit",
+  "3": "Martyr",
+  "4": "Opportunist",
+  "5": "Heretic",
+  "6": "Role Model"
+ },
+ "profileLines": {
+  "1": "Line 1 likes to research and understand the basics first.",
+  "2": "Line 2 learns naturally and likes time alone to practise.",
+  "3": "Line 3 learns by trying, making mistakes and adjusting.",
+  "4": "Line 4 learns through people and sharing with others.",
+  "5": "Line 5 likes practical fixes that solve a real problem.",
+  "6": "Line 6 learns by watching, then leads by example."
+ },
+ "profilePrompts": {
+  "1": [
+   "What do I want to understand better before I decide?",
+   "What facts do I still need to look up?"
+  ],
+  "2": [
+   "What comes naturally to me with cars?",
+   "When do I do my best thinking on my own?"
+  ],
+  "3": [
+   "What did I try, and what did I learn from it?",
+   "What would I do differently next time?"
+  ],
+  "4": [
+   "Who could I talk to about this?",
+   "Who have I helped lately, and how did it feel?"
+  ],
+  "5": [
+   "What problem can I solve for someone today?",
+   "What practical fix would make the biggest difference?"
+  ],
+  "6": [
+   "What have I learned by watching others?",
+   "What example would I like to set?"
+  ]
+ },
+ "generalPrompts": [
+  "What worked today and why?",
+  "What didn't feel right?"
+ ],
+ "centreEncouragements": {
+  "Head": {
+   "defined": "Trust the questions that inspire you",
+   "undefined": "You don't have to answer every question that pops up"
+  },
+  "Ajna": {
+   "defined": "Trust your ideas",
+   "undefined": "You don't have to be certain about everything"
+  },
+  "Throat": {
+   "defined": "Your voice has a steady way of getting things done",
+   "undefined": "You don't have to speak up before you're ready"
+  },
+  "G (Self)": {
+   "defined": "Trust your own sense of direction",
+   "undefined": "The right place and people help you find your way"
+  },
+  "Heart (Ego)": {
+   "defined": "Back yourself when you make a promise",
+   "undefined": "You have nothing to prove to anyone"
+  },
+  "Sacral": {
+   "defined": "Notice what gives you energy and follow that",
+   "undefined": "Rest is part of getting things done"
+  },
+  "Solar Plexus": {
+   "defined": "Let your feelings settle before big decisions",
+   "undefined": "You don't have to ride other people's emotional waves"
+  },
+  "Spleen": {
+   "defined": "Trust your quiet instincts",
+   "undefined": "You can let go of what doesn't feel healthy for you"
+  },
+  "Root": {
+   "defined": "Your steady drive can carry you through",
+   "undefined": "You don't have to rush to relieve pressure"
+  }
+ },
+ "motorGuidance": {
+  "Throat": "Your Throat is defined: ideas can move into words and action fairly directly. It can still help to pause and check it feels right.",
+  "G (Self)": "Your G centre is defined: you may have a steady sense of direction. Trust it, and let others know where you're heading.",
+  "Root": "Your Root is defined: you may work in steady bursts of drive. Take breaks so the pace stays comfortable.",
+  "none": "With your Throat, G and Root undefined, waiting and responding before you start can feel easier than pushing to initiate. Let the right moment come to you."
+ },
+ "tutorialCards": {
+  "title": "Here's how you were designed to make decisions and thrive in business",
+  "type": {
+   "Manifestor": "As a Manifestor, you can start things. Letting people know before you act can make things smoother.",
+   "Generator": "As a Generator, your energy responds. Notice what lights you up and follow that.",
+   "Manifesting Generator": "As a Manifesting Generator, you respond, then move quickly, and can juggle more than one thing.",
+   "Projector": "As a Projector, you're here to guide. Invitations and recognition open the way.",
+   "Reflector": "As a Reflector, you sense what's around you. Give big decisions time."
+  },
+  "strategy": {
+   "To inform": "Strategy: to inform. A quick heads-up to the people involved can help.",
+   "To respond": "Strategy: to respond. Wait for something to respond to, then notice your gut.",
+   "To respond, then inform": "Strategy: respond first, then let people know what you're doing.",
+   "Wait for the invitation": "Strategy: wait for the invitation, especially for big steps.",
+   "Wait a lunar cycle": "Strategy: wait a lunar cycle before big decisions."
+  },
+  "authority": {
+   "Emotional (Solar Plexus)": "Authority: emotional. There's no truth in the now; sleep on big decisions.",
+   "Sacral": "Authority: sacral. Listen for the gut's 'uh-huh' or 'un-uh'.",
+   "Splenic": "Authority: splenic. Your first quiet instinct matters, and it's in the moment.",
+   "Ego (Heart)": "Authority: ego. Ask what you truly want and what you're willing to commit to.",
+   "Self-Projected": "Authority: self-projected. Talk it out loud and hear what sounds right.",
+   "Mental (Environment)": "Authority: mental. Talk it through with trusted people in the right environment.",
+   "Lunar": "Authority: lunar. Check in with yourself over the days before deciding."
+  },
+  "profile": "Profile {profile}: {lines}",
+  "closing": "Use your own inner guidance before choosing what to do next. Personal guidance, not professional advice."
+ },
+ "reflections": {
+  "type": {
+   "Generator": "What gave me energy in the business this week?",
+   "Manifesting Generator": "What gave me energy in the business this week?",
+   "Projector": "Where was I invited or recognised this week?",
+   "Manifestor": "What did I feel moved to start, and who did I let know?",
+   "Reflector": "How did this week feel, looking back over a few days?"
+  },
+  "authority": {
+   "Emotional (Solar Plexus)": "Which decision could I sleep on before choosing?",
+   "Splenic": "What was my first quiet instinct today?",
+   "Ego (Heart)": "What do I truly want from this business?",
+   "Self-Projected": "If I say it out loud, what sounds right?",
+   "Sacral": "Which choice gets an 'uh-huh' from my gut?",
+   "Mental (Environment)": "Who could I talk this through with?",
+   "Lunar": "How does this decision feel over a few days?"
+  },
+  "centres": {
+   "Ajna": "Which of my ideas feels worth trying?",
+   "Solar Plexus": "Which feelings are mine, and which did I pick up from others?",
+   "Sacral": "What work left me feeling energised?",
+   "Root": "Where can I slow down instead of rushing?",
+   "Throat": "What do I want to say, and when is the right time?",
+   "Head": "Which questions are worth my attention?",
+   "G (Self)": "Am I in the right place, with the right people?",
+   "Heart (Ego)": "What promise to myself do I want to keep?",
+   "Spleen": "What does my instinct say about this car or deal?"
+  }
+ },
+ "learnTags": {
+  "audiobooks": {
+   "How to Win Friends and Influence People": {
+    "lines": [
+     4,
+     5
+    ],
+    "why": "About getting on well with people, which suits learning through others and solving problems for them."
+   },
+   "Rich Dad Poor Dad": {
+    "lines": [
+     1,
+     5
+    ],
+    "why": "Explains ideas about money and assets, good for researching the basics."
+   },
+   "Jonathan Livingston Seagull": {
+    "lines": [
+     2,
+     6
+    ],
+    "why": "About doing your own thing and getting better at it, good for practising alone and leading by example."
+   },
+   "The Tao Te Ching (with Wayne Dyer)": {
+    "lines": [
+     2,
+     6
+    ],
+    "why": "Calm, patient thinking, good for quiet reflection."
+   },
+   "Chillstep for relaxing": {
+    "lines": [
+     2,
+     6
+    ],
+    "why": "Relaxing listening for quiet time."
+   },
+   "The 7 Habits of Highly Effective People": {
+    "lines": [
+     1,
+     6
+    ],
+    "why": "A well-known framework to study and then live by example."
+   },
+   "Atomic Habits": {
+    "lines": [
+     1,
+     3
+    ],
+    "why": "Small habits you can try, adjust and repeat."
+   },
+   "The Alchemist": {
+    "lines": [
+     3,
+     5
+    ],
+    "why": "A story about following a path and learning along the way."
+   },
+   "The Power of Your Subconscious Mind": {
+    "lines": [
+     2,
+     6
+    ],
+    "why": "Reflective thinking for quiet time."
+   },
+   "The Magic of Thinking Big": {
+    "lines": [
+     3,
+     5
+    ],
+    "why": "Encourages trying bigger ideas and practical action."
+   }
+  },
+  "lessons": {
+   "basics-1": {
+    "lines": [
+     1
+    ],
+    "why": "Learning the basics first."
+   },
+   "basics-2": {
+    "lines": [
+     1,
+     4
+    ],
+    "why": "A careful check you learn step by step."
+   },
+   "basics-3": {
+    "lines": [
+     1,
+     3
+    ],
+    "why": "Hands-on checks you learn by trying."
+   },
+   "basics-4": {
+    "lines": [
+     1,
+     5
+    ],
+    "why": "Knowing what a warning means helps solve the problem."
+   },
+   "basics-5": {
+    "lines": [
+     1,
+     4
+    ],
+    "why": "Safety basics before working with others or alone."
+   },
+   "deal-1": {
+    "lines": [
+     1,
+     5
+    ],
+    "why": "Spotting value is a practical skill."
+   },
+   "deal-2": {
+    "lines": [
+     1
+    ],
+    "why": "Comparing listings is research."
+   },
+   "deal-3": {
+    "lines": [
+     3,
+     4
+    ],
+    "why": "Trying different places and people to find cars."
+   },
+   "deal-4": {
+    "lines": [
+     1
+    ],
+    "why": "Checks that need careful research."
+   },
+   "deal-5": {
+    "lines": [
+     3,
+     5
+    ],
+    "why": "Learning from mistakes others have made."
+   },
+   "buying-1": {
+    "lines": [
+     1
+    ],
+    "why": "Preparing before you negotiate."
+   },
+   "buying-2": {
+    "lines": [
+     4
+    ],
+    "why": "Friendly questions build rapport."
+   },
+   "buying-3": {
+    "lines": [
+     5
+    ],
+    "why": "A fair offer solves the deal for both sides."
+   },
+   "buying-4": {
+    "lines": [
+     1,
+     3
+    ],
+    "why": "Inspecting is hands-on learning."
+   },
+   "buying-5": {
+    "lines": [
+     4
+    ],
+    "why": "Closing politely keeps the relationship good."
+   },
+   "fixing-1": {
+    "lines": [
+     1
+    ],
+    "why": "Planning the repairs first."
+   },
+   "fixing-2": {
+    "lines": [
+     3,
+     5
+    ],
+    "why": "Quick wins you can try."
+   },
+   "fixing-3": {
+    "lines": [
+     1
+    ],
+    "why": "Knowing the rules."
+   },
+   "fixing-4": {
+    "lines": [
+     4,
+     5
+    ],
+    "why": "Knowing when to ask for help."
+   },
+   "fixing-5": {
+    "lines": [
+     1
+    ],
+    "why": "Keeping records."
+   },
+   "selling-1": {
+    "lines": [
+     3,
+     5
+    ],
+    "why": "Practical preparation before sale."
+   },
+   "selling-2": {
+    "lines": [
+     4,
+     5
+    ],
+    "why": "Honest words that help buyers."
+   },
+   "selling-3": {
+    "lines": [
+     1
+    ],
+    "why": "Paperwork to research carefully."
+   },
+   "selling-4": {
+    "lines": [
+     1
+    ],
+    "why": "Rules to look up."
+   },
+   "selling-5": {
+    "lines": [
+     1,
+     5
+    ],
+    "why": "Working out the numbers."
+   }
+  }
+ }
+}
