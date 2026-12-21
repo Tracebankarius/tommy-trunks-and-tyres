@@ -1,0 +1,27 @@
+name: Add the two large site files
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the whole mp3 and zip from the live site and check them
+        run: |
+          mkdir -p assets
+          curl -fsSL -o assets/bg-track.mp3 https://tommytrunksandtyres.com/assets/bg-track.mp3
+          curl -fsSL -o assets/tommy-trunks-source.zip https://tommytrunksandtyres.com/assets/tommy-trunks-source.zip
+          echo "5238a5b0b4b6b7b7388a32fa8976b6e5cebe7648  assets/bg-track.mp3" | git hash-object --stdin-paths | head -1
+          test "$(git hash-object assets/bg-track.mp3)" = "5238a5b0b4b6b7b7388a32fa8976b6e5cebe7648"
+          test "$(git hash-object assets/tommy-trunks-source.zip)" = "17b295d8357721a276fc0484b93190300cebe0bc"
+          test "$(stat -c %s assets/bg-track.mp3)" = "7135109"
+          test "$(stat -c %s assets/tommy-trunks-source.zip)" = "14128988"
+      - name: Commit them
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/bg-track.mp3 assets/tommy-trunks-source.zip
+          git commit -m "Add assets/bg-track.mp3 and assets/tommy-trunks-source.zip (whole files)"
+          git push origin HEAD:main
