@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Backroom · Stripe: sign up and switch</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+<link rel="stylesheet" href="task-style.css">
+<style>
+.stripe-step { background:#121212; color:#F4F1EA; border:1px solid #C9A24E; border-radius:6px; padding:14px 16px; margin:12px 0; }
+.stripe-step h2 { font-size:19px; margin:0 0 6px; color:#F1D68A; text-transform:none; letter-spacing:.02em; }
+.stripe-step ol { margin:6px 0 0 20px; padding:0; }
+.stripe-step li { margin:6px 0; }
+.stripe-badge { display:inline-block; border:1px solid #C9A24E; border-radius:999px; padding:3px 12px; color:#F1D68A; font-weight:700; }
+.stripe-step .cost { font-weight:700; }
+</style>
+</head>
+<body data-page="stripe-steps">
+<div class="staging-banner"><strong>The Backroom.</strong> Private to Tommy.</div>
+<header class="top"><div class="top-inner">
+  <a class="brand" href="dashboard.html"><img class="logo-slot logo-img" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"></a>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="tasks.html">Today's tasks</a>
+  <a href="tasks-completed.html">Tasks completed</a>
+  <a href="three-streams.html">Three streams</a>
+  <a href="connect-chatgpt.html">Connect ChatGPT</a>
+  <a href="domains.html">Domain list</a>
+  <a href="stripe-steps.html" aria-current="page">Stripe steps</a>
+  <a href="ownership.html">Ownership</a>
+</nav>
+</header>
+<div class="page-intro card">
+  <h1>Stripe: sign up and switch</h1>
+  <p><span class="stripe-badge">Test mode only</span></p>
+  <p>Stripe is the service that lets a website take card payments. For now it is set up on this site in <strong>test mode</strong> only. Test mode uses pretend payments, so <strong>no real money is taken</strong> and nothing costs anything (<span class="cost">A$0</span>).</p>
+  <p class="note">No secret keys are kept on this website. Real payments stay off until going live is approved.</p>
+</div>
+<main>
+  <section class="stripe-step">
+    <h2>1 · Now: test mode on Mr Trace Robbinicus dé Bankarius's Stripe</h2>
+    <ol>
+      <li>While the site is looked after by Mr Trace Robbinicus dé Bankarius, Stripe stays in test mode on his account.</li>
+      <li>Tommy does not need to do anything with Stripe yet.</li>
+      <li>The optional buy-back on the <a href="ownership.html">Ownership</a> page is still a mock. No buy-back price has been set, so no payment link is connected and that button takes no payment.</li>
+    </ol>
+  </section>
+
+  <section class="stripe-step">
+    <h2>2 · Sign up: Tommy opens his own Stripe, in his own name</h2>
+    <ol>
+      <li>First, open a bank account with <strong>Up</strong> (Up Bank), in your own name.</li>
+      <li>Go to <strong>stripe.com</strong> and tap <strong>Sign up</strong>. Use your own email.</li>
+      <li>Fill in your own name and business details: Tommy Trunks and Tyres.</li>
+      <li>Start in <strong>test mode</strong> (Stripe calls it a sandbox). You can practise with pretend card numbers.</li>
+      <li>Never type a Stripe secret key into this website, a chat, or a message.</li>
+    </ol>
+  </section>
+
+  <section class="stripe-step">
+    <h2>3 · Link your Up bank account</h2>
+    <ol>
+      <li>In your Stripe account, open <strong>Settings</strong>, then <strong>Bank accounts and scheduling</strong> (payouts).</li>
+      <li>Add your Up bank account as the bank Stripe pays out to, following Stripe's own steps.</li>
+      <li>Check the account name and numbers carefully before saving.</li>
+    </ol>
+  </section>
+
+  <section class="stripe-step">
+    <h2>4 · Switch: move the site to Tommy's own Stripe</h2>
+    <ol>
+      <li>Once your own Stripe is open and your Up account is linked, tell Mr Trace Robbinicus dé Bankarius you are ready to switch.</li>
+      <li>Any payment link on this site is then changed to one from <strong>your</strong> Stripe account, so payments go to you.</li>
+      <li>The old test link on his account is turned off.</li>
+      <li>Real payments are only turned on when going live is approved. Until then, everything stays in test mode.</li>
+    </ol>
+  </section>
+
+  <section class="stripe-step">
+    <h2>Need a hand?</h2>
+    <p>Ask your ChatGPT to walk you through it one small step at a time. Or go back to the <a href="dashboard.html">Dashboard</a> and message Red.</p>
+    <p><a class="btn" href="dashboard.html">Back to the Dashboard</a></p>
+  </section>
+</main>
+<footer>
+  <p class="note">Stripe steps. Test mode only. No keys are stored here.</p>
+</footer>
+<script src="js/common.js"></script>
+<script>
+(function(){
+  if (window.TTT && !TTT.isUnlocked()) { location.replace('enter.html?next=stripe-steps.html'); return; }
+})();
+</script>
+</body>
+</html>

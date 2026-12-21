@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Backroom · Domain list</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+<link rel="stylesheet" href="task-style.css">
+<style>
+.domain-row { background:#121212; color:#F4F1EA; border:1px solid #C9A24E; border-radius:6px; padding:14px 16px; margin:12px 0; }
+.domain-row h2 { font-size:18px; margin:0 0 4px; color:#F1D68A; letter-spacing:.02em; overflow-wrap:anywhere; text-transform:none; }
+.domain-row .opens { margin:0 0 8px; }
+.domain-row label { display:block; font-weight:700; margin:6px 0 4px; }
+.domain-row input { width:100%; box-sizing:border-box; background:#0B0B0B; color:#F4F1EA; border:1px solid #A8843A; border-radius:4px; padding:10px 12px; font:inherit; min-height:48px; }
+#domainStatus { min-height:1.4em; }
+</style>
+</head>
+<body data-page="domains">
+<div class="staging-banner"><strong>The Backroom.</strong> Private to Tommy.</div>
+<header class="top"><div class="top-inner">
+  <a class="brand" href="dashboard.html"><img class="logo-slot logo-img" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"></a>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="tasks.html">Today's tasks</a>
+  <a href="tasks-completed.html">Tasks completed</a>
+  <a href="three-streams.html">Three streams</a>
+  <a href="connect-chatgpt.html">Connect ChatGPT</a>
+  <a href="domains.html" aria-current="page">Domain list</a>
+</nav>
+</header>
+<div class="page-intro card">
+  <h1>Domain list</h1>
+  <p>Tommy's six domains, and where each one points.</p>
+  <p>Change the destination on any one domain, and the first time you do, the other five fill in with the same destination. After that, you can change any one on its own.</p>
+  <p class="note">This is a note kept in this browser on this device only. Changing it here does not move any domain or change any settings.</p>
+  <p class="note">Checked 20 Dec 2026: all six domains open this same website, tommytrunksandtyres.com.</p>
+  <p id="domainStatus" class="note" role="status"></p>
+  <button type="button" class="btn" id="domainReset">Start again with the checked destinations</button>
+</div>
+<main id="domainList"></main>
+<footer>
+  <p class="note">Saved only in this browser. Nothing is sent anywhere.</p>
+</footer>
+<script src="js/common.js"></script>
+<script>
+(function(){
+  // Backroom gate, same as the other Backroom pages. Return here after the code is entered.
+  if (window.TTT && !TTT.isUnlocked()) { location.replace('enter.html?next=domains.html'); return; }
+
+  var KEY = 'ttt_domain_destinations_v1';
+  var CHECKED = 'This website (tommytrunksandtyres.com)';
+  var DOMAINS = [
+    'tommytrunksandtyres.com',
+    'tomtnt.com',
+    'tommytrunksandtyresteaches.com',
+    'tomtntt.com',
+    'tomtnt.app',
+    'tomtntt.app'
+  ];
+
+  function fresh(){
+    var d = {};
+    DOMAINS.forEach(function(n){ d[n] = CHECKED; });
+    return { filledOnce: false, destinations: d };
+  }
+  function load(){
+    try {
+      var raw = localStorage.getItem(KEY);
+      if (!raw) return fresh();
+      var s = JSON.parse(raw);
+      if (!s || typeof s !== 'object' || !s.destinations) return fresh();
+      var f = fresh();
+      DOMAINS.forEach(function(n){ if (typeof s.destinations[n] === 'string') f.destinations[n] = s.destinations[n]; });
+      f.filledOnce = !!s.filledOnce;
+      return f;
+    } catch (e) { return fresh(); }
+  }
+  function save(s){ try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
+
+  var state = load();
+  var root = document.getElementById('domainList');
+  var status = document.getElementById('domainStatus');
+
+  function render(){
+    root.innerHTML = '';
+    DOMAINS.forEach(function(n, i){
+      var row = document.createElement('section');
+      row.className = 'domain-row';
+      var h = document.createElement('h2'); h.textContent = (i + 1) + '. ' + n;
+      var opens = document.createElement('p'); opens.className = 'opens note';
+      var a = document.createElement('a'); a.href = 'https://' + n; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'Open ' + n;
+      opens.appendChild(a);
+      var lab = document.createElement('label'); lab.setAttribute('for', 'dest-' + i); lab.textContent = 'Points to';
+      var inp = document.createElement('input');
+      inp.type = 'text'; inp.id = 'dest-' + i; inp.setAttribute('data-domain', n);
+      inp.autocomplete = 'off';
+      inp.value = state.destinations[n];
+      inp.addEventListener('change', function(){ onChange(n, inp.value); });
+      row.appendChild(h); row.appendChild(opens); row.appendChild(lab); row.appendChild(inp);
+      root.appendChild(row);
+    });
+  }
+
+  function onChange(n, value){
+    value = value.trim();
+    if (value === state.destinations[n]) { render(); return; }
+    if (!state.filledOnce) {
+      DOMAINS.forEach(function(d){ state.destinations[d] = value; });
+      state.filledOnce = true;
+      status.textContent = 'Saved. All six now say: ' + (value || '(blank)');
+    } else {
+      state.destinations[n] = value;
+      status.textContent = 'Saved. Only ' + n + ' changed.';
+    }
+    save(state);
+    render();
+  }
+
+  document.getElementById('domainReset').addEventListener('click', function(){
+    state = fresh();
+    save(state);
+    status.textContent = 'Back to the checked destinations.';
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

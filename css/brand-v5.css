@@ -1,0 +1,117 @@
+/* ===== v5: the four-mark logo brief applied to the whole site. Private staging. =====
+   Five colours only: #004225 hero, #1F3A5F supporting, #C0C5CC silver lines and accents, #3A3F44 graphite, #E6E8EA mist.
+   No gradients, except the one brushed-silver sheen already inside the emblem artwork. */
+
+@font-face{font-family:"Jost";src:url("../assets/fonts/Jost-Variable.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+
+/* Flat silver instead of the v4 metallic sheens */
+:root{--silver-metal:#C0C5CC;--silver-line:#C0C5CC}
+header.top{border-bottom:1px solid var(--silver);border-image:none}
+header.top::after{background:#C0C5CC;opacity:.55}
+footer{border-top:1px solid var(--silver);border-image:none}
+.btn.primary,button.primary,.cta-block .btn,nav.owner a[aria-current=page],.demo-slot .play,
+ol.steps-guide>li::before,.profile-badge,.mode-toggle .btn[aria-pressed=true],.today-num{background:#C0C5CC;box-shadow:none}
+.progress>div{background:#C0C5CC}
+
+/* Headings in the logo's Jost SemiBold. Body text stays the system font for easy reading. */
+h1,h2,h3,.cta-block h2,.today-q,.nudge{font-family:"Jost",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:600;letter-spacing:0}
+h1{letter-spacing:.005em}
+
+/* Brand names and domain names in the round 2 logo lettering: Jost SemiBold, capitals, generous spacing */
+.brand-lettering{font-family:"Jost",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.92em;overflow-wrap:break-word}
+.brand-lettering.domain{letter-spacing:.03em;overflow-wrap:break-word;word-break:normal}
+h1 .brand-lettering,h2 .brand-lettering{font-size:.86em;letter-spacing:.1em}
+
+
+/* Calm, premium surfaces: thin silver lines, consistent corners */
+.card,.tile,.arm,.site-card,.hero-spiral,.hero-art-slot,.callred,.platform,.dbox{border-width:1px}
+.btn,button,.button{border-radius:8px}
+.pill,.tag,.hd-label,.status{letter-spacing:.04em}
+
+/* Motifs stay a subtle framework: faint, single, never wallpaper */
+.hero-spiral .metatron,.hero-spiral .spiral-art{opacity:.05}
+footer::before{opacity:.04}
+.motif-divider{opacity:.45}
+
+/* Domain names: keep each domain on one line where it fits */
+.site-card .dom,.domain-row strong{overflow-wrap:break-word;word-break:normal}
+.site-card .dom{font-size:var(--fs-sm);letter-spacing:.01em}
+.domain-row strong{font-size:var(--fs-sm);letter-spacing:.02em}
+
+/* Background music control: one tap, five palette colours only */
+.music-bar{display:flex;justify-content:flex-end;max-width:var(--content-max);margin:0 auto;padding:var(--space-4) var(--space-5) 0}
+.music-btn{min-height:48px;min-width:48px;padding:var(--space-4) var(--space-5);border-radius:999px;border:1px solid #C0C5CC;background:#3A3F44;color:#E6E8EA;font:600 15.2px/1.2 "Jost",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.03em;cursor:pointer}
+.music-btn.is-on{background:#1F3A5F;color:#E6E8EA;border-color:#C0C5CC}
+.music-btn:focus-visible{outline:3px solid #C0C5CC;outline-offset:2px}
+
+/* Connect ChatGPT panel, file map and guide cards */
+.plug-buttons{gap:var(--space-4);margin:var(--space-5) 0}
+.plug-buttons .btn{flex:1 1 auto}
+#plugStatus{min-height:1.6em}
+.plug-help summary{min-height:48px;display:flex;align-items:center;cursor:pointer}
+.file-map dt{font-weight:700;color:#C0C5CC;margin-top:var(--space-5)}
+.file-map dd{margin:var(--space-2) 0 0 0}
+.prompt-box{white-space:pre-wrap;word-break:break-word;max-height:420px;overflow:auto}
+
+/* Five colours only: replace leftover off-palette text colours */
+.lead,.tag,.section-head p,.disclaimer,.demo-msg,.site-card .purpose{color:#E6E8EA}
+
+/* ===== v5 ornaments from the brand sheets, drawn in polished silver on the five-colour palette. Subtle, never over text. ===== */
+/* Green tonal shades: #004225 with a soft steel-blue and lighter racing-green tonal lift. Flat colours, no gradient sheen. */
+:root{--green-deep:#00331C;--green-lift:#0A5230;--green-tint:rgba(0,66,37,.55)}
+body{background-color:#004225}
+.hero-spiral{background-color:#0A5230}
+
+/* Faint sacred-geometry texture: Metatron / tesseract / Flower of Life linework, very low opacity, behind everything */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:url('../brand/ornaments/geo-texture.svg') center top / 377px 377px repeat;opacity:.035}
+body>*{position:relative;z-index:1}
+.staging-banner{z-index:2}
+header.top{z-index:3}
+
+/* Tyre-tread corner frames on hero panels and the hero art slots */
+.hero-spiral::before,.hero-art-slot::after{content:"";position:absolute;width:55px;height:55px;pointer-events:none;background:url('../brand/ornaments/corner-tread.svg') center / contain no-repeat;opacity:.38;z-index:0}
+.hero-spiral::before{left:8px;top:8px}
+.hero-art-slot::after{right:8px;bottom:8px;transform:rotate(180deg)}
+.hero-art-slot{position:relative}
+
+/* Section dividers: Vesica Piscis and Flower of Life, alternating, subtle */
+.motif-divider{background-image:url('../brand/ornaments/divider-vesica.svg');opacity:.5}
+.motif-divider:nth-of-type(even){background-image:url('../brand/ornaments/divider-flower.svg')}
+
+/* Golden-spiral road motif: faint, once, in the footer corner beside the tesseract */
+footer::after{content:"";position:absolute;left:-34px;bottom:-34px;width:144px;height:144px;pointer-events:none;background:url('../brand/ornaments/spiral-road.svg') center / contain no-repeat;opacity:.07;z-index:0}
+
+/* 24-ray radial star: small card accent on section kickers */
+.section-head .kicker::before{content:"";display:inline-block;width:21px;height:21px;margin-right:8px;vertical-align:-5px;background:url('../brand/ornaments/star-24.svg') center / contain no-repeat;opacity:.75}
+
+/* Held-by-owner note and learning track */
+.held-note{border-left:3px solid #C0C5CC;background:#1F3A5F;color:#E6E8EA;padding:8px 13px;border-radius:8px}
+.kicker-step{font-family:"Jost",system-ui,sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C0C5CC;font-size:13.4px;margin:0 0 8px}
+.learn-step{margin-top:21px}
+.email-ideas li{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.02em}
+.step-prompt summary{min-height:48px;display:flex;align-items:center;cursor:pointer}
+.copy-step-prompt{margin-top:13px}
+.money-grid{display:grid;grid-template-columns:1fr;gap:8px;margin-top:13px}
+.money-private{border:1px solid #C0C5CC;border-radius:13px;padding:13px;margin-top:13px;background:#004225}
+.money-private h4{margin:0 0 8px;font-family:"Jost",system-ui,sans-serif;color:#E6E8EA}
+.dev-videos{display:grid;grid-template-columns:1fr;gap:13px;margin:13px 0}
+@media(min-width:720px){.dev-videos{grid-template-columns:1fr 1fr}}
+.dev-videos video{width:100%;aspect-ratio:1.618 / 1;background:#00331C;border:1px solid #C0C5CC;border-radius:13px}
+.dev-videos figcaption{color:#C0C5CC;margin-top:8px}
+#manualSignal summary,#approvalQueue .sugg{margin-top:13px}
+#manualSignal summary{min-height:48px;display:flex;align-items:center;cursor:pointer}
+.sugg-history li{margin:8px 0}
+.comic-grid{display:grid;grid-template-columns:1fr;gap:21px;margin-top:21px}
+@media(min-width:720px){.comic-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.comic-grid{grid-template-columns:repeat(3,1fr)}}
+.comic-ep{margin:0}
+.comic-slot{aspect-ratio:1.618 / 1;display:flex;align-items:center;justify-content:center;border:1px solid #C0C5CC;border-radius:13px;background:#1F3A5F;color:#E6E8EA;font-size:27.5px;margin-bottom:13px}
+a.comic-course-link{margin-top:8px}
+.comic-promo{margin-top:21px}
+.christmas-card{border:1px solid #C0C5CC;background:#1F3A5F;text-align:center}
+.christmas-card blockquote{margin:13px 0 0;padding:0}
+.christmas-card blockquote p{font-family:"Jost",system-ui,sans-serif;font-size:21.6px;line-height:1.618;color:#E6E8EA;margin:0}
+.christmas-card blockquote footer{color:#C0C5CC;margin-top:13px;border:0;padding:0;font-weight:600}
+.tut-overlay{background:rgba(0, 51, 28, 0.92)}
+.footer-brand{color:#C0C5CC;font-size:var(--fs-sm);margin:0 0 8px}
+.tut-overlay{background:rgb(0, 51, 28)}

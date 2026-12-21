@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0B">
+<title>Thinking Space — The Backroom — Tommy Trunks and Tyres</title>
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+</head>
+<body data-page="thinking">
+<header class="top"><div class="top-inner">
+  <a class="brand" href="dashboard.html"><img class="logo-slot logo-img" data-logo="filled" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"><span class="brand-name" aria-hidden="true">Tommy Trunks<br>and Tyres<small>The Backroom</small></span></a>
+  <button type="button" class="btn" data-lock>Lock</button>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="car-hunter.html">Car Hunter</a>
+  <a href="coach.html">Coach</a>
+  <a href="thinking.html" aria-current="page">Thinking Space</a>
+  <a href="learn.html">Learn &amp; Mindset</a>
+  <a href="step-by-step.html">Step by Step</a>
+  <a href="youtube.html">YouTube Plan</a>
+  <a href="courses.html">Courses Plan</a>
+  <a href="linked.html">All Linked Together</a>
+  <a href="ownership.html">Ownership</a>
+  <a href="guide.html">Guide</a>
+  <a href="settings.html">Settings</a>
+  <a href="index.html">Public page</a>
+</nav></header>
+<main>
+  <h1>💭 Thinking Space</h1>
+  <p class="lead">A pad for your notes and ideas. Write as many as you like.</p>
+
+  <section class="card" id="noteEditor">
+    <h2 id="editorTitle">New note</h2>
+    <form id="noteForm">
+      <label for="nTitle">Title</label>
+      <input id="nTitle" placeholder="e.g. Idea for a cheap flip" maxlength="120">
+      <label for="nBody">Note</label>
+      <textarea id="nBody" placeholder="Write your thoughts here…"></textarea>
+      <div class="row" style="margin-top:12px"><button class="btn primary big" type="submit" id="saveNote" style="flex:1">Save note</button><button type="button" class="btn hidden" id="cancelNote">Cancel</button></div>
+    </form>
+    <p class="note" style="margin-top:8px">📱 Saved on this phone only. Nothing is sent anywhere.</p>
+  </section>
+
+  <section id="notesSection">
+    <label for="noteSearch">Search your notes</label>
+    <input id="noteSearch" type="search" placeholder="Type a word to find a note">
+    <p id="noteCount" class="note" style="margin-top:6px"></p>
+    <div id="notesList"></div>
+  </section>
+
+  <section class="card faq" id="faq">
+    <h2>❓ Questions</h2>
+    <details><summary>Is my stuff private?</summary><p>Your notes, checklist ticks, car list and coach notes are saved only in this browser on this phone or computer. Nothing personal is on the public page or on any server. The public page only shows the business information and the contact form.</p><p class="note">On this staging copy, the "Enter code" screen is not real security. Before the site goes live it should get proper password protection (see the Guide, step 4).</p></details>
+    <details><summary>What if I forget my code?</summary><p>On this staging copy, the code screen has a <strong>Forgot / reset staging code</strong> button. Resetting the code lets you choose a new one. Your saved notes and ticks stay unless you clear your browser.</p><p>When the site is live with real protection, a forgotten password is reset from the Netlify settings, as explained in the Guide, step 4.</p></details>
+    <details><summary>What does the checklist save?</summary><p>Only which steps you've ticked, and when you last changed them. It saves on this device, so next time you open the dashboard your ticks are still there. "Untick all steps" clears them.</p></details>
+    <details><summary>Do I have to pay for anything?</summary><p><strong>No.</strong> This site is a gift, and every feature works with no purchase. Owning it outright (moving it to your own accounts) is optional.</p><p>The Coach works with your normal ChatGPT. If you choose to pay for ChatGPT Plus, it's about <strong>A$29.99/mo</strong> through the App Store — that's optional.</p></details>
+    <details><summary>How do I message Red?</summary><p>Open the <strong>Dashboard</strong> in The Backroom and tap <strong>Message Red on Signal (anytime)</strong> in the "💬 Message Red" box. It opens Red's chat in the Signal app. Install Signal first if you don't have it.</p></details>
+    <details><summary>What happens if I clear my browser?</summary><p>Anything saved on this phone — your notes, checklist ticks, Car Hunter list, coach notes and plan ticks — is removed, along with your staging code. To keep a copy of your car list, use <strong>Export backup</strong> on the Car Hunter page.</p></details>
+    <details><summary>How do I own it outright?</summary><p>You don't have to. If you'd like to, open <strong>Ownership</strong> in The Backroom, then follow the <strong>Guide</strong>: make your own free Netlify and GitHub accounts, upload the site, point tommytrunksandtyres.com at Netlify, and set a password only you know.</p><p><a class="btn" href="ownership.html">Open Ownership</a> <a class="btn" href="guide.html">Open the Guide</a></p></details>
+  </section>
+</main>
+<div class="undo-bar hidden" id="undoBar" role="status"><span id="undoText">Note deleted</span><button type="button" class="btn" id="undoBtn">Undo</button></div>
+<footer><p class="footer-brand">Tommy Trunks and Tyres · tommytrunksandtyres.com</p></footer>
+<script src="js/common.js"></script>
+<script src="js/tomkey.js"></script>
+<script src="js/bgtrack.js"></script>
+<script src="js/thinking.js"></script>
+<script src="js/hd.js"></script>
+<script src="js/gptpack.js"></script>
+<script src="js/backroom.js"></script>
+</body>
+</html>

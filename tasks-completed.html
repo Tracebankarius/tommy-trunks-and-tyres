@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Backroom · Tasks completed</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+<link rel="stylesheet" href="task-style.css">
+</head>
+<body data-page="tasks">
+<div class="staging-banner"><strong>The Backroom.</strong> Private to Tommy.</div>
+<header class="top"><div class="top-inner">
+  <a class="brand" href="tasks.html"><img class="logo-slot logo-img" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"></a>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="tasks.html">Today's tasks</a>
+  <a href="tasks-completed.html">Tasks completed</a>
+  <a href="three-streams.html">Three streams</a>
+  <a href="connect-chatgpt.html">Connect ChatGPT</a>
+  <a href="dashboard.html">Backroom</a>
+</nav>
+</header>
+<div class="page-intro card">
+  <h1>Tasks completed</h1>
+  <p>Completed tasks are listed in the order they were finished.</p>
+  <nav class="pages">
+    <a href="tasks.html">Today's tasks</a>
+    <a href="tasks-completed.html">Tasks completed</a>
+    <a href="three-streams.html">Three streams</a>
+    <a href="connect-chatgpt.html">Connect ChatGPT</a>
+  </nav>
+</div>
+<main>
+  <ol class="seq" id="seq"></ol>
+  <p id="empty" class="note">No tasks are marked completed yet. Nothing has been filled in as done.</p>
+
+  <section class="card" id="encourage">
+    <h2>You're doing well</h2>
+    <p id="spoken">You're doing well, Tommy. Each small step counts, even a couple of pages. Slow work still counts.</p>
+    <button type="button" id="speakBtn">Hear you're doing well</button>
+    <p id="voiceStatus" class="note">Checking whether this computer has a speaking voice.</p>
+  </section>
+
+  <section class="card" id="connect">
+    <h2>A way to connect to ChatGPT</h2>
+    <p>Copy this encouragement prompt, open ChatGPT, and paste it in. No API key is needed for this.</p>
+    <pre class="prompt" id="promptText">Please encourage Tommy. Tell him he is doing well. He is learning the Tommy Trunks and Tyres course slowly, one small step at a time. Remind him that doing something every day counts, even if it is just a couple of pages, and that slow work still counts. Keep it warm, short, and in plain English.</pre>
+    <button type="button" id="copyBtn">Copy the encouragement prompt</button>
+    <a class="btn" id="openGpt" href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">Open ChatGPT</a>
+    <p id="copyStatus" class="note"></p>
+    <p class="note">This is the same pattern as the Coach page: copy the words, then open chatgpt.com. A paid API connection is not built. There is no key field, and no API key is stored here.</p>
+  </section>
+</main>
+<footer>
+  <p class="warn">ChatGPT is not connected to this page. The button only opens chatgpt.com. A paid API connection is not built, and no API key is on this draft.</p>
+</footer>
+<script src="symbols.js"></script>
+<script>
+const done = loadDone();
+const seq = document.getElementById("seq");
+const empty = document.getElementById("empty");
+if (done.length) empty.hidden = true;
+done.forEach((item, i) => {
+  const task = findLesson(item.id);
+  if (!task) return;
+  const li = document.createElement("li");
+  li.className = "card" + (task.symbols.length > 1 ? " cross" : "");
+  li.innerHTML = '<div class="top">' + marks(task.symbols) + '<div><div class="title">' + (i + 1) + ". " + task.title + '</div><div class="from">' + task.from + '</div></div></div>';
+  seq.appendChild(li);
+});
+
+const status = document.getElementById("voiceStatus");
+function voiceList() {
+  if (!("speechSynthesis" in window)) return [];
+  return window.speechSynthesis.getVoices();
+}
+function reportVoices() {
+  if (!("speechSynthesis" in window)) {
+    status.textContent = "This browser has no speaking voice, so the encouragement cannot be heard here.";
+    return;
+  }
+  const voices = voiceList();
+  if (!voices.length) {
+    status.textContent = "No speaking voice is available on this computer, so the encouragement cannot be heard here. The words are written above.";
+  } else {
+    status.textContent = "A speaking voice is available. Tap the button to hear: you're doing well.";
+  }
+}
+reportVoices();
+if ("speechSynthesis" in window) {
+  window.speechSynthesis.onvoiceschanged = reportVoices;
+  setTimeout(reportVoices, 600);
+}
+document.getElementById("speakBtn").addEventListener("click", () => {
+  const line = document.getElementById("spoken").textContent;
+  if (!("speechSynthesis" in window) || !voiceList().length) {
+    status.textContent = "No speaking voice is available on this computer, so the encouragement cannot be heard here. The words are written above.";
+    return;
+  }
+  window.speechSynthesis.cancel();
+  const utter = new SpeechSynthesisUtterance(line);
+  utter.volume = 1;
+  window.speechSynthesis.speak(utter);
+  status.textContent = "Speaking: you're doing well.";
+});
+
+document.getElementById("copyBtn").addEventListener("click", async () => {
+  const text = document.getElementById("promptText").textContent;
+  const out = document.getElementById("copyStatus");
+  try {
+    await navigator.clipboard.writeText(text);
+    out.textContent = "Copied. Paste it into ChatGPT.";
+  } catch (e) {
+    const range = document.createRange();
+    range.selectNodeContents(document.getElementById("promptText"));
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    out.textContent = "The prompt is selected. Copy it, then paste it into ChatGPT.";
+  }
+});
+</script>
+<script src="js/common.js"></script>
+<script>if (window.TTT) TTT.guard();</script>
+</body>
+</html>

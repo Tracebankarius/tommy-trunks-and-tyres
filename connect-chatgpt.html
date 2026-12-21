@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Backroom · Connect your ChatGPT</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+<link rel="stylesheet" href="task-style.css">
+</head>
+<body data-page="tasks">
+<div class="staging-banner"><strong>The Backroom.</strong> Private to Tommy.</div>
+<header class="top"><div class="top-inner">
+  <a class="brand" href="tasks.html"><img class="logo-slot logo-img" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"></a>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="tasks.html">Today's tasks</a>
+  <a href="tasks-completed.html">Tasks completed</a>
+  <a href="three-streams.html">Three streams</a>
+  <a href="connect-chatgpt.html">Connect ChatGPT</a>
+  <a href="dashboard.html">Backroom</a>
+</nav>
+</header>
+<div class="page-intro card">
+  <h1>Connect your ChatGPT</h1>
+  <p>Hi Tommy. This page shows one small way to use your ChatGPT as a voice, and as your building friend. Take it one step at a time.</p>
+  <nav class="pages">
+    <a href="tasks.html">Today's tasks</a>
+    <a href="tasks-completed.html">Tasks completed</a>
+    <a href="three-streams.html">Three streams</a>
+    <a href="connect-chatgpt.html">Connect ChatGPT</a>
+  </nav>
+</div>
+<main>
+  <section class="card">
+    <h2>What this can do</h2>
+    <p>Your ChatGPT can talk with you. If you use the ChatGPT app, it can talk with you by voice inside that app.</p>
+    <p>It can tell you exactly what to change, one step at a time. It can give you words or code to copy.</p>
+    <p>It is your building friend. It helps you build, change, and alter things by guiding you. You make the change.</p>
+  </section>
+
+  <section class="card">
+    <h2>What this cannot do</h2>
+    <p>ChatGPT does not change the website by itself. It is not connected into this website. Nothing here edits the site on its own.</p>
+    <p>This task page does not speak. On this computer, the browser speaking voice was not available. If you want to hear a voice, use the voice in the ChatGPT app.</p>
+  </section>
+
+  <section class="card">
+    <h2>The small steps</h2>
+    <ol class="steps">
+      <li>Copy the instructions below.</li>
+      <li>Open ChatGPT. Sign in if it asks.</li>
+      <li>Paste the instructions into the chat, or into a Project called "Tommy's building friend".</li>
+      <li>Say hello, or ask for today's small step.</li>
+      <li>If you want to hear it, use the voice in the ChatGPT app. That voice is inside ChatGPT, not on this page.</li>
+      <li>When it gives you words or code, copy them yourself. You put the change on your practice copy.</li>
+    </ol>
+    <a class="btn" href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">Open ChatGPT</a>
+    <p class="note">Opens chatgpt.com in a new tab only when you tap it. No API key is needed for this.</p>
+  </section>
+
+  <section class="card">
+    <h2>Instructions to copy</h2>
+    <p class="note">Copy these and paste them into ChatGPT.</p>
+    <pre class="prompt" id="friendInstructions">You are Tommy's building friend for the Tommy Trunks and Tyres website.
+
+Speak simply, in plain English.
+Encourage him. Tell him he is doing well. Small steps count, even a couple of pages. Slow work still counts.
+Guide him one small step at a time to build, change, and alter his site.
+Tell him exactly what to change, and give him the words or code to copy when that helps.
+Do not do the change for him. Do not claim you changed the website. Only give him the exact words to copy if he asks for them, or when a step needs them.
+Ask one question at a time. Wait for him.
+If he wants to talk, you can talk with him. If he uses the ChatGPT app, he can use its voice there.
+Work on a practice copy, not the live site, unless he says otherwise.</pre>
+    <button type="button" id="copyBtn">Copy the instructions</button>
+    <p id="copyStatus" class="note"></p>
+  </section>
+
+  <section class="card">
+    <h2>Optional paid path</h2>
+    <p>There is an optional paid way, using an OpenAI API key, that could later let a website talk with ChatGPT. That connection is not built here. This page has no key field, and no API key is stored.</p>
+  </section>
+</main>
+<footer>
+  <p class="warn">This is a method page only. ChatGPT is not connected into this website, and it cannot change the site by itself.</p>
+</footer>
+<script>
+document.getElementById("copyBtn").addEventListener("click", async () => {
+  const text = document.getElementById("friendInstructions").textContent;
+  const out = document.getElementById("copyStatus");
+  try {
+    await navigator.clipboard.writeText(text);
+    out.textContent = "Copied. Paste it into ChatGPT.";
+  } catch (e) {
+    const range = document.createRange();
+    range.selectNodeContents(document.getElementById("friendInstructions"));
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    out.textContent = "The instructions are selected. Copy them, then paste them into ChatGPT.";
+  }
+});
+</script>
+<script src="js/common.js"></script>
+<script>if (window.TTT) TTT.guard();</script>
+</body>
+</html>

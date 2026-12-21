@@ -1,0 +1,89 @@
+{
+  "_note": "EDITABLE CONTENT for Step by Step and All Linked Together. Platform names live here so a platform can be swapped by editing one entry (e.g. platform 2, currently Snapchat). Steps not checked against an official source are marked UNVERIFIED. No prices invented.",
+  "platforms": [
+    {
+      "id": "facebook",
+      "name": "Facebook Page",
+      "icon": "📘",
+      "intro": "A Facebook Page is the business's public page on Facebook, separate from a personal profile. Cost: A$0 to create a Page — UNVERIFIED (not checked against Facebook's own pages for this build).",
+      "steps": [
+        "Sign in to Facebook with your own account. A Page is managed from a personal account.",
+        "Choose to create a new Page (in the Facebook menu or at facebook.com/pages/create — UNVERIFIED, menu names change).",
+        "Enter the Page name: Tommy Trunks and Tyres.",
+        "Choose a category, such as a used car dealer or car business category — UNVERIFIED which categories are offered.",
+        "Add a short bio, for example: \"We buy used cars, fix them up and sell them on. Got a car to sell? Even broken?\"",
+        "Add a profile picture (the logo) and a cover photo.",
+        "Add the website tommytrunksandtyres.com and your contact details.",
+        "Make a first post, such as a photo of a car you've fixed up.",
+        "Later, connect the Page to Instagram in Meta Business Suite (see All Linked Together)."
+      ],
+      "sources": []
+    },
+    {
+      "id": "snapchat",
+      "name": "Snapchat",
+      "icon": "👻",
+      "intro": "A Snapchat presence for the business, for short photo and video updates. Cost of a free account: A$0 — UNVERIFIED for business features. NOTE: Snapchat was chosen from a voice message and may be the wrong platform.",
+      "steps": [
+        "Download the Snapchat app and create an account — UNVERIFIED whether a separate business account type is needed.",
+        "Pick a username close to Tommy Trunks and Tyres — UNVERIFIED whether the name is available.",
+        "Add the logo as the profile picture and a short description.",
+        "Look for Snapchat's business tools (sometimes called a Public Profile) to add a website link — UNVERIFIED.",
+        "Post short snaps of cars you're working on, before/after fixes, and new cars for sale.",
+        "Add your Snapchat link to the website footer once it's set up ({{SNAPCHAT_URL}})."
+      ],
+      "sources": []
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "icon": "▶️",
+      "intro": "The \"Tommy Trunks and Tyres Teaches\" channel. The full plan, video ideas and setup checklist are on the YouTube Plan page.",
+      "link": {
+        "href": "youtube.html",
+        "label": "Open the YouTube Plan"
+      },
+      "steps": [
+        "Use a Google account to create the channel.",
+        "Name it \"Tommy Trunks and Tyres Teaches\".",
+        "Add a banner and logo.",
+        "Write the About text and link to tommytrunksandtyres.com.",
+        "Upload your first 3 videos and choose a posting rhythm.",
+        "Add safety and \"not professional advice\" disclaimers."
+      ],
+      "sources": []
+    },
+    {
+      "id": "skool",
+      "name": "Skool",
+      "icon": "🏫",
+      "intro": "Skool is a place to host a community and courses, which could suit the \"Tommy Trunks and Tyres Teaches\" courses. From LoreKeeper's Skool research (SKOOL-RESEARCH.md, 18 Dec 2026). Creating the group needs a Skool account and a card for the trial. That is a decision for the owner and was not done.",
+      "steps": [
+        "Pick a plan and start the 14-day free trial at https://www.skool.com/pricing (Hobby or Pro). Both plans renew automatically, and the first charge comes after the trial.",
+        "Cost: Hobby US$9 a month (A$14.06) or US$90 a year (A$140.56). Pro US$99 a month (A$154.62) or US$990 a year (A$1,546.15). AUD figures are conversions at the Reserve Bank of Australia rate of 17 Dec 2026 (US$1 = A$1.5618); Skool bills in US dollars, so the real card charge depends on the rate on the day and any foreign-currency fee (card fee: UNVERIFIED). Whether Skool adds GST for Australian buyers: UNVERIFIED.",
+        "Fee on each member payment: Hobby 10% + 30c (30c ≈ A$0.47). Pro 2.9% + 30c on payments up to US$899; 3.9% + 30c above US$900.",
+        "Name the group, for example \"Tommy Trunks and Tyres Teaches\".",
+        "Add a logo and cover photo: Settings > General > Change.",
+        "Claim the web address (Pro only): Settings > General > Claim URL, for example skool.com/tommytrunksandtyresteaches. The first change is free; a later URL change on Pro costs US$100 (≈ A$156.18).",
+        "Fill in the About page: upload images or a video and write the description. Links in the About description do not work. The About page must be complete for the group to appear in Skool Discovery.",
+        "Set up categories and rules: up to 10 categories, for example Announcements (admins only), Introductions, Q&A and Wins.",
+        "Build the Classroom: Classroom > \"+ New course\". Add pages (lessons), then add video, text and files. Skool can embed YouTube videos.",
+        "Set pricing: free, subscription, freemium, tiers or one-time. Member prices on Skool are in USD.",
+        "Connect payouts: Settings > Payouts > Add payout method, then the ID check and Australian bank account. Australia is on Skool's list of supported payout countries.",
+        "Invite members: Settings > Invite > Copy the link and share it (for example on YouTube and the website)."
+      ],
+      "sources": [
+        "LoreKeeper: /workspace/lorekeeper/tommy-trunks-20261218/SKOOL-RESEARCH.md",
+        "https://www.skool.com/pricing",
+        "https://help.skool.com/article/227-payment-terms-and-policy",
+        "https://help.skool.com/article/244-skool-support-quick-start-guide",
+        "https://help.skool.com/article/120-how-to-set-up-my-group-logo-and-cover-photo",
+        "https://help.skool.com/article/121-how-to-change-my-group-url",
+        "https://help.skool.com/article/123-how-to-set-up-my-group-s-about-page",
+        "https://help.skool.com/article/86-subscriptions-faq",
+        "https://help.skool.com/article/240-how-to-set-up-payouts-new",
+        "https://help.skool.com/article/14-how-do-i-invite-members-to-my-community"
+      ]
+    }
+  ]
+}

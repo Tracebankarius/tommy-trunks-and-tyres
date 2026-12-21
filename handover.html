@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0B">
+<title>Handover walkthrough — The Backroom — Tommy Trunks and Tyres</title>
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+</head>
+<body data-page="handover">
+<header class="top"><div class="top-inner">
+  <a class="brand" href="dashboard.html"><img class="logo-slot logo-img" data-logo="filled" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"><span class="brand-name" aria-hidden="true">Tommy Trunks<br>and Tyres<small>The Backroom</small></span></a>
+  <button type="button" class="btn" data-lock>Lock</button>
+</div>
+<nav class="owner" aria-label="The Backroom pages">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="car-hunter.html">Car Hunter</a>
+  <a href="coach.html">Coach</a>
+  <a href="thinking.html">Thinking Space</a>
+  <a href="learn.html">Learn &amp; Mindset</a>
+  <a href="step-by-step.html">Step by Step</a>
+  <a href="youtube.html">YouTube Plan</a>
+  <a href="courses.html">Courses Plan</a>
+  <a href="linked.html">All Linked Together</a>
+  <a href="ownership.html">Ownership</a>
+  <a href="guide.html">Guide</a>
+  <a href="settings.html">Settings</a>
+  <a href="index.html">Public page</a>
+</nav></header>
+<main>
+  <h1>🤝 Handover walkthrough</h1>
+  <!-- Hero art slot: {{HERO_ART}} — reserved for art to be supplied. The drawing below is a fallback until the art arrives. -->
+  <figure class="hero-art-slot" data-hero-art="{{HERO_ART}}" data-slot="handover">
+    <img class="fallback" src="assets/car.svg" alt="Placeholder drawing of a car and a toolbox, shown until the hero art arrives">
+    <figcaption><span class="slot-tag">Hero art · {{HERO_ART}}</span><p class="slot-note">Reserved for your hero art. This drawing shows until it arrives.</p></figcaption>
+  </figure>
+  <p class="lead">Everything set up for you, and how to take each part over in your own name, step by step. Nothing is locked, and it's all yours to use free.</p>
+  <p id="hoProgress" style="font-weight:700">0 of 5 parts taken over</p>
+
+  <section class="card" id="hoParts">
+    <p class="muted small" id="hoCount">Part 1 of 5</p>
+    <div id="hoView"></div>
+    <div class="row pager-line"><button type="button" class="btn" id="hoPrev" disabled>← Back</button><button type="button" class="btn primary" id="hoNext">Go →</button></div>
+  </section>
+
+  <section class="card" id="domainsCard">
+    <h2>🌐 Domains</h2>
+    <div class="domain-row"><strong>tommytrunksandtyres.com</strong><br>US$11.38 for the first year · renews at about US$19.98 / A$31.02 a year</div>
+    <div class="domain-row"><strong>tomtnt.com</strong><br>US$11.38 for the first year · renews at about US$19.98 / A$31.02 a year</div>
+    <div class="domain-row"><strong>tommytrunksandtyresteaches.com</strong><br>US$11.38 for the first year · renews at about US$19.98 / A$31.02 a year</div>
+    <div class="domain-row"><strong>tomtntt.com</strong><br>US$11.38 for the first year · renews at about US$19.98 / A$31.02 a year</div>
+    <div class="domain-row"><strong>tomtnt.app</strong><br>US$10.98 · renews at US$22.98 / A$35.68 a year</div>
+    <div class="domain-row"><strong>tomtntt.app</strong><br>US$10.98 · renews at US$22.98 / A$35.68 a year</div>
+    <p style="margin-top:13px">ICANN fee US$1.20 · tax US$6.88</p>
+    <p><strong>Total US$75.56 ≈ A$117.38</strong> for 1 year with free privacy.</p>
+    <p>About A$195/yr to renew all six.</p>
+    <p class="note" id="domainRenewal">The six domains were bought on 18 Dec 2026 and expire on 18 Dec 2027. Auto-renew is turned off, so Tommy needs to renew them or turn auto-renew on before 18 Dec 2027.</p>
+    <p class="note" id="domainOrder">Namecheap order 222623897 · transaction 269976497 · placed 18 Dec 2026 at 3:29 PM AEST · US$75.56 (about A$117.38).</p>
+  </section>
+
+  <section class="card" id="pushCard">
+    <h2>Moving the domains to your own Namecheap account</h2>
+    <p>Namecheap calls this a <strong>"push"</strong>. It is free (A$0).</p>
+    <p class="muted small" id="pushCount">Steps 1–3 of 4</p>
+    <ol class="steps-guide" id="pushSteps">
+      <li data-push="1">Tommy sets up his own Namecheap account and notes his username.</li>
+      <li data-push="2">Damien pushes the domains to Tommy's Namecheap username.</li>
+      <li data-push="3">Tommy accepts the push in his Namecheap account.</li>
+      <li data-push="4" class="hidden">From then on, Tommy pays the renewals himself. The domains expire on 18 Dec 2027 and auto-renew is off, so he needs to renew them or turn auto-renew on before then.</li>
+    </ol>
+    <div class="row pager-line"><button type="button" class="btn" id="pushPrev" disabled>← Back</button><button type="button" class="btn primary" id="pushNext">Go →</button></div>
+  </section>
+
+  <section class="card">
+    <h2>Moving the website (Netlify and GitHub)</h2>
+    <p>The beginner guide explains how to move the site to your own free Netlify and GitHub accounts.</p>
+    <a class="btn big" href="guide.html">Open the ownership guide</a>
+  </section>
+  <section class="card owner-held" id="siteCodeMap" aria-labelledby="scmTitle">
+    <h2 id="scmTitle">🗂️ Site Code &amp; File Map</h2>
+    <p class="held-note"><strong>Held by Mr Trace Robbinicus dé Bankarius for now.</strong> He keeps the GitHub repo (Tracebankarius) and looks after tech support. This is ready to hand over whenever Tommy chooses to take over, in his own time.</p>
+    <p>Download every file that runs this website in one zip, so you can keep it, study it, or upload it to your own GitHub.</p>
+    <a class="btn primary big" href="assets/tommy-trunks-source.zip" download>⬇ Download the site code (zip)</a>
+    <p style="margin-top:13px"><a href="FILE-MAP.md">📄 What every part of this site does (file map)</a></p>
+    <details><summary>Quick look at the file map</summary>
+      <dl class="file-map">
+        <dt>Pages</dt><dd>22 HTML pages: public shop pages, welcome and sign-in, and The Backroom pages.</dd>
+        <dt>css/</dt><dd>Layout, spacing, the five colours and the logo lettering.</dd>
+        <dt>js/</dt><dd>One file per feature, such as Today's Three, Coach, music and Connect your ChatGPT.</dd>
+        <dt>content/</dt><dd>The words and lists shown on the pages.</dd>
+        <dt>assets/ and brand/</dt><dd>Pictures, motifs, background music, fonts and logos.</dd>
+        <dt>gpt-pack/</dt><dd>Custom GPT setup pack and the tutor prompt.</dd>
+      </dl>
+      <p>Safe tweaks: copy the folder first, change one thing at a time, don't rename files, and never put passwords or keys in the code.</p>
+    </details>
+  </section>
+  <section class="card owner-held" id="tutorPromptCard" aria-labelledby="tpTitle">
+    <h2 id="tpTitle">🎓 ChatGPT tutor prompt for taking over the site</h2>
+    <p class="held-note"><strong>Held by Mr Trace Robbinicus dé Bankarius for now.</strong> He keeps the GitHub repo (Tracebankarius) and looks after tech support. This is ready to hand over whenever Tommy chooses to take over, in his own time.</p>
+    <p>Copy this prompt and paste it into ChatGPT. It tells ChatGPT to walk you through GitHub, the code and every feature, one small step at a time.</p>
+    <pre class="prompt prompt-box" id="tutorPromptText"></pre>
+    <div class="row plug-buttons">
+      <button type="button" class="btn primary" id="copyTutorPrompt">📋 Copy Tutor Prompt</button>
+      <a class="btn" href="gpt-pack/site-takeover-tutor-prompt.md" download>⬇ Download prompt file</a>
+    </div>
+    <p class="note" id="tutorPromptStatus" role="status"></p>
+  </section>
+</main>
+<footer><p class="footer-brand">Tommy Trunks and Tyres · tommytrunksandtyres.com</p><p class="note">Handover walkthrough. The domains are bought; nothing has been moved.</p></footer>
+<script src="js/common.js"></script>
+<script src="js/tomkey.js"></script>
+<script src="js/bgtrack.js"></script>
+<script src="js/tutor.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>{TTT.guard();});</script>
+<script src="js/handover.js"></script>
+<script src="js/hd.js"></script>
+<script src="js/gptpack.js"></script>
+<script src="js/backroom.js"></script>
+</body>
+</html>

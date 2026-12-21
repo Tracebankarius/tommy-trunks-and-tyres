@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0B">
+<title>Developer Room — The Backroom — Tommy Trunks and Tyres</title>
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sacred.css">
+<link rel="stylesheet" href="css/palette-v4.css">
+<link rel="stylesheet" href="css/brand-v5.css">
+<link rel="stylesheet" href="css/sheet-v6.css">
+</head>
+<body data-page="devroom">
+<header class="top"><div class="top-inner">
+  <a class="brand" href="dashboard.html"><img class="logo-slot logo-img" data-logo="filled" src="brand/tommytrunksandtyres-gold-on-black.svg" alt="Tommy Trunks and Tyres" width="542" height="220"><span class="brand-name" aria-hidden="true">Tommy Trunks<br>and Tyres<small>The Backroom</small></span></a>
+  <button type="button" class="btn" data-lock>Lock</button>
+</div>
+<nav class="owner" aria-label="The Backroom pages"><a href="dashboard.html">Dashboard</a></nav></header>
+<main>
+  <h1>🛠️ Developer Room</h1>
+  <p class="lead">A private room for Mr Trace Robbinicus dé Bankarius and Tommy to talk, and to review suggested changes together.</p>
+
+  <section class="card" id="devCall" aria-labelledby="devCallTitle">
+    <h2 id="devCallTitle">🎙️ Voice, video and screen share</h2>
+    <p>Start your camera and microphone, or share your screen, to see a preview here. Nothing leaves this device until a connection to the other person is set up.</p>
+    <div class="dev-videos">
+      <figure><video id="localVideo" autoplay playsinline muted></video><figcaption>You</figcaption></figure>
+      <figure><video id="remoteVideo" autoplay playsinline></video><figcaption>The other person</figcaption></figure>
+    </div>
+    <div class="row plug-buttons">
+      <button type="button" class="btn primary" id="camBtn">Start camera and mic</button>
+      <button type="button" class="btn" id="micBtn" aria-pressed="true" disabled>Mute mic</button>
+      <button type="button" class="btn" id="videoBtn" aria-pressed="true" disabled>Turn camera off</button>
+      <button type="button" class="btn" id="shareBtn">Share my screen</button>
+      <button type="button" class="btn" id="stopBtn" disabled>Stop everything</button>
+    </div>
+    <p id="devMediaStatus" class="note" role="status" aria-live="polite"></p>
+
+    <h3>Connecting two devices</h3>
+    <label for="signalUrl">Private room link or signaling server (optional)</label>
+    <input id="signalUrl" type="url" placeholder="{{DEV_ROOM_SIGNAL_URL}}" autocomplete="off">
+    <div class="row plug-buttons"><button type="button" class="btn" id="signalSave">Save room link</button></div>
+    <p class="note" id="signalStatus" role="status"></p>
+    <p>To connect two phones or computers in different places, both need a way to swap connection details. That is called signaling. It can be a free private signaling server or room link. Until one is set up, use the manual swap below. Nothing connects automatically.</p>
+    <details id="manualSignal"><summary>Manual copy-paste connection (no server needed)</summary>
+      <p>Person 1 taps <strong>Make an offer</strong> and sends the text to Person 2. Person 2 pastes it, taps <strong>Make an answer</strong>, and sends the answer back. Person 1 pastes the answer and taps <strong>Use this answer</strong>.</p>
+      <div class="row plug-buttons"><button type="button" class="btn" id="makeOffer">Make an offer</button><button type="button" class="btn" id="makeAnswer">Make an answer</button><button type="button" class="btn" id="useAnswer">Use this answer</button></div>
+      <label for="sdpOut">Your connection text (copy this)</label>
+      <textarea id="sdpOut" readonly rows="4"></textarea>
+      <label for="sdpIn">Paste the other person's connection text</label>
+      <textarea id="sdpIn" rows="4"></textarea>
+      <p class="note" id="sdpStatus" role="status"></p>
+    </details>
+  </section>
+
+  <section class="card" id="approvalQueue" aria-labelledby="aqTitle">
+    <h2 id="aqTitle">✅ Approval Queue</h2>
+    <p class="held-note"><strong>Mr Trace Robbinicus dé Bankarius is view-only on Tommy's work.</strong> He can suggest changes, but every suggestion waits here and does nothing until Tommy, the sole approver, taps Approve or Decline.</p>
+    <label for="suggText">Suggest a change (from Mr Trace Robbinicus dé Bankarius)</label>
+    <textarea id="suggText" rows="3" placeholder="Describe the suggested change…"></textarea>
+    <div class="row plug-buttons"><button type="button" class="btn primary" id="suggAdd">Add to Approval Queue</button></div>
+    <p class="note" id="suggStatus" role="status"></p>
+    <h3>Waiting for Tommy's sign-off</h3>
+    <div id="queuePending"><p class="note">No suggestions waiting.</p></div>
+    <h3>History</h3>
+    <div id="queueHistory"><p class="note">No approved or declined suggestions yet.</p></div>
+  </section>
+</main>
+<footer><p class="footer-brand">Tommy Trunks and Tyres · tommytrunksandtyres.com</p></footer>
+<script src="js/common.js"></script>
+<script src="js/tomkey.js"></script>
+<script src="js/bgtrack.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>{TTT.guard();});</script>
+<script src="js/learntrack.js"></script>
+<script src="js/devroom.js"></script>
+<script src="js/backroom.js"></script>
+</body>
+</html>
