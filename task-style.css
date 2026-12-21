@@ -1,0 +1,72 @@
+/* Task-page layout on top of the live black and gold styles. Private draft only. */
+.page-intro, main, footer { width: min(760px, calc(100% - 28px)); margin-left: auto; margin-right: auto; }
+.page-intro { margin-top: 18px; margin-bottom: 8px; padding: 22px 20px 18px; }
+main { padding: 8px 0 18px; }
+footer { padding: 0 0 28px; }
+.staging-banner { text-align: center; padding: 10px 14px; }
+
+nav.pages { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 8px; }
+nav.pages a {
+  display: inline-block;
+  background: #181818;
+  border: 1px solid #A8843A;
+  color: #F4F1EA;
+  text-decoration: none;
+  border-radius: 4px;
+  padding: 8px 12px;
+  font-family: "Trunks Sans", Montserrat, sans-serif;
+  font-weight: 700;
+  letter-spacing: .06em;
+}
+
+.note, .from { color: #C9B98A; }
+.card.cross, li.lesson.cross { background: #18140c; }
+.top:not(header) { display: flex; gap: 10px; align-items: center; }
+.marks { display: inline-flex; gap: 6px; align-items: center; min-width: 42px; }
+.sym { width: 32px; height: 28px; display: block; }
+.sym.tnt { width: 68px; }
+.title { font-size: 18px; font-weight: 700; color: #F4F1EA; }
+button, a.btn { margin-top: 10px; padding: 10px 14px; }
+button.primary, a.btn { background: linear-gradient(135deg,#8E6B24 0%,#E2C275 28%,#C9A24E 50%,#F1D68A 68%,#A8843A 100%) !important; color: #0B0B0B !important; }
+button.done { background: #181818 !important; color: #E2C275 !important; }
+a.btn { display: inline-block; text-decoration: none; font-weight: 700; border-radius: 4px; margin-left: 6px; }
+
+.legend { display: flex; flex-direction: column; gap: 8px; margin: 10px 0 4px; }
+.legend div { display: flex; gap: 8px; align-items: center; }
+ol.seq { padding-left: 22px; }
+.dots { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.dot { width: 16px; height: 16px; border-radius: 50%; border: 2px solid #A8843A; background: transparent; }
+.dot.on { background: #C9A24E; border-color: #E2C275; }
+
+.stream, li.lesson {
+  position: relative;
+  background: #121212;
+  color: #F4F1EA;
+  border: 1px solid #C9A24E;
+  border-radius: 6px;
+  padding: 16px 16px 14px;
+  margin: 12px 0;
+}
+.stream::before, li.lesson::before {
+  content: "";
+  position: absolute; left: -1px; top: -1px; width: 46px; height: 46px;
+  pointer-events: none;
+  background: url("brand/ornaments/gold/corner-bracket.svg") left top / contain no-repeat;
+  opacity: .85; z-index: 1;
+}
+.stream::after, li.lesson::after {
+  content: "";
+  position: absolute; right: -1px; bottom: -1px; width: 64px; height: 64px;
+  pointer-events: none;
+  background: url("brand/ornaments/gold/tread-diagonal.svg") right bottom / contain no-repeat;
+  opacity: .55; z-index: 0;
+}
+ol.lessons { list-style: none; padding: 0; display: block; }
+li.lesson { display: block; }
+.warn { margin: 0; }
+.prompt { white-space: pre-wrap; }
+ol.steps { padding-left: 22px; }
+ol.steps li { margin: 8px 0; }
+.legend span, .marks { flex: 0 0 auto; }
+svg.sym { width: 32px !important; max-width: none; height: 28px; }
+svg.sym.tnt { width: 68px !important; }
